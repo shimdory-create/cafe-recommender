@@ -243527,12 +243527,41 @@
     "straightKm": 24.74,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4bsaVT1TeJY"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4bsaVT1TeJY",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "차",
+        "디저트",
+        "케이크",
+        "다과"
+      ],
+      "signatureMenu": "레몬머틀말차소다",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차장 X",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "다양한 차 메뉴와 특이한 음료가 있어요. 케이크, 다과도 맛있어요.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "348434001",
@@ -243549,12 +243578,44 @@
     "straightKm": 23.09,
     "driveMinutesEst": 31,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/Coaxlf9gGzm"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/Coaxlf9gGzm",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 3,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "저당 베이커리",
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "베이커리"
+      ],
+      "signatureMenu": "언더크림",
+      "viewStrength": 5,
+      "viewTypes": [
+        "도심"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 불가 / 반려동물 정원 동반 가능(리드",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": "1시간~2시간",
+      "confidence": 1,
+      "evidence": "창덕궁 풍경을 감상할 수 있는 공간에 브런치와 베이커리까지 갖춰",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "뷰맛집"
+    ]
   },
   {
     "kakaoPlaceId": "1321691249",
@@ -243571,12 +243632,12 @@
     "straightKm": 21.61,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 22% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/2bNwNd8j7zc",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/2bNwNd8j7zc"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1057980184",
@@ -243593,12 +243654,12 @@
     "straightKm": 22.15,
     "driveMinutesEst": 30,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/KbqFycC4koy",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/KbqFycC4koy"
+    "tags": []
   },
   {
     "kakaoPlaceId": "8045991",
@@ -243615,12 +243676,12 @@
     "straightKm": 21.83,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 26% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/2xgrz36BLuS",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/2xgrz36BLuS"
+    "tags": []
   },
   {
     "kakaoPlaceId": "261669543",
@@ -243637,8 +243698,8 @@
     "straightKm": 23.1,
     "driveMinutesEst": 31,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -243658,12 +243719,41 @@
     "straightKm": 22.75,
     "driveMinutesEst": 31,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/H7GtwmESzTX"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/H7GtwmESzTX",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 3,
+      "mealTypes": [
+        "디저트",
+        "빙수",
+        "샌드위치"
+      ],
+      "signatureMenu": "빙수",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차: 전용 주차 공간 없음",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "근데 제가 사랑하는 산도와 타르트도 있는 거예요. 군고구마 브륄레 빙수라니,, 이거 먹으러 다시 와야만 🥹",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "브런치카페",
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "14876813",
@@ -243680,8 +243770,8 @@
     "straightKm": 21.55,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -243701,12 +243791,12 @@
     "straightKm": 20.21,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 14% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/85rfWFLsajL",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/85rfWFLsajL"
+    "tags": []
   },
   {
     "kakaoPlaceId": "299251154",
@@ -243723,12 +243813,43 @@
     "straightKm": 19.91,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/ICIT29cLvdv"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/ICIT29cLvdv",
+    "attributes": {
+      "scale": "소형",
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "구움과자, 포카치아 샌드위치",
+      "menuLevel": 3,
+      "mealTypes": [
+        "샌드위치",
+        "브런치",
+        "구움과자"
+      ],
+      "signatureMenu": "포카치아 샌드위치",
+      "viewStrength": 3,
+      "viewTypes": [
+        "정원"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차불가 (효창운동장 유료주차장 이용)",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": "1시간 내외",
+      "confidence": 0.9,
+      "evidence": "공원 카페의 최대 장점은 볼 거리도 많고, 초록초록한 자연 속에 같이 있는 느낌이라 딱 좋았어요! 효창공원 내에 위치해 있어서 산책 코스로 들르기 좋고",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "브런치카페",
+      "정원마당형"
+    ]
   },
   {
     "kakaoPlaceId": "24870546",
@@ -243766,12 +243887,40 @@
     "straightKm": 27.94,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/IPISAQK1A3O"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/IPISAQK1A3O",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "케이크"
+      ],
+      "signatureMenu": "크레이프 케이크",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 : 불가",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "성수 대형카페 디저트 케이크 맛집 마를리",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "2136212661",
@@ -243788,12 +243937,12 @@
     "straightKm": 28.06,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/9yhbgDP0xnd",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/9yhbgDP0xnd"
+    "tags": []
   },
   {
     "kakaoPlaceId": "683695874",
@@ -243810,12 +243959,38 @@
     "straightKm": 30.4,
     "driveMinutesEst": 41,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/E7zkUqNUtUb"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/E7zkUqNUtUb",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "수제 케이크",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트"
+      ],
+      "signatureMenu": "초코 포레스트 케이크",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 불가",
+      "photoSpot": 3,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "시트부터 크림까지 모두 수제인 케이크 맛집",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "1544788324",
@@ -243832,12 +244007,12 @@
     "straightKm": 30.47,
     "driveMinutesEst": 41,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/AxB2T28vBgz",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/AxB2T28vBgz"
+    "tags": []
   },
   {
     "kakaoPlaceId": "343763141",
@@ -243854,12 +244029,12 @@
     "straightKm": 26.13,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/prCreirHt7",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/prCreirHt7"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1323504749",
@@ -243876,12 +244051,47 @@
     "straightKm": 25.59,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/LjX6Us77jL2"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/LjX6Us77jL2",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "보메청담에서 운영하고 있는 베이커리 카페도 있어 식사 후",
+      "menuLevel": 3,
+      "mealTypes": [
+        "파스타",
+        "브런치",
+        "디저트",
+        "와인"
+      ],
+      "signatureMenu": "쉬림프 로제파스타",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "A",
+      "parkingEvidence": "무료주차, 무료발렛 지원",
+      "photoSpot": 3,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "신당역 파스타 맛집 보메청담 황학점, 세트메뉴부터 칵테일까지 분위기 좋은 레스토랑",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "디저트특화"
+    ],
+    "driveMinutes": 55,
+    "driveKm": 36.9,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "1303356772",
@@ -243898,12 +244108,12 @@
     "straightKm": 24.25,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/6eNZ3Pzvucr",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/6eNZ3Pzvucr"
+    "tags": []
   },
   {
     "kakaoPlaceId": "595329992",
@@ -243920,8 +244130,8 @@
     "straightKm": 25.81,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -243941,12 +244151,12 @@
     "straightKm": 27.57,
     "driveMinutesEst": 37,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.0건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/1vVHCFxh2p9",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/1vVHCFxh2p9"
+    "tags": []
   },
   {
     "kakaoPlaceId": "21526500",
@@ -243963,8 +244173,8 @@
     "straightKm": 25.9,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -243984,8 +244194,8 @@
     "straightKm": 24.94,
     "driveMinutesEst": 34,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -244005,12 +244215,12 @@
     "straightKm": 27.97,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.1건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/8fIrtyfnbh",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/8fIrtyfnbh"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1916077968",
@@ -244027,12 +244237,12 @@
     "straightKm": 30.59,
     "driveMinutesEst": 41,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.2건 < 6건",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4KwPMJalJdY",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4KwPMJalJdY"
+    "tags": []
   },
   {
     "kakaoPlaceId": "128075118",
@@ -244049,12 +244259,12 @@
     "straightKm": 28.54,
     "driveMinutesEst": 39,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": true,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/8kTHF7DGX71",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/8kTHF7DGX71"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1127074861",
@@ -244071,12 +244281,12 @@
     "straightKm": 28.54,
     "driveMinutesEst": 39,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.5건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/8kTHF7DGX71",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/8kTHF7DGX71"
+    "tags": []
   },
   {
     "kakaoPlaceId": "192633109",
@@ -244093,8 +244303,8 @@
     "straightKm": 33.66,
     "driveMinutesEst": 45,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -244114,12 +244324,40 @@
     "straightKm": 17.1,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/LPJlJD7pZBQ"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/LPJlJD7pZBQ",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 3,
+      "mealTypes": [
+        "수플레 팬케이크",
+        "브런치"
+      ],
+      "signatureMenu": "수플레 팬케이크",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차는 어려워 공영주차장에 주차 후 방문 필수~~!",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "브런치와 디저트를 한 공간에서 모두 해결하고 싶은 분들에게도 잘 맞을 것 같았어요.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "브런치카페",
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "570374102",
@@ -244136,12 +244374,38 @@
     "straightKm": 19.58,
     "driveMinutesEst": 26,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/IwFM6TOaRLJ"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/IwFM6TOaRLJ",
+    "attributes": {
+      "scale": "소형",
+      "seatsEstimate": 8,
+      "floors": 1,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트"
+      ],
+      "signatureMenu": "호지밤롤",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 불가",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "2인석 테이블 3-4개 정도 뿐인 화이트와 우드톤으로 작지만 깔끔한 공간이었다",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "26431813",
@@ -244158,12 +244422,12 @@
     "straightKm": 20.77,
     "driveMinutesEst": 28,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 20% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/1Rv75kkZFSL",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/1Rv75kkZFSL"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1330880324",
@@ -244180,12 +244444,12 @@
     "straightKm": 17.78,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.1건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/G4Rq4pU5Bo2",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/G4Rq4pU5Bo2"
+    "tags": []
   },
   {
     "kakaoPlaceId": "2142132677",
@@ -244223,12 +244487,12 @@
     "straightKm": 17.86,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.8건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/556hNDzRORT",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/556hNDzRORT"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1802799041",
@@ -244245,12 +244509,47 @@
     "straightKm": 16.19,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/2MePrB5XPxq"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/2MePrB5XPxq",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "빵부터 직접 만드는 브런치",
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "파스타",
+        "샌드위치",
+        "디저트"
+      ],
+      "signatureMenu": "구운 새우와 허브 오일 플레이트, 서원안길 라구 파스타, 바스크 치즈 케이크",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차 공간은 매장 내부에 약 3~4대 정도 이용할 수 있지만 공간이 넉넉한 편은... 주차는... 매장에 전화문의를 하거나 대체주차장으로 아미노 합정역 청년 주택주차장 에 주차하시면 2천원 주차지원 받으실 수 있어요",
+      "photoSpot": 3,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "합정 브런치카페 파스타 서원안길 합정은 1층과 2층을 아우르는 널찍한 규모의 대형 카페이자 브런치·양식 맛집인데요",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "디저트특화"
+    ],
+    "driveMinutes": 39,
+    "driveKm": 20.7,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "218418800",
@@ -244267,12 +244566,12 @@
     "straightKm": 19.88,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/H972YkowyTq",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/H972YkowyTq"
+    "tags": []
   },
   {
     "kakaoPlaceId": "834086713",
@@ -244289,8 +244588,8 @@
     "straightKm": 22.12,
     "driveMinutesEst": 30,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -244310,12 +244609,43 @@
     "straightKm": 15.35,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/2gQ0cWoVIhI"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/2gQ0cWoVIhI",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 3,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "망원 베이커리 카페",
+      "menuLevel": 3,
+      "mealTypes": [
+        "빵",
+        "케이크",
+        "브런치"
+      ],
+      "signatureMenu": "소금빵, 페스츄리, 머랭롤, 에그타르트",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 불가하여 서울 마포구 포은로6길 10 망원1동 주민센터 주차장 주차 가능",
+      "photoSpot": 5,
+      "teenAppeal": 5,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "강남의 베이커스트 브라운이 망원에 <더 베이커스트 망원> 으로 3층짜리 대형카페로 새로 생겼다해서 엄마와 브런치를 즐기러갔다",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "2133249478",
@@ -244332,12 +244662,38 @@
     "straightKm": 17.18,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/2NJfZ8KwUhZ"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/2NJfZ8KwUhZ",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "버터샌드와 다양한 구움과자를 판매하는 버터앤쉘터 연남점",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트"
+      ],
+      "signatureMenu": "버터샌드",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 전용 주차장이 따로 없어 매장 근처 공영 주차장 이용하시면 됩니다 :)",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "버터앤쉘터는 유럽 감성의 아늑한 카페로, 다양한 디저트를 선보이고 있다. 특히, 시그니처 메뉴인 버터샌드는 수제 카라멜과 특제 고메버터를 활용하여 풍부한 버터향을 느낄 수 있도록 제작",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "1444848888",
@@ -244354,12 +244710,43 @@
     "straightKm": 17.05,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/KNbsEyTbopp"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/KNbsEyTbopp",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "큐브파이, 스콘, 소금빵, 케이크 등",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "케이크",
+        "스콘",
+        "소금빵"
+      ],
+      "signatureMenu": "케이크",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "D",
+      "parkingEvidence": "마가렛 연남은 별도 주차 공간이 없어 근처 공영주차장을 이용했습니다.",
+      "photoSpot": 5,
+      "teenAppeal": 5,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "마가렛 연남은 1·2층 실내 및 야외 테라스가 있으며, 큐브파이, 스콘, 소금빵, 케이크 등 다양한 디저트를 판매하는 디저트 카페입니다.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "1965989704",
@@ -244376,12 +244763,42 @@
     "straightKm": 18.82,
     "driveMinutesEst": 25,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/35RJcsHSLBm"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/35RJcsHSLBm",
+    "attributes": {
+      "scale": "소형",
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "구움과자 전문",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "베이커리"
+      ],
+      "signatureMenu": "마들렌, 휘낭시에, 에그타르트",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "sk 리더스뷰 2단지 건물 지하주차장에 1시간 무료 주차 가능",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "구움과자 좋아하면 여긴 무조건 들려 공덕 플러피 베이크샵",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 33,
+    "driveKm": 24.1,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "12572993",
@@ -244398,12 +244815,12 @@
     "straightKm": 12.71,
     "driveMinutesEst": 17,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 2.8건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/2FzToZjOn4b",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/2FzToZjOn4b"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1111992867",
@@ -244420,12 +244837,12 @@
     "straightKm": 10.79,
     "driveMinutesEst": 15,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/9wsOzRqSaxs",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/9wsOzRqSaxs"
+    "tags": []
   },
   {
     "kakaoPlaceId": "437380166",
@@ -244442,12 +244859,12 @@
     "straightKm": 8.29,
     "driveMinutesEst": 11,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 2.8건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/B1H6ZXZLfjD",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/B1H6ZXZLfjD"
+    "tags": []
   },
   {
     "kakaoPlaceId": "286759014",
@@ -244464,12 +244881,46 @@
     "straightKm": 15.06,
     "driveMinutesEst": 20,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/8UCCRCV1UNB"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/8UCCRCV1UNB",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "구움과자 맛집",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "구움과자",
+        "찹쌀떡",
+        "과일산도"
+      ],
+      "signatureMenu": "두쫀쿠",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "주차는 2시간 무료",
+      "photoSpot": 3,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "금천구 디저트맛집 카페구움은 11시에 오픈하고 12시에 배달 주문을 받는데 인기 많은 디저트들은 1시 전에 다 빠지지 일찍 가서 사는 게 좋음",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "디저트특화"
+    ],
+    "driveMinutes": 39,
+    "driveKm": 22.4,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1261587325",
@@ -244486,12 +244937,12 @@
     "straightKm": 13.89,
     "driveMinutesEst": 19,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 26% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/e2oGlbGTev",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/e2oGlbGTev"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1274570517",
@@ -244529,12 +244980,12 @@
     "straightKm": 14.7,
     "driveMinutesEst": 20,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 24% < 30%",
     "ambiguousName": true,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/9j2ngCEOtrq",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/9j2ngCEOtrq"
+    "tags": []
   },
   {
     "kakaoPlaceId": "250942734",
@@ -244551,8 +245002,8 @@
     "straightKm": 14.5,
     "driveMinutesEst": 20,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -244572,12 +245023,12 @@
     "straightKm": 13.79,
     "driveMinutesEst": 19,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 4% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/6vGNSvdQDs0",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/6vGNSvdQDs0"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1014747005",
@@ -244594,12 +245045,44 @@
     "straightKm": 17.84,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/5tiBQr7nuAL"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/5tiBQr7nuAL",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "케이크",
+        "타르트"
+      ],
+      "signatureMenu": "도로도로 아인슈페너, 도로도로 아이스크림라떼",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차: 주차 가능. 최초 60분 무료 추가 요금 5분당 100원, 최대 6,000원 노량진역 노상 민영 주차장 1시간 무료 등록해줌",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "노량진역 8번 출구 바로 앞에 위치한 '도로도로커피숍'입니다. 내부는 우드톤으로 되어 있어서 편안했어요. 자리마다 콘센트도 있어서 노트북 작업하기... 2층규모의 대형카페라고요!!",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "디저트특화"
+    ],
+    "driveMinutes": 31,
+    "driveKm": 23.1,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "947380163",
@@ -244616,12 +245099,12 @@
     "straightKm": 19.77,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 2.6건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/5jLCMCz3zmk",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/5jLCMCz3zmk"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1968738340",
@@ -244638,12 +245121,12 @@
     "straightKm": 18.15,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 4% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/97Lr1VhDJi5",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/97Lr1VhDJi5"
+    "tags": []
   },
   {
     "kakaoPlaceId": "10451788",
@@ -244660,12 +245143,12 @@
     "straightKm": 18.13,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/2RzGvCZoTkT",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/2RzGvCZoTkT"
+    "tags": []
   },
   {
     "kakaoPlaceId": "987284338",
@@ -244682,12 +245165,12 @@
     "straightKm": 16.89,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 13% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/BzpfoLQMnmH",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/BzpfoLQMnmH"
+    "tags": []
   },
   {
     "kakaoPlaceId": "783839090",
@@ -244725,12 +245208,12 @@
     "straightKm": 14.77,
     "driveMinutesEst": 20,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 2.8건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/5sHSr12Nvb7",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/5sHSr12Nvb7"
+    "tags": []
   },
   {
     "kakaoPlaceId": "457994170",
@@ -244747,12 +245230,47 @@
     "straightKm": 28.32,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": true,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4DaNys2C5UH"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4DaNys2C5UH",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 3,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": "아이스크림 버터브레드",
+      "menuLevel": 3,
+      "mealTypes": [
+        "잠봉뵈르",
+        "허니브레드",
+        "아이스크림 버터브레드"
+      ],
+      "signatureMenu": "누라떼",
+      "viewStrength": 3,
+      "viewTypes": [
+        "산"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "A",
+      "parkingEvidence": "주차는 건너편에 아주 큰 공터가 있어서 그곳에 주차하시면 됩니다 20대 이상 주차 가능합니다.",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "기존 주택을 개조해서 만든 카페로 지하 1층부터 지상 2층까지 공간이 마련",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "브런치카페",
+      "뷰맛집"
+    ],
+    "driveMinutes": 49,
+    "driveKm": 40,
+    "tollWon": 4700
   },
   {
     "kakaoPlaceId": "1365425558",
@@ -244769,12 +245287,42 @@
     "straightKm": 23.3,
     "driveMinutesEst": 31,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3x50DcfHdO1"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3x50DcfHdO1",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "폼폼푸린 베이커리 카페",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "베이커리"
+      ],
+      "signatureMenu": "캐릭터빵, 푸딩",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": false,
+      "parkingGrade": "B",
+      "parkingEvidence": "신세계백화점 강남점 주차장 이용 (구매 금액별 무료 주차 적용)",
+      "photoSpot": 5,
+      "teenAppeal": 5,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "신세계백화점 강남점 지하 1층 스위트파크에 위치",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 45,
+    "driveKm": 29.8,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "804087867",
@@ -244791,12 +245339,12 @@
     "straightKm": 26.71,
     "driveMinutesEst": 36,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 10% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/6IlkTcCYoZ5",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/6IlkTcCYoZ5"
+    "tags": []
   },
   {
     "kakaoPlaceId": "619000766",
@@ -244813,12 +245361,47 @@
     "straightKm": 27.68,
     "driveMinutesEst": 37,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/5og5stDQkG0"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/5og5stDQkG0",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "당일 구운 베이커리",
+      "menuLevel": 3,
+      "mealTypes": [
+        "베이커리",
+        "디저트",
+        "브루잉 커피"
+      ],
+      "signatureMenu": "브루잉 커피",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "B",
+      "parkingEvidence": "주차 : 건물 지하 주차장 무료 (만차 시 인근 공영주차장)",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "다양한 베이커리와 브루잉 커피, 작품을 감상할 수 있는 갤러리 라운지까지 갖추고 있어",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "전시복합문화",
+      "디저트특화"
+    ],
+    "driveMinutes": 55,
+    "driveKm": 37.9,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "1549153926",
@@ -244835,12 +245418,12 @@
     "straightKm": 25.87,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/4scHB8ehbiO",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/4scHB8ehbiO"
+    "tags": []
   },
   {
     "kakaoPlaceId": "170705999",
@@ -244857,12 +245440,12 @@
     "straightKm": 25.64,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 20% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/9QPc8vutMFG",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/9QPc8vutMFG"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1753564399",
@@ -244879,12 +245462,50 @@
     "straightKm": 25.55,
     "driveMinutesEst": 34,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/1vZPBGGi7p3"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/1vZPBGGi7p3",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "베이커리 맛집",
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "디저트",
+        "베이커리"
+      ],
+      "signatureMenu": "새우 아보카도 토스트, 프렌치토스트",
+      "viewStrength": 3,
+      "viewTypes": [
+        "정원"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "B",
+      "parkingEvidence": "주차 2시간 무료 주차 발렛 - 1만원 필수",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "오전에 만나서 버거랑 토스트로 브런치를 먹고, 수다 떨다가 디저트에 차까지 야무지게 즐기고 온 날이에요.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "뷰맛집",
+      "정원마당형",
+      "디저트특화"
+    ],
+    "driveMinutes": 48,
+    "driveKm": 32.9,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "2139543219",
@@ -244901,12 +245522,36 @@
     "straightKm": 27.88,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "동네 카페 (성격 태그 0개)",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/1QhdnwgSkWi"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/1QhdnwgSkWi",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "도넛",
+      "menuLevel": 2,
+      "mealTypes": [
+        "도넛"
+      ],
+      "signatureMenu": "김도넛",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 : 주차 불가",
+      "photoSpot": 4,
+      "teenAppeal": 5,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "포장만 가능, 매장 내 취식 불가, 테이크아웃 전문",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": []
   },
   {
     "kakaoPlaceId": "1242914812",
@@ -244944,12 +245589,12 @@
     "straightKm": 23.35,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/GffUG9iFPaV",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/GffUG9iFPaV"
+    "tags": []
   },
   {
     "kakaoPlaceId": "731642099",
@@ -244966,8 +245611,8 @@
     "straightKm": 23.38,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 6% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -244987,12 +245632,45 @@
     "straightKm": 35.03,
     "driveMinutesEst": 47,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/H8dFqIdTpN1"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/H8dFqIdTpN1",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "매일 굽는 빵 종류가 정말 많고",
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "샌드위치",
+        "샐러드"
+      ],
+      "signatureMenu": "무화과깜빠뉴",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차는 건물 주차타워 이용 가능하나, 만차 시 인근 공영주차장을 이용해주세요!",
+      "photoSpot": 3,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "강동구 브런치카페 답게 여기 오핀카페 강동점 에서는 다양한 브런치 메뉴를 제공하고 있는데요",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페"
+    ],
+    "driveMinutes": 57,
+    "driveKm": 43.1,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "354580787",
@@ -245009,12 +245687,39 @@
     "straightKm": 37.25,
     "driveMinutesEst": 50,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/ECobh9bRnBS"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/ECobh9bRnBS",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 1,
+      "mealTypes": [],
+      "signatureMenu": null,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "무료주차시간은 최대 3시간 지원해주고 몰 전체 합산 최대 4시간까지 가능해요",
+      "photoSpot": null,
+      "teenAppeal": 0,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "챔피언1250 더 리버몰 강동점은 강동 고덕비즈밸리 아이파크 더리버몰에 위치하고 있어요. 더 리버몰 주차장을 이용하시면 되요. 무료주차시간은 최대 3시간 지원해주고 몰 전체 합산 최대 4시간까지 가능해요",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페"
+    ],
+    "driveMinutes": 59,
+    "driveKm": 47.2,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "2031521577",
@@ -245031,12 +245736,12 @@
     "straightKm": 34.02,
     "driveMinutesEst": 46,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 19% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/CHtMdjN712Z",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/CHtMdjN712Z"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1642028106",
@@ -245053,8 +245758,8 @@
     "straightKm": 34.03,
     "driveMinutesEst": 46,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -245074,12 +245779,43 @@
     "straightKm": 5.85,
     "driveMinutesEst": 8,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/FCN5KZGn3KI"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/FCN5KZGn3KI",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "치아바타 샌드위치",
+      "menuLevel": 3,
+      "mealTypes": [
+        "치아바타 샌드위치",
+        "잠봉뵈르",
+        "토마토 크림수프"
+      ],
+      "signatureMenu": "치아바타 샌드위치",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "전용 주차장은 따로 없어 근처 빈자리를 찾아 주차해야 해요",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "인천 가좌동 카페 몽플랫 치아바타 맛집 커피까지 맛있었던 후기",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "브런치카페"
+    ],
+    "driveMinutes": 26,
+    "driveKm": 9,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1177453290",
@@ -245117,12 +245853,43 @@
     "straightKm": 15.9,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/5Kw67135Gl5"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/5Kw67135Gl5",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 3,
+      "mealTypes": [
+        "샌드위치",
+        "디저트"
+      ],
+      "signatureMenu": "시그니처 카푸치노",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "스위트리아 건물 지하 1층 2시간 무료 가능 바로 앞 지상 공영주차장 상시 무료",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "햄치즈루꼴라 크로와상 샌드위치 비건메뉴, 예약, 무선인터넷, 포장, 배달, 대기공간, 남/녀 화장실 구분, 출입구 휠체어 이용가능, 장애인 주차구역",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "브런치카페",
+      "디저트특화"
+    ],
+    "driveMinutes": 38,
+    "driveKm": 22,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1131938356",
@@ -245139,12 +245906,12 @@
     "straightKm": 15.93,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 20% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/6d8ANFpYBlF",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/6d8ANFpYBlF"
+    "tags": []
   },
   {
     "kakaoPlaceId": "310927516",
@@ -245182,12 +245949,12 @@
     "straightKm": 1.09,
     "driveMinutesEst": 1,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 25% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/2TG59sqbQMB",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/2TG59sqbQMB"
+    "tags": []
   },
   {
     "kakaoPlaceId": "2062697240",
@@ -245204,12 +245971,12 @@
     "straightKm": 2.69,
     "driveMinutesEst": 4,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 2.0건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/9gyY9MhBmRk",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/9gyY9MhBmRk"
+    "tags": []
   },
   {
     "kakaoPlaceId": "16274372",
@@ -245226,12 +245993,12 @@
     "straightKm": 2.82,
     "driveMinutesEst": 4,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": true,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/LoxguV4m1e5",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/LoxguV4m1e5"
+    "tags": []
   },
   {
     "kakaoPlaceId": "520172625",
@@ -245248,12 +246015,12 @@
     "straightKm": 2.62,
     "driveMinutesEst": 4,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": true,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/LEOQO3pGt3G",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/LEOQO3pGt3G"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1039821566",
@@ -245270,12 +246037,12 @@
     "straightKm": 1.2,
     "driveMinutesEst": 2,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 24% < 30%",
     "ambiguousName": true,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/9rQ4gLhPxe0",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/9rQ4gLhPxe0"
+    "tags": []
   },
   {
     "kakaoPlaceId": "332852431",
@@ -245292,12 +246059,39 @@
     "straightKm": 2.66,
     "driveMinutesEst": 4,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/JWC4XbFurIn"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/JWC4XbFurIn",
+    "attributes": {
+      "scale": "소형",
+      "seatsEstimate": 4,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "소금빵 맛집",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "빵"
+      ],
+      "signatureMenu": "소금빵",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 불가. 인근 공영주차장 이용하기.",
+      "photoSpot": 3,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "부평 평리단길에 위치한 '도우앤듀' 부평 갈 때마다 꼭 들리는 소금빵 맛집 추천드릴게요",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "1089614735",
@@ -245314,8 +246108,8 @@
     "straightKm": 6,
     "driveMinutesEst": 8,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -245335,12 +246129,52 @@
     "straightKm": 22.88,
     "driveMinutesEst": 31,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/1PCWTaQlHf"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/1PCWTaQlHf",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "파스타",
+        "피자",
+        "빙수",
+        "디저트"
+      ],
+      "signatureMenu": "망고빙수",
+      "viewStrength": 5,
+      "viewTypes": [
+        "바다",
+        "정원"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "A",
+      "parkingEvidence": "마레 616에 도착하니 널찍한 주차장이 마련되어",
+      "photoSpot": 5,
+      "teenAppeal": 5,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "바다뷰를 만끽하면서 디저트와 빙수, 음료, 브런치까지 즐길 수 있는 마레 616 추천합니다! 파스타가 맛있어 보여서 갔는데 비주얼도 좋고 맛도 좋아서 너무 만족스러웠어요~~!",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "브런치카페",
+      "뷰맛집",
+      "정원마당형",
+      "디저트특화"
+    ],
+    "driveMinutes": 53,
+    "driveKm": 36.9,
+    "tollWon": 1700
   },
   {
     "kakaoPlaceId": "765416512",
@@ -245357,12 +246191,46 @@
     "straightKm": 11.09,
     "driveMinutesEst": 15,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/A3V6jhiSghX"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/A3V6jhiSghX",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 3,
+      "mealTypes": [
+        "크로플"
+      ],
+      "signatureMenu": "솔티크림라떼, 아몬드크림라떼, 크로플",
+      "viewStrength": 5,
+      "viewTypes": [
+        "바다",
+        "도심"
+      ],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "건물 옆 2대 가능 / 건물 앞 이면도로 주차가능 / 자유공원 공용주차장(무료) /주말에는 인성여고 운동장에 주차 가능",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "인천항을 바라보는 창가 자리 해가 기울 무렵에는 위크엔드 라운지 자유공원점에 들렀다. 인천항 뷰가 정말 예쁘고 카페 인테리어도 멋진... 1~2층 대형 감성 카페... 대표메뉴: 솔티크림라떼, 아몬드크림라떼, 크로플",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "브런치카페",
+      "뷰맛집"
+    ],
+    "driveMinutes": 40,
+    "driveKm": 16.7,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "822453588",
@@ -245379,12 +246247,37 @@
     "straightKm": 10.71,
     "driveMinutesEst": 14,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "동네 카페 (성격 태그 0개)",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/A8tTOE0iyJ2"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/A8tTOE0iyJ2",
+    "attributes": {
+      "scale": "소형",
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "빵 맛있고",
+      "menuLevel": 2,
+      "mealTypes": [
+        "커피",
+        "빵"
+      ],
+      "signatureMenu": "핸드드립 커피",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차불가(가까운 공영주차장에 대고...)",
+      "photoSpot": null,
+      "teenAppeal": 2,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "내부에 자리가 많진 않지만 진짜 이집은 숨은 커피맛집이라서 커피 고수들만 찾아올듯 싶어요",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": []
   },
   {
     "kakaoPlaceId": "2090522368",
@@ -245401,12 +246294,42 @@
     "straightKm": 9.12,
     "driveMinutesEst": 12,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/L7qvVgLwuxV"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/L7qvVgLwuxV",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "커피",
+        "디저트"
+      ],
+      "signatureMenu": "그레이라떼",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "방문 시 무료 주차 1시간 안내",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "커피와 디저트를 즐기고 왔는데 기대 이상으로 너무 맛있었던 그레이핍플 검단신도시점",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 30,
+    "driveKm": 12.5,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1873150539",
@@ -245423,12 +246346,42 @@
     "straightKm": 5.5,
     "driveMinutesEst": 7,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/AUsdhnJW5Kj"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/AUsdhnJW5Kj",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "베이커리 카페",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "베이커리"
+      ],
+      "signatureMenu": "시그니처 커피, 과일모찌, 에그타르트",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "B",
+      "parkingEvidence": "주차는 지하주차장에 가능하고 매장이용시 2시간 무료 (카페 내 패드로 셀프 등록)",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "루원시티 카페 마룬스위트｜대형 크리스마스트리와 시그니처 커피가 맛있는 베이커리 카페",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 20,
+    "driveKm": 7.6,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "22731619",
@@ -245445,8 +246398,8 @@
     "straightKm": 35.43,
     "driveMinutesEst": 48,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -245466,12 +246419,12 @@
     "straightKm": 32.09,
     "driveMinutesEst": 43,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 5.1건 < 6건",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/7Xu5RHH1bfi",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/7Xu5RHH1bfi"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1786820850",
@@ -245509,12 +246462,42 @@
     "straightKm": 34.98,
     "driveMinutesEst": 47,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/6fVzQOyoqtx"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/6fVzQOyoqtx",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "프랑스 셰프가 직접 만드는 비엔나 빵",
+      "menuLevel": 2,
+      "mealTypes": [
+        "빵"
+      ],
+      "signatureMenu": "비엔나 빵",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "?",
+      "parkingEvidence": "",
+      "photoSpot": 3,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "프랑스 셰프가 직접 만드는 비엔나 빵, 프랑스 인이 운영하는 빵집, 통창이 맘에든다. 테이블 2층에 마련되있어서 편히쉬다간다, 야외 테라스도 있어서 공간이 무쟈게 넓음",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리"
+    ],
+    "driveMinutes": 56,
+    "driveKm": 48,
+    "tollWon": 1900
   },
   {
     "kakaoPlaceId": "19539402",
@@ -245531,12 +246514,43 @@
     "straightKm": 41.03,
     "driveMinutesEst": 55,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/313DDiGm3KV"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/313DDiGm3KV",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "하얀풍차제과점",
+      "menuLevel": 2,
+      "mealTypes": [
+        "빵",
+        "케이크",
+        "디저트"
+      ],
+      "signatureMenu": "화이트롤, 명란소금빵, 황치즈바게트",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "주차: 건물지하주차장 1시간 반 지원",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "하얀풍차제과 망포역점 메뉴: 화이트롤, 명란소금빵, 만득이, 초코바게트 등",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 67,
+    "driveKm": 50.8,
+    "tollWon": 2300
   },
   {
     "kakaoPlaceId": "1275914452",
@@ -245553,8 +246567,8 @@
     "straightKm": 41.58,
     "driveMinutesEst": 56,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -245574,12 +246588,12 @@
     "straightKm": 40.05,
     "driveMinutesEst": 54,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 4.2건 < 6건",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/x1dPvZFcQX",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/x1dPvZFcQX"
+    "tags": []
   },
   {
     "kakaoPlaceId": "121801145",
@@ -245596,12 +246610,12 @@
     "straightKm": 35.98,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/IbFpKw0qkFm",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/IbFpKw0qkFm"
+    "tags": []
   },
   {
     "kakaoPlaceId": "591798448",
@@ -245618,12 +246632,12 @@
     "straightKm": 33.17,
     "driveMinutesEst": 45,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.6건 < 6건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/DANDvV0Lgf4",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/DANDvV0Lgf4"
+    "tags": []
   },
   {
     "kakaoPlaceId": "10512430",
@@ -245640,12 +246654,48 @@
     "straightKm": 32.66,
     "driveMinutesEst": 44,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/4ck4rw9IMTa"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/4ck4rw9IMTa",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "전통차",
+        "디저트",
+        "빙수",
+        "단팥죽"
+      ],
+      "signatureMenu": "쌍화차, 대추차, 단팥죽",
+      "viewStrength": 5,
+      "viewTypes": [
+        "정원"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "A",
+      "parkingEvidence": "주차 공간이 있으며, 입구에... 주차장도 넓고 분위기도 좋은 한옥카페 발견했어요. 앞 마당에 20-30대 가능",
+      "photoSpot": 4,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "멋스러운 조선 중기 전통 한옥에서 자연의 소리를 들으며 온전한 휴식을 취할 수 있는 카페에요. 정원이 아름다워서 힐링하기 좋은 카페입니다.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "뷰맛집",
+      "정원마당형",
+      "디저트특화"
+    ],
+    "driveMinutes": 53,
+    "driveKm": 46.9,
+    "tollWon": 2800
   },
   {
     "kakaoPlaceId": "1571356950",
@@ -245662,12 +246712,12 @@
     "straightKm": 37.17,
     "driveMinutesEst": 50,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 4.2건 < 6건",
     "ambiguousName": true,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/FpGHlLwzc14",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/FpGHlLwzc14"
+    "tags": []
   },
   {
     "kakaoPlaceId": "51229374",
@@ -245684,12 +246734,44 @@
     "straightKm": 36.51,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/GorzDbVn0EQ"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/GorzDbVn0EQ",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "스콘 맛집으로 유명한 은비스브레드",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "스콘",
+        "휘낭시에",
+        "구움과자"
+      ],
+      "signatureMenu": "스콘",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차 : 전용 주차장 없음, 근처 의정부역 환승공영주차장에 주차하고 오셔야 해요!",
+      "photoSpot": null,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "의정부 스콘 맛집으로 유명한 은비스브레드 본점이에요~♡",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 47,
+    "driveKm": 48.2,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "1982919504",
@@ -245706,12 +246788,52 @@
     "straightKm": 23.96,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/E0T1duyVnKv"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/E0T1duyVnKv",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 4,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "베이커리 카페",
+      "menuLevel": 3,
+      "mealTypes": [
+        "화덕피자",
+        "샌드위치",
+        "샐러드",
+        "스프",
+        "베이글",
+        "빵",
+        "에그타르트",
+        "명란바게트",
+        "잠봉뵈르"
+      ],
+      "signatureMenu": "화덕피자",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "구매 금액별 주차시간 차등지원으로 곧 바뀔 예정, 1만원 이상 구매시 30분 무료, 3만원 이상 구매시 최대 2대까지 3시간 무료 주차, 5만원 이상 구매시 최대 3대까지 3시간 무료 주차",
+      "photoSpot": 3,
+      "teenAppeal": 4,
+      "stayDuration": "3시간",
+      "confidence": 1,
+      "evidence": "안양 인덕원 대형 베이커리카페 헤이도우, 총 3-4층으로 이루어진 대형카페입니다, 브런치 메뉴는 다양하지만 화덕피자를 비롯하여 샌드위치와 샐러드 그리고 스프등이 있습니다",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "디저트특화"
+    ],
+    "driveMinutes": 42,
+    "driveKm": 29.3,
+    "tollWon": 900
   },
   {
     "kakaoPlaceId": "26851938",
@@ -245728,12 +246850,42 @@
     "straightKm": 24.44,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/JyqvTxO9JZ2"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/JyqvTxO9JZ2",
+    "attributes": {
+      "scale": "소형",
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "르뱅쿠키와 티그레도 있다",
+      "menuLevel": 2,
+      "mealTypes": [
+        "커피",
+        "디저트"
+      ],
+      "signatureMenu": "핸드드립 커피",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "가게 앞 한두 대 주차 가능",
+      "photoSpot": null,
+      "teenAppeal": 2,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "로스팅 챔피언이 운영하는 안양 로스터리 카페로 커피 좋아하는 분들에게는 이미 유명한 곳인데요, 르뱅쿠키와 티그레도 있다.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 39,
+    "driveKm": 32.2,
+    "tollWon": 900
   },
   {
     "kakaoPlaceId": "1989455679",
@@ -245771,12 +246923,12 @@
     "straightKm": 1.59,
     "driveMinutesEst": 2,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.8건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/J9G82QKhDLx",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/J9G82QKhDLx"
+    "tags": []
   },
   {
     "kakaoPlaceId": "40445883",
@@ -245793,12 +246945,12 @@
     "straightKm": 10.86,
     "driveMinutesEst": 15,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 24% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/JsbkWv8wgo",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/JsbkWv8wgo"
+    "tags": []
   },
   {
     "kakaoPlaceId": "722922319",
@@ -245815,12 +246967,12 @@
     "straightKm": 16.56,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.9건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3luw111EOkl",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3luw111EOkl"
+    "tags": []
   },
   {
     "kakaoPlaceId": "745626601",
@@ -245858,8 +247010,8 @@
     "straightKm": 66.94,
     "driveMinutesEst": 90,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -245879,12 +247031,45 @@
     "straightKm": 51.97,
     "driveMinutesEst": 70,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/4XIKKXWzN1D"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/4XIKKXWzN1D",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트"
+      ],
+      "signatureMenu": "흑임자 크림라떼",
+      "viewStrength": 3,
+      "viewTypes": [
+        "정원"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "A",
+      "parkingEvidence": "사리당은 바로 맞은편에 주차장이 마련되어 있고 공간도 넓어서 주차",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "고즈넉한 한옥 감성과 조용한 시골 마을 풍경이 어우러져 복잡한 일상에서 벗어나 여유를 즐기기 정말 좋았던 곳이에요",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "뷰맛집",
+      "정원마당형",
+      "디저트특화"
+    ],
+    "driveMinutes": 78,
+    "driveKm": 69.2,
+    "tollWon": 4600
   },
   {
     "kakaoPlaceId": "878947845",
@@ -245901,12 +247086,12 @@
     "straightKm": 55.51,
     "driveMinutesEst": 75,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 4% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/7niRV8cbtIV",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/7niRV8cbtIV"
+    "tags": []
   },
   {
     "kakaoPlaceId": "958403143",
@@ -245923,12 +247108,12 @@
     "straightKm": 54.03,
     "driveMinutesEst": 73,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 14% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/LaT90ym9qXw",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/LaT90ym9qXw"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1375245340",
@@ -245945,8 +247130,8 @@
     "straightKm": 51.01,
     "driveMinutesEst": 69,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 6% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -245966,12 +247151,12 @@
     "straightKm": 23.96,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.1건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/5oYziN6ckfZ",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/5oYziN6ckfZ"
+    "tags": []
   },
   {
     "kakaoPlaceId": "33555735",
@@ -245988,12 +247173,12 @@
     "straightKm": 20.76,
     "driveMinutesEst": 28,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 10% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/3KUi2tZXHa0",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/3KUi2tZXHa0"
+    "tags": []
   },
   {
     "kakaoPlaceId": "392670920",
@@ -246031,12 +247216,41 @@
     "straightKm": 24.51,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/DQVe7TBvaUx"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/DQVe7TBvaUx",
+    "attributes": {
+      "scale": "중형",
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "초코칩스콘, 티라미수아포가토",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트"
+      ],
+      "signatureMenu": "초코칩스콘, 티라미수아포가토",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차: 건물 옆에 1~2대 정도 가능한거 같았어요!",
+      "photoSpot": 3,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "지정타 디저트카페 카페인스는 요러코롬 주차공간도 있었어요! 생각보다 매장이 엄청 크고 넓고 좌석도 많당!",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 38,
+    "driveKm": 31.9,
+    "tollWon": 2100
   },
   {
     "kakaoPlaceId": "1944712671",
@@ -246053,12 +247267,42 @@
     "straightKm": 23.89,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/CCRwePTrEde"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/CCRwePTrEde",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트"
+      ],
+      "signatureMenu": "플랫화이트",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차는 매장 앞이나 위쪽 공영주차장을 이용하니 참고하세요. (넉넉친 않아요)",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "오픈한 지 3일 밖에 안 된 과천 신상 대형 카페 스티머스커피하우스",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "디저트특화"
+    ],
+    "driveMinutes": 45,
+    "driveKm": 37.3,
+    "tollWon": 2100
   },
   {
     "kakaoPlaceId": "1425981591",
@@ -246075,12 +247319,12 @@
     "straightKm": 55.01,
     "driveMinutesEst": 74,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.7건 < 8건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/HGCSR0JR22z",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/HGCSR0JR22z"
+    "tags": []
   },
   {
     "kakaoPlaceId": "730019820",
@@ -246097,8 +247341,8 @@
     "straightKm": 36.2,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -246118,12 +247362,12 @@
     "straightKm": 16.29,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.9건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/LlH1Gs7GY84",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/LlH1Gs7GY84"
+    "tags": []
   },
   {
     "kakaoPlaceId": "51918179",
@@ -246140,8 +247384,8 @@
     "straightKm": 19.96,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -246161,12 +247405,12 @@
     "straightKm": 15.86,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/2nUsxidaO5a",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/2nUsxidaO5a"
+    "tags": []
   },
   {
     "kakaoPlaceId": "100456437",
@@ -246183,12 +247427,12 @@
     "straightKm": 16.52,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 17% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/L0Tr7TOiDQj",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/L0Tr7TOiDQj"
+    "tags": []
   },
   {
     "kakaoPlaceId": "963984454",
@@ -246205,12 +247449,12 @@
     "straightKm": 18.3,
     "driveMinutesEst": 25,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/7bUpGkjn2Nd",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/7bUpGkjn2Nd"
+    "tags": []
   },
   {
     "kakaoPlaceId": "68834282",
@@ -246227,12 +247471,12 @@
     "straightKm": 8.94,
     "driveMinutesEst": 12,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.0건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/HAaLeP6uKTi",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/HAaLeP6uKTi"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1848063805",
@@ -246249,8 +247493,8 @@
     "straightKm": 24.3,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -246270,12 +247514,46 @@
     "straightKm": 28.46,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/Cn8fjwd6ymd"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/Cn8fjwd6ymd",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "커피",
+        "디저트"
+      ],
+      "signatureMenu": "코코넛커피",
+      "viewStrength": 3,
+      "viewTypes": [
+        "산"
+      ],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "평일에는 주차가 무료이고, 주말, 공휴일은 금액별 주차시간 제공해요.",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "백운호수와 바라산의 풍경속 의왕 커피 맛집 정지영커피로스터즈 롯데프리미엄아울렛 의왕점 탄탄한 카페라떼를 손에 들고 바라산이 펼쳐지는 아름다운 풍경 속을 거닐어 보세요.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "뷰맛집",
+      "디저트특화"
+    ],
+    "driveMinutes": 41,
+    "driveKm": 37.8,
+    "tollWon": 900
   },
   {
     "kakaoPlaceId": "659951853",
@@ -246292,12 +247570,38 @@
     "straightKm": 25.36,
     "driveMinutesEst": 34,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "동네 카페 (성격 태그 0개)",
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3na9GZD7Dd1"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3na9GZD7Dd1",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "와플, 크로플, 떡플 등 디저트 메뉴 위주",
+      "menuLevel": 2,
+      "mealTypes": [
+        "와플",
+        "크로플",
+        "떡플"
+      ],
+      "signatureMenu": "햅쌀와플, 누텔라와플, 호박인절미 떡플",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "?",
+      "parkingEvidence": "",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.8,
+      "evidence": "평소 와플을 좋아하는 편이라 어떤 메뉴가 있는지 궁금하더라고요 ㅎㅎ",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": []
   },
   {
     "kakaoPlaceId": "1407060805",
@@ -246314,12 +247618,12 @@
     "straightKm": 28.91,
     "driveMinutesEst": 39,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 2.5건 < 4건",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/DIGt04pQtxR",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/DIGt04pQtxR"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1405264382",
@@ -246336,12 +247640,12 @@
     "straightKm": 25.5,
     "driveMinutesEst": 34,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4ovHc1VsdM6",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4ovHc1VsdM6"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1367177878",
@@ -246358,12 +247662,12 @@
     "straightKm": 36.59,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.2건 < 6건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/Aw6JynQxgSW",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/Aw6JynQxgSW"
+    "tags": []
   },
   {
     "kakaoPlaceId": "636522576",
@@ -246380,12 +247684,48 @@
     "straightKm": 41.55,
     "driveMinutesEst": 56,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/3uCKZlc4zh1"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/3uCKZlc4zh1",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "피자",
+        "파스타",
+        "리조또"
+      ],
+      "signatureMenu": "하몽 루꼴라 피자, 마르게리따 피자",
+      "viewStrength": 5,
+      "viewTypes": [
+        "강"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "A",
+      "parkingEvidence": "주차는 매장앞 공터에 주차장이 있어서 주차하고 편하게 이용하시면 됩니다.",
+      "photoSpot": 3,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "하남 한강뷰 카페 드로게리아 매장정보 위치 경기 하남시 미사동로 102-17 드로게리아",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "브런치카페",
+      "뷰맛집"
+    ],
+    "driveMinutes": 64,
+    "driveKm": 52.4,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "1463972437",
@@ -246402,12 +247742,12 @@
     "straightKm": 41.3,
     "driveMinutesEst": 56,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 14% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/8a6SaA7T8Sw",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/8a6SaA7T8Sw"
+    "tags": []
   },
   {
     "kakaoPlaceId": "583990762",
@@ -246424,12 +247764,12 @@
     "straightKm": 45.15,
     "driveMinutesEst": 61,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 18% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/5JvvxHwMK59",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/5JvvxHwMK59"
+    "tags": []
   },
   {
     "kakaoPlaceId": "103835310",
@@ -246446,12 +247786,48 @@
     "straightKm": 33.71,
     "driveMinutesEst": 46,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/GOKjLVO2gZN"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/GOKjLVO2gZN",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "대형 베이커리 카페였습니다",
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "팟타이",
+        "파스타",
+        "커피",
+        "디저트"
+      ],
+      "signatureMenu": "레몬커스터드 티라미수",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "주말에 다녀왔는데 사람이 많아서 자리가 없었으니 참고하세요. 주차 대기시간이... 카페 건물보다 더 아래에 있는 공터에 주차하고 걸어서 카페까지 약 10분 정도 이동했는데요.",
+      "photoSpot": 5,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "마지모우는 커피뿐만 아니라 식사 메뉴까지 함께 즐길 수 있는 공간이라 더욱 기억에 남았어요. 이번에는 팟타이와 파스타, 커피까지 즐기고 온 용인 마지모우 방문 후기를 소개해... 용인 수지 대형카페 마지모우",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "디저트특화"
+    ],
+    "driveMinutes": 56,
+    "driveKm": 48.9,
+    "tollWon": 3100
   },
   {
     "kakaoPlaceId": "1254334018",
@@ -246468,12 +247844,53 @@
     "straightKm": 21.59,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/BtvwNHN7eaJ"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/BtvwNHN7eaJ",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 3,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "베이커리 카페",
+      "menuLevel": 3,
+      "mealTypes": [
+        "빵",
+        "피자",
+        "파스타",
+        "디저트",
+        "커피",
+        "음료"
+      ],
+      "signatureMenu": "쪽파크림베이글",
+      "viewStrength": 3,
+      "viewTypes": [
+        "호수",
+        "정원"
+      ],
+      "outdoorSeating": null,
+      "parkingGrade": "A",
+      "parkingEvidence": "매장 전용 주차 공간이 매우 넓게 마련되어 있어",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "식사부터 디저트와 차담까지 한 공간에서 이어갈 수 있다는 것이 파주 쟈빠따의 큰 매력으로 느껴졌습니다. 창밖으로 연못이 넓게 보여서 경치 구경하며 수다 떨기 딱 좋았습니다. 3층 규모 건물 전체를 카페로 쓰는 대형 베이커리 카페입니다.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "뷰맛집",
+      "디저트특화"
+    ],
+    "driveMinutes": 42,
+    "driveKm": 38.2,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "612964582",
@@ -246490,12 +247907,12 @@
     "straightKm": 22.28,
     "driveMinutesEst": 30,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 22% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/6nFdzxpXZBA",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/6nFdzxpXZBA"
+    "tags": []
   },
   {
     "kakaoPlaceId": "175057138",
@@ -246512,12 +247929,47 @@
     "straightKm": 21.65,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/88ynA3a6B3Q"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/88ynA3a6B3Q",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "프랑스 가정식",
+        "파스타",
+        "잠봉 갈레트",
+        "문어 파피요트"
+      ],
+      "signatureMenu": "잠봉 갈레트, 문어 파피요트",
+      "viewStrength": 3,
+      "viewTypes": [
+        "도심"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차는 가게 옆 2대 주차 가능",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "재미니인파리는 파주 운정 동패동에 위치한 프렌치 스타일 레스토랑이에요. 무엇보다 이곳은 통창으로 보이는 바깥 풍경이 정말 예뻤어요.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "브런치카페"
+    ],
+    "driveMinutes": 38,
+    "driveKm": 33.4,
+    "tollWon": 900
   },
   {
     "kakaoPlaceId": "298604859",
@@ -246534,12 +247986,12 @@
     "straightKm": 71.73,
     "driveMinutesEst": 97,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/LhdqjfBr9AU",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/LhdqjfBr9AU"
+    "tags": []
   },
   {
     "kakaoPlaceId": "1308641329",
@@ -246556,12 +248008,39 @@
     "straightKm": 61.95,
     "driveMinutesEst": 84,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/6dWqvqNo6i1"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/6dWqvqNo6i1",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 1,
+      "mealTypes": [],
+      "signatureMenu": null,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "A",
+      "parkingEvidence": "주차의 경우 매장 앞 주차공간 넉넉하게 마련되어 있으니 편하게 방문하시면 되구요 공간이 부족하면 카페 근처 넓은 공터가 있어 수백대도 주차가 가능한 공간이라 주차는 넉넉하게 가능하니 가능한만큼 자차로 방문하시면 될 것 같습니다",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "카페가 2층까지 있어서 내부도 꽤 넓고 동선이 여유롭게 배치되어 있어",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페"
+    ],
+    "driveMinutes": 80,
+    "driveKm": 78.5,
+    "tollWon": 2800
   },
   {
     "kakaoPlaceId": "10635254",
@@ -246578,8 +248057,8 @@
     "straightKm": 62.07,
     "driveMinutesEst": 84,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -246599,8 +248078,8 @@
     "straightKm": 78.09,
     "driveMinutesEst": 105,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": true,
     "attributes": null,
     "tags": []
@@ -246620,12 +248099,46 @@
     "straightKm": 68.19,
     "driveMinutesEst": 92,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/LI6ikzKvYbP"
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/LI6ikzKvYbP",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "베이커리 카페",
+      "menuLevel": 3,
+      "mealTypes": [
+        "브런치",
+        "베이커리",
+        "커피",
+        "음료"
+      ],
+      "signatureMenu": "명란 소금빵",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "A",
+      "parkingEvidence": "매장 앞 전용 주차장 있음. 약 100여 대 주차 가능",
+      "photoSpot": 5,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "안성 브런치 베이커리 대형카페 크로메종",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페"
+    ],
+    "driveMinutes": 84,
+    "driveKm": 92.9,
+    "tollWon": 5100
   },
   {
     "kakaoPlaceId": "1956054779",
@@ -246642,12 +248155,12 @@
     "straightKm": 68.28,
     "driveMinutesEst": 92,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 4% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/8akrcbnGGKm",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/8akrcbnGGKm"
+    "tags": []
   },
   {
     "kakaoPlaceId": "447649553",
@@ -246664,12 +248177,50 @@
     "straightKm": 27.87,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/KvVzLKhFLKe"
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/KvVzLKhFLKe",
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "베이커리 카페",
+      "menuLevel": 3,
+      "mealTypes": [
+        "빵",
+        "케이크",
+        "샌드위치",
+        "브런치"
+      ],
+      "signatureMenu": "크림라떼, 망고빙수",
+      "viewStrength": 5,
+      "viewTypes": [
+        "논밭"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "A",
+      "parkingEvidence": "매장 앞 전용 주차장 완비 (주차 공간 엄청 넓고",
+      "photoSpot": 5,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 1,
+      "evidence": "창밖으로는 정겨운 논밭을 구경하고, 여기에 크리스마스트리와 거울 포토존까지 있으니 눈도 카메라도 바쁜 하루였네요",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페",
+      "대형베이커리",
+      "브런치카페",
+      "뷰맛집",
+      "디저트특화"
+    ],
+    "driveMinutes": 50,
+    "driveKm": 40.4,
+    "tollWon": 900
   },
   {
     "kakaoPlaceId": "745195823",
@@ -246686,12 +248237,48 @@
     "straightKm": 15.76,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/JvBwzyuX53b"
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/JvBwzyuX53b",
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "베이글 명소",
+      "menuLevel": 2,
+      "mealTypes": [
+        "베이글",
+        "케이크",
+        "쿠키",
+        "디저트"
+      ],
+      "signatureMenu": "후르츠 베이글",
+      "viewStrength": 3,
+      "viewTypes": [
+        "정원"
+      ],
+      "outdoorSeating": true,
+      "parkingGrade": "B",
+      "parkingEvidence": "주차 정보 상가 건물 지하 주차장 무료 이용 가능 (만차 시 인근 장기2공영주차장... 주차는 소굴속 김포장기 바로 맞은편에 있는 공영주차장 이용했구요! 공휴일은 무료개방, 평소엔 1시간 기본 무료라고 되어 있었어요!",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "정직한 재료와 매일 구워내는 신선함 덕분에 이미 동네 주민들 사이에서는 입소문이 자자하며, 진정한 김포맛집이자 대표적인 김포카페로 손... 카페 앞 노란 은행나무와 카페가 너무 잘 어울려서 화보처럼 멋지더라구요",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "뷰맛집",
+      "정원마당형",
+      "디저트특화"
+    ],
+    "driveMinutes": 33,
+    "driveKm": 26,
+    "tollWon": 900
   },
   {
     "kakaoPlaceId": "2050314497",
@@ -246708,12 +248295,12 @@
     "straightKm": 16.08,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 6% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/JgNOAwME1d6",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/JgNOAwME1d6"
+    "tags": []
   },
   {
     "kakaoPlaceId": "230938107",
@@ -246730,12 +248317,44 @@
     "straightKm": 47.4,
     "driveMinutesEst": 64,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
-    "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/J9L9bhezIfD"
+    "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/J9L9bhezIfD",
+    "attributes": {
+      "scale": "소형",
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "쌀 휘낭시에 전문점",
+      "menuLevel": 2,
+      "mealTypes": [
+        "디저트",
+        "휘낭시에",
+        "쌀버터떡",
+        "빙수"
+      ],
+      "signatureMenu": "쌀 휘낭시에",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "매장 앞 공간 협소 인근 영천동 공영주차장 이용 추천",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "엘더프랑은 100% 아몬드 가루, 사탕수수 원당, 국내산 천일염으로 만든 글루텐 프리 쌀 휘낭시에예요.",
+      "extractedAt": "2026-11-30T02:48:01.756Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "디저트특화"
+    ],
+    "driveMinutes": 62,
+    "driveKm": 59.3,
+    "tollWon": 3600
   },
   {
     "kakaoPlaceId": "786737555",
@@ -246752,12 +248371,12 @@
     "straightKm": 40.97,
     "driveMinutesEst": 55,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.3건 < 6건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/BAzSvcGbm3g",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/BAzSvcGbm3g"
+    "tags": []
   },
   {
     "kakaoPlaceId": "875246590",
@@ -246774,8 +248393,8 @@
     "straightKm": 46.06,
     "driveMinutesEst": 62,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -246795,12 +248414,12 @@
     "straightKm": 45.61,
     "driveMinutesEst": 62,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 3.2건 < 6건",
     "ambiguousName": false,
+    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/9p6GVEfE9cV",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/9p6GVEfE9cV"
+    "tags": []
   },
   {
     "kakaoPlaceId": "94502210",
@@ -246817,12 +248436,12 @@
     "straightKm": 37.06,
     "driveMinutesEst": 50,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 4% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3rtJIqMroEN",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3rtJIqMroEN"
+    "tags": []
   },
   {
     "kakaoPlaceId": "2133846945",
@@ -246839,12 +248458,12 @@
     "straightKm": 43.17,
     "driveMinutesEst": 58,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
+    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/10yuhPHkLq3",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/10yuhPHkLq3"
+    "tags": []
   },
   {
     "kakaoPlaceId": "586509410",
@@ -246861,11 +248480,11 @@
     "straightKm": 56.59,
     "driveMinutesEst": 76,
     "firstSeenAt": "2026-11-30T00:54:34.366Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 5.0건 < 8건",
     "ambiguousName": false,
+    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/E5gkqPdx4De",
     "attributes": null,
-    "tags": [],
-    "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/E5gkqPdx4De"
+    "tags": []
   }
 ]
