@@ -618738,12 +618738,31 @@
     "straightKm": 3.42,
     "driveMinutesEst": 5,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/7xbN3uethNs",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "일식",
+      "evidence": "카카오 분류: 음식점 > 일식 > 초밥,롤",
+      "parkingGrade": "B",
+      "parkingEvidence": "호정프라자 입구 검색 후 지하주차장에 주차하면 되고 최대 2시간 무료 주차도 가능한 곳이랍니다",
+      "hasRoom": null,
+      "reservable": null,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "teenAppeal": 3,
+      "confidence": 1,
+      "extractedAt": "2026-12-03T21:19:09.724Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "일식"
+    ],
+    "driveMinutes": 14,
+    "driveKm": 4.5,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "27266061",
