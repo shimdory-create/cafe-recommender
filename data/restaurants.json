@@ -609265,6 +609265,9 @@
     "phone": "0507-1476-9037",
     "straightKm": 24.13,
     "driveMinutesEst": 33,
+    "driveMinutes": 45,
+    "driveKm": 31.8,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -609288,10 +609291,7 @@
     "tags": [
       "중식",
       "예약가능"
-    ],
-    "driveMinutes": 45,
-    "driveKm": 31.8,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "9130101",
@@ -609391,8 +609391,8 @@
     "straightKm": 21.61,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -609433,6 +609433,9 @@
     "phone": "02-2264-0847",
     "straightKm": 23.82,
     "driveMinutesEst": 32,
+    "driveMinutes": 39,
+    "driveKm": 29.6,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -609455,10 +609458,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 39,
-    "driveKm": 29.6,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1024788121",
@@ -609496,6 +609496,9 @@
     "phone": "02-730-7773",
     "straightKm": 21.36,
     "driveMinutesEst": 29,
+    "driveMinutes": 35,
+    "driveKm": 27,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -609520,10 +609523,7 @@
       "중식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 35,
-    "driveKm": 27,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "853028118",
@@ -609705,6 +609705,9 @@
     "phone": "010-5267-4647",
     "straightKm": 25.39,
     "driveMinutesEst": 34,
+    "driveMinutes": 42,
+    "driveKm": 36.9,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -609729,10 +609732,7 @@
       "중식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 42,
-    "driveKm": 36.9,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1921616064",
@@ -609771,8 +609771,8 @@
     "straightKm": 20.14,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.5건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/GFpMphCetWq",
     "attributes": null,
@@ -609792,6 +609792,9 @@
     "phone": "02-6247-2001",
     "straightKm": 20.22,
     "driveMinutesEst": 27,
+    "driveMinutes": 32,
+    "driveKm": 25.9,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -609816,10 +609819,7 @@
       "중식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 25.9,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1968442737",
@@ -609875,6 +609875,9 @@
     "phone": "0507-1346-1516",
     "straightKm": 19.79,
     "driveMinutesEst": 27,
+    "driveMinutes": 33,
+    "driveKm": 25.6,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -609898,10 +609901,7 @@
     "tags": [
       "일식",
       "룸있음"
-    ],
-    "driveMinutes": 33,
-    "driveKm": 25.6,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1532288191",
@@ -609917,6 +609917,9 @@
     "phone": "02-797-7688",
     "straightKm": 20.37,
     "driveMinutesEst": 27,
+    "driveMinutes": 32,
+    "driveKm": 25.8,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -609941,10 +609944,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 25.8,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "26477538",
@@ -609960,6 +609960,9 @@
     "phone": "02-794-2195",
     "straightKm": 19.83,
     "driveMinutesEst": 27,
+    "driveMinutes": 33,
+    "driveKm": 25.5,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -609983,10 +609986,7 @@
     "tags": [
       "고기구이",
       "룸있음"
-    ],
-    "driveMinutes": 33,
-    "driveKm": 25.5,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1995791949",
@@ -610067,8 +610067,8 @@
     "straightKm": 20.01,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -610087,6 +610087,9 @@
     "phone": null,
     "straightKm": 20.69,
     "driveMinutesEst": 28,
+    "driveMinutes": 34,
+    "driveKm": 26.2,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -610111,10 +610114,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 34,
-    "driveKm": 26.2,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "817627578",
@@ -610130,6 +610130,9 @@
     "phone": "0507-1480-4998",
     "straightKm": 20.37,
     "driveMinutesEst": 27,
+    "driveMinutes": 32,
+    "driveKm": 25.8,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -610155,10 +610158,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 25.8,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "171054078",
@@ -610275,6 +610275,9 @@
     "phone": null,
     "straightKm": 27.31,
     "driveMinutesEst": 37,
+    "driveMinutes": 38,
+    "driveKm": 35.2,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -610299,10 +610302,7 @@
       "중식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 38,
-    "driveKm": 35.2,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1871272159",
@@ -610319,8 +610319,8 @@
     "straightKm": 25.76,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/2xnZTr3r0Ky",
     "attributes": null,
@@ -610341,8 +610341,8 @@
     "straightKm": 27.07,
     "driveMinutesEst": 37,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -610465,6 +610465,9 @@
     "phone": null,
     "straightKm": 27.35,
     "driveMinutesEst": 37,
+    "driveMinutes": 38,
+    "driveKm": 35.2,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -610488,10 +610491,7 @@
     "tags": [
       "일식",
       "예약가능"
-    ],
-    "driveMinutes": 38,
-    "driveKm": 35.2,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1668061887",
@@ -610629,8 +610629,8 @@
     "straightKm": 29.31,
     "driveMinutesEst": 40,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.7건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/BJvjlYx5Moa",
     "attributes": null,
@@ -610795,6 +610795,9 @@
     "phone": "070-8154-9681",
     "straightKm": 29.14,
     "driveMinutesEst": 39,
+    "driveMinutes": 42,
+    "driveKm": 37.4,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -610819,10 +610822,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 42,
-    "driveKm": 37.4,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "367511698",
@@ -610839,8 +610839,8 @@
     "straightKm": 28.91,
     "driveMinutesEst": 39,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.9건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/JXphw0yBbSU",
     "attributes": null,
@@ -610905,8 +610905,8 @@
     "straightKm": 29.36,
     "driveMinutesEst": 40,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -610925,6 +610925,9 @@
     "phone": "02-3707-4441",
     "straightKm": 27.99,
     "driveMinutesEst": 38,
+    "driveMinutes": 45,
+    "driveKm": 38.8,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -610947,10 +610950,7 @@
     },
     "tags": [
       "일식"
-    ],
-    "driveMinutes": 45,
-    "driveKm": 38.8,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1660051653",
@@ -610967,8 +610967,8 @@
     "straightKm": 24.19,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/3mKntZjFPYT",
     "attributes": null,
@@ -610989,8 +610989,8 @@
     "straightKm": 30.99,
     "driveMinutesEst": 42,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -611010,8 +611010,8 @@
     "straightKm": 31.46,
     "driveMinutesEst": 42,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.4건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/EbC7PpTVAam",
     "attributes": null,
@@ -611032,8 +611032,8 @@
     "straightKm": 31.63,
     "driveMinutesEst": 43,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 20% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/IQlKNhZefxL",
     "attributes": null,
@@ -611054,12 +611054,31 @@
     "straightKm": 32.25,
     "driveMinutesEst": 44,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/8sV5ZasXIt",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "양식",
+      "evidence": "면목역-서일대 쪽에 새로 생긴 신상 피자집",
+      "parkingGrade": "?",
+      "parkingEvidence": "",
+      "hasRoom": null,
+      "reservable": null,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "teenAppeal": 4,
+      "confidence": 0.8,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "양식"
+    ],
+    "driveMinutes": 57,
+    "driveKm": 42.5,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "1822437995",
@@ -611120,8 +611139,8 @@
     "straightKm": 31.84,
     "driveMinutesEst": 43,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.5건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/BiwpOhkMLA4",
     "attributes": null,
@@ -611141,6 +611160,9 @@
     "phone": "02-3423-3600",
     "straightKm": 33.2,
     "driveMinutesEst": 45,
+    "driveMinutes": 47,
+    "driveKm": 49.6,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -611164,10 +611186,7 @@
     "tags": [
       "고기구이",
       "룸있음"
-    ],
-    "driveMinutes": 47,
-    "driveKm": 49.6,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "300476587",
@@ -611183,6 +611202,9 @@
     "phone": "070-4261-9292",
     "straightKm": 30.85,
     "driveMinutesEst": 42,
+    "driveMinutes": 46,
+    "driveKm": 42.2,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -611206,10 +611228,7 @@
     "tags": [
       "고기구이",
       "예약가능"
-    ],
-    "driveMinutes": 46,
-    "driveKm": 42.2,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1088516053",
@@ -611287,8 +611306,8 @@
     "straightKm": 31.84,
     "driveMinutesEst": 43,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 16% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/Fxnphm4XdhC",
     "attributes": null,
@@ -611309,8 +611328,8 @@
     "straightKm": 31.89,
     "driveMinutesEst": 43,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 4% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -611352,8 +611371,8 @@
     "straightKm": 27.52,
     "driveMinutesEst": 37,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -611373,8 +611392,8 @@
     "straightKm": 26.73,
     "driveMinutesEst": 36,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.9건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/k56h35eB4L",
     "attributes": null,
@@ -611394,6 +611413,9 @@
     "phone": "070-8287-2040",
     "straightKm": 25.76,
     "driveMinutesEst": 35,
+    "driveMinutes": 43,
+    "driveKm": 41.5,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -611416,10 +611438,7 @@
     },
     "tags": [
       "일식"
-    ],
-    "driveMinutes": 43,
-    "driveKm": 41.5,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "17909111",
@@ -611436,8 +611455,8 @@
     "straightKm": 27.54,
     "driveMinutesEst": 37,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -611479,8 +611498,8 @@
     "straightKm": 29.96,
     "driveMinutesEst": 40,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -611605,8 +611624,8 @@
     "straightKm": 27.34,
     "driveMinutesEst": 37,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.9건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/CnWgCs5cE6f",
     "attributes": null,
@@ -611648,8 +611667,8 @@
     "straightKm": 28.72,
     "driveMinutesEst": 39,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 6% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/7XJAAmvofbz",
     "attributes": null,
@@ -611692,8 +611711,8 @@
     "straightKm": 31.21,
     "driveMinutesEst": 42,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.2건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/4a7xMdNqecx",
     "attributes": null,
@@ -611714,8 +611733,8 @@
     "straightKm": 29.95,
     "driveMinutesEst": 40,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 16% < 30%",
     "ambiguousName": true,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/4wgTKxrJaTr",
     "attributes": null,
@@ -611758,8 +611777,8 @@
     "straightKm": 31.09,
     "driveMinutesEst": 42,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/1wUNnGtYs3s",
     "attributes": null,
@@ -611779,6 +611798,9 @@
     "phone": "02-3491-6800",
     "straightKm": 32.01,
     "driveMinutesEst": 43,
+    "driveMinutes": 43,
+    "driveKm": 49.2,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -611801,10 +611823,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 43,
-    "driveKm": 49.2,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "115509930",
@@ -611841,6 +611860,9 @@
     "phone": "0502-5553-8906",
     "straightKm": 30.92,
     "driveMinutesEst": 42,
+    "driveMinutes": 42,
+    "driveKm": 50.7,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -611865,10 +611887,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 42,
-    "driveKm": 50.7,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1730648493",
@@ -611884,6 +611903,9 @@
     "phone": null,
     "straightKm": 32.23,
     "driveMinutesEst": 44,
+    "driveMinutes": 43,
+    "driveKm": 49,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -611908,10 +611930,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 43,
-    "driveKm": 49,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1481815718",
@@ -611970,6 +611989,9 @@
     "phone": "02-935-3955",
     "straightKm": 33.12,
     "driveMinutesEst": 45,
+    "driveMinutes": 39,
+    "driveKm": 47.7,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -611993,10 +612015,7 @@
     "tags": [
       "고기구이",
       "예약가능"
-    ],
-    "driveMinutes": 39,
-    "driveKm": 47.7,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "208373078",
@@ -612034,6 +612053,9 @@
     "phone": "02-939-1320",
     "straightKm": 32.46,
     "driveMinutesEst": 44,
+    "driveMinutes": 43,
+    "driveKm": 50.7,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -612058,10 +612080,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 43,
-    "driveKm": 50.7,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "16051143",
@@ -612078,8 +612097,8 @@
     "straightKm": 19.97,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 25% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/4k7hOdVB6om",
     "attributes": null,
@@ -612100,8 +612119,8 @@
     "straightKm": 18.34,
     "driveMinutesEst": 25,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/9IvzLOQyoeD",
     "attributes": null,
@@ -612143,8 +612162,8 @@
     "straightKm": 20.74,
     "driveMinutesEst": 28,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.4건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/Bd5D7HXzaSp",
     "attributes": null,
@@ -612264,8 +612283,8 @@
     "straightKm": 19.77,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -612307,8 +612326,8 @@
     "straightKm": 17.89,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/Cw4ORhXoeH0",
     "attributes": null,
@@ -612394,8 +612413,8 @@
     "straightKm": 18.03,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -612415,8 +612434,8 @@
     "straightKm": 16.45,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -612562,8 +612581,8 @@
     "straightKm": 18.34,
     "driveMinutesEst": 25,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.5건 < 4건",
     "ambiguousName": true,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/GFkK97FiQ35",
     "attributes": null,
@@ -612643,6 +612662,9 @@
     "phone": "010-3062-9109",
     "straightKm": 16.73,
     "driveMinutesEst": 23,
+    "driveMinutes": 33,
+    "driveKm": 30.1,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -612668,10 +612690,7 @@
     "tags": [
       "양식",
       "예약가능"
-    ],
-    "driveMinutes": 33,
-    "driveKm": 30.1,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "8332117",
@@ -612818,6 +612837,9 @@
     "phone": "02-2646-0067",
     "straightKm": 11.44,
     "driveMinutesEst": 15,
+    "driveMinutes": 25,
+    "driveKm": 16.1,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -612841,10 +612863,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 25,
-    "driveKm": 16.1,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "702870958",
@@ -612860,6 +612879,9 @@
     "phone": "02-2647-4885",
     "straightKm": 12.35,
     "driveMinutesEst": 17,
+    "driveMinutes": 29,
+    "driveKm": 18.6,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -612884,10 +612906,7 @@
       "양식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 29,
-    "driveKm": 18.6,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1203609902",
@@ -613008,6 +613027,9 @@
     "phone": "02-2646-5231",
     "straightKm": 11.53,
     "driveMinutesEst": 16,
+    "driveMinutes": 28,
+    "driveKm": 13.1,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613032,10 +613054,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 28,
-    "driveKm": 13.1,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "446961279",
@@ -613072,6 +613091,9 @@
     "phone": null,
     "straightKm": 12.16,
     "driveMinutesEst": 16,
+    "driveMinutes": 24,
+    "driveKm": 16.2,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613095,10 +613117,7 @@
     "tags": [
       "고기구이",
       "예약가능"
-    ],
-    "driveMinutes": 24,
-    "driveKm": 16.2,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1349707868",
@@ -613179,6 +613198,9 @@
     "phone": "010-3927-1138",
     "straightKm": 9.33,
     "driveMinutesEst": 13,
+    "driveMinutes": 24,
+    "driveKm": 13.1,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613203,10 +613225,7 @@
       "양식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 24,
-    "driveKm": 13.1,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1321773333",
@@ -613266,6 +613285,9 @@
     "phone": "02-3456-2885",
     "straightKm": 11.32,
     "driveMinutesEst": 15,
+    "driveMinutes": 29,
+    "driveKm": 14,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613290,10 +613312,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 29,
-    "driveKm": 14,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "2143076130",
@@ -613431,6 +613450,9 @@
     "phone": null,
     "straightKm": 14.59,
     "driveMinutesEst": 20,
+    "driveMinutes": 32,
+    "driveKm": 21.1,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613453,10 +613475,7 @@
     },
     "tags": [
       "일식"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 21.1,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "930774244",
@@ -613555,6 +613574,9 @@
     "phone": "02-830-7779",
     "straightKm": 14.53,
     "driveMinutesEst": 20,
+    "driveMinutes": 32,
+    "driveKm": 21.3,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613578,10 +613600,7 @@
     "tags": [
       "일식",
       "예약가능"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 21.3,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "521669430",
@@ -613598,8 +613617,8 @@
     "straightKm": 13.54,
     "driveMinutesEst": 18,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/LviH1vgKUmv",
     "attributes": null,
@@ -613642,8 +613661,8 @@
     "straightKm": 15.46,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.1건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/2ATzP0HF8Eg",
     "attributes": null,
@@ -613663,6 +613682,9 @@
     "phone": null,
     "straightKm": 15.14,
     "driveMinutesEst": 20,
+    "driveMinutes": 37,
+    "driveKm": 19.3,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613686,10 +613708,7 @@
     "tags": [
       "양식",
       "예약가능"
-    ],
-    "driveMinutes": 37,
-    "driveKm": 19.3,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1178199391",
@@ -613727,6 +613746,9 @@
     "phone": "02-830-2952",
     "straightKm": 13.05,
     "driveMinutesEst": 18,
+    "driveMinutes": 29,
+    "driveKm": 19.4,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613750,10 +613772,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 29,
-    "driveKm": 19.4,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "5801",
@@ -613769,6 +613788,9 @@
     "phone": "0507-1327-8874",
     "straightKm": 13.13,
     "driveMinutesEst": 18,
+    "driveMinutes": 29,
+    "driveKm": 19.5,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613792,10 +613814,7 @@
     "tags": [
       "고기구이",
       "예약가능"
-    ],
-    "driveMinutes": 29,
-    "driveKm": 19.5,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "639004447",
@@ -613811,6 +613830,9 @@
     "phone": "02-868-8288",
     "straightKm": 14.09,
     "driveMinutesEst": 19,
+    "driveMinutes": 32,
+    "driveKm": 27.2,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -613835,10 +613857,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 27.2,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "21409280",
@@ -613855,8 +613874,8 @@
     "straightKm": 16.69,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -613876,8 +613895,8 @@
     "straightKm": 15.58,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/8UCCRCV1UNB",
     "attributes": null,
@@ -613997,6 +614016,9 @@
     "phone": "02-782-9711",
     "straightKm": 16.69,
     "driveMinutesEst": 23,
+    "driveMinutes": 26,
+    "driveKm": 21,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614021,10 +614043,7 @@
       "양식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 26,
-    "driveKm": 21,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1850960384",
@@ -614041,8 +614060,8 @@
     "straightKm": 13.72,
     "driveMinutesEst": 19,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -614084,8 +614103,8 @@
     "straightKm": 14.65,
     "driveMinutesEst": 20,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 26% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/B6Tp0oBzR1n",
     "attributes": null,
@@ -614105,6 +614124,9 @@
     "phone": "02-2638-2780",
     "straightKm": 14.42,
     "driveMinutesEst": 19,
+    "driveMinutes": 31,
+    "driveKm": 18.8,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614128,10 +614150,7 @@
     "tags": [
       "중식",
       "예약가능"
-    ],
-    "driveMinutes": 31,
-    "driveKm": 18.8,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1999982628",
@@ -614274,8 +614293,8 @@
     "straightKm": 21.62,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 20% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/50oeALvLB1B",
     "attributes": null,
@@ -614296,8 +614315,8 @@
     "straightKm": 16.36,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": true,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/dkDJXs2nIB",
     "attributes": null,
@@ -614317,6 +614336,9 @@
     "phone": "0502-5551-4199",
     "straightKm": 17.49,
     "driveMinutesEst": 24,
+    "driveMinutes": 28,
+    "driveKm": 23.8,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614340,10 +614362,7 @@
     "tags": [
       "일식",
       "예약가능"
-    ],
-    "driveMinutes": 28,
-    "driveKm": 23.8,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1147052393",
@@ -614360,8 +614379,8 @@
     "straightKm": 17.11,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -614380,6 +614399,9 @@
     "phone": "02-6368-0330",
     "straightKm": 18.13,
     "driveMinutesEst": 24,
+    "driveMinutes": 32,
+    "driveKm": 25.2,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614404,10 +614426,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 25.2,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "23487582",
@@ -614424,8 +614443,8 @@
     "straightKm": 17.6,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.8건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/2w1YApaECvw",
     "attributes": null,
@@ -614446,8 +614465,8 @@
     "straightKm": 21.58,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.9건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/Ly2vme4lZUx",
     "attributes": null,
@@ -614467,6 +614486,9 @@
     "phone": null,
     "straightKm": 19.29,
     "driveMinutesEst": 26,
+    "driveMinutes": 38,
+    "driveKm": 31.5,
+    "tollWon": 2800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614490,10 +614512,7 @@
     "tags": [
       "일식",
       "예약가능"
-    ],
-    "driveMinutes": 38,
-    "driveKm": 31.5,
-    "tollWon": 2800
+    ]
   },
   {
     "kakaoPlaceId": "1310663977",
@@ -614548,8 +614567,8 @@
     "straightKm": 17.02,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/JvoBByW8ReF",
     "attributes": null,
@@ -614569,6 +614588,9 @@
     "phone": "02-876-2496",
     "straightKm": 19.31,
     "driveMinutesEst": 26,
+    "driveMinutes": 38,
+    "driveKm": 28.7,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614593,10 +614615,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 38,
-    "driveKm": 28.7,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "388293957",
@@ -614652,8 +614671,8 @@
     "straightKm": 21.67,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/3B1W6n6uj0p",
     "attributes": null,
@@ -614695,6 +614714,9 @@
     "phone": "02-537-1911",
     "straightKm": 23.44,
     "driveMinutesEst": 32,
+    "driveMinutes": 34,
+    "driveKm": 29.7,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614719,10 +614741,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 34,
-    "driveKm": 29.7,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "360787491",
@@ -614802,6 +614821,9 @@
     "phone": null,
     "straightKm": 24.36,
     "driveMinutesEst": 33,
+    "driveMinutes": 38,
+    "driveKm": 30.6,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614826,10 +614848,7 @@
     },
     "tags": [
       "양식"
-    ],
-    "driveMinutes": 38,
-    "driveKm": 30.6,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1777540958",
@@ -614845,6 +614864,9 @@
     "phone": "02-547-7998",
     "straightKm": 26.15,
     "driveMinutesEst": 35,
+    "driveMinutes": 37,
+    "driveKm": 34.7,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614869,10 +614891,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 37,
-    "driveKm": 34.7,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "330386453",
@@ -614910,6 +614929,9 @@
     "phone": "0507-1485-8070",
     "straightKm": 28.03,
     "driveMinutesEst": 38,
+    "driveMinutes": 40,
+    "driveKm": 36.8,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -614932,10 +614954,7 @@
     },
     "tags": [
       "일식"
-    ],
-    "driveMinutes": 40,
-    "driveKm": 36.8,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "1248783914",
@@ -614952,8 +614971,8 @@
     "straightKm": 27.62,
     "driveMinutesEst": 37,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": true,
     "attributes": null,
     "tags": []
@@ -614973,8 +614992,8 @@
     "straightKm": 26.13,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 26% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/DBC3SixwZve",
     "attributes": null,
@@ -615116,8 +615135,8 @@
     "straightKm": 33.6,
     "driveMinutesEst": 45,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.0건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/3Gc06gf84mq",
     "attributes": null,
@@ -615138,8 +615157,8 @@
     "straightKm": 31.36,
     "driveMinutesEst": 42,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -615159,8 +615178,8 @@
     "straightKm": 32.66,
     "driveMinutesEst": 44,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -615202,8 +615221,8 @@
     "straightKm": 32.16,
     "driveMinutesEst": 43,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -615245,8 +615264,8 @@
     "straightKm": 34.73,
     "driveMinutesEst": 47,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.0건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/2Xg5UNQ0CRi",
     "attributes": null,
@@ -615288,6 +615307,9 @@
     "phone": null,
     "straightKm": 33.78,
     "driveMinutesEst": 46,
+    "driveMinutes": 46,
+    "driveKm": 43.5,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -615312,10 +615334,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 46,
-    "driveKm": 43.5,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "2050130918",
@@ -615332,8 +615351,8 @@
     "straightKm": 35.81,
     "driveMinutesEst": 48,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.7건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/TzELHo9bBC",
     "attributes": null,
@@ -615414,8 +615433,8 @@
     "straightKm": 35.01,
     "driveMinutesEst": 47,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 16% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/LH0RNTaYH0u",
     "attributes": null,
@@ -615436,8 +615455,8 @@
     "straightKm": 34.16,
     "driveMinutesEst": 46,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 26% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/4wyNgyhebUc",
     "attributes": null,
@@ -615502,8 +615521,8 @@
     "straightKm": 34.04,
     "driveMinutesEst": 46,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.1건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/1ZEY1fqu8Br",
     "attributes": null,
@@ -615697,12 +615716,32 @@
     "straightKm": 8.36,
     "driveMinutesEst": 11,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/EA6YyCs2Naj",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "한식",
+      "evidence": "인천 한식맛집, 푸짐한 한식 한상이 생각나는 분들께 추천하고 싶어요.",
+      "parkingGrade": "A",
+      "parkingEvidence": "차량 이용 시 약 300대 주차 가능한 주차타워를 이용할 수 있어서 주차 걱정도 없습니다",
+      "hasRoom": null,
+      "reservable": true,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "teenAppeal": 2,
+      "confidence": 1,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "한식",
+      "예약가능"
+    ],
+    "driveMinutes": 24,
+    "driveKm": 14,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1093458975",
@@ -615740,12 +615779,33 @@
     "straightKm": 10.07,
     "driveMinutesEst": 14,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/LCmn3kPc0hN",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "한식",
+      "evidence": "감자탕 외에도 전복갈비탕, 매콤등뼈찜, 소머리수육 등 다양한 메뉴를 팔고 있어요.",
+      "parkingGrade": "B",
+      "parkingEvidence": "매장 뒤쪽에 가게 전용 주차장도 따로 있었다",
+      "hasRoom": true,
+      "reservable": true,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "teenAppeal": 3.5,
+      "confidence": 1,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "한식",
+      "룸있음",
+      "예약가능"
+    ],
+    "driveMinutes": 26,
+    "driveKm": 16.9,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1782150887",
@@ -615761,6 +615821,9 @@
     "phone": null,
     "straightKm": 13.04,
     "driveMinutesEst": 18,
+    "driveMinutes": 27,
+    "driveKm": 19.6,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -615786,10 +615849,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 27,
-    "driveKm": 19.6,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1858694334",
@@ -615849,8 +615909,8 @@
     "straightKm": 16.63,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -615870,8 +615930,8 @@
     "straightKm": 16.68,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.4건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/D2mrsndcoDb",
     "attributes": null,
@@ -615891,6 +615951,9 @@
     "phone": "032-832-5989",
     "straightKm": 13.33,
     "driveMinutesEst": 18,
+    "driveMinutes": 28,
+    "driveKm": 20.1,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -615914,10 +615977,7 @@
     "tags": [
       "한식",
       "룸있음"
-    ],
-    "driveMinutes": 28,
-    "driveKm": 20.1,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "16142369",
@@ -615991,6 +616051,9 @@
     "phone": null,
     "straightKm": 15.83,
     "driveMinutesEst": 21,
+    "driveMinutes": 33,
+    "driveKm": 23.5,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -616013,10 +616076,7 @@
     },
     "tags": [
       "분식"
-    ],
-    "driveMinutes": 33,
-    "driveKm": 23.5,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1233579464",
@@ -616068,6 +616128,9 @@
     "phone": "032-431-8700",
     "straightKm": 8.52,
     "driveMinutesEst": 11,
+    "driveMinutes": 24,
+    "driveKm": 15.4,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -616090,10 +616153,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 24,
-    "driveKm": 15.4,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "622809723",
@@ -616153,6 +616213,9 @@
     "phone": null,
     "straightKm": 8.48,
     "driveMinutesEst": 11,
+    "driveMinutes": 28,
+    "driveKm": 10.3,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -616176,10 +616239,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 28,
-    "driveKm": 10.3,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "215396265",
@@ -616275,6 +616335,9 @@
     "phone": "032-330-0231",
     "straightKm": 0.59,
     "driveMinutesEst": 1,
+    "driveMinutes": 5,
+    "driveKm": 1.1,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -616298,10 +616361,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 5,
-    "driveKm": 1.1,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "772705629",
@@ -616361,12 +616421,33 @@
     "straightKm": 5.85,
     "driveMinutesEst": 8,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/CyngpUjeu0v",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "한식",
+      "evidence": "어썰당은 숙성회와 다양한 해산물을 가성비 좋은 가격으로 즐길 수있는 곳으로",
+      "parkingGrade": "C",
+      "parkingEvidence": "매장 앞 3대 주차 가능 * 만차 시 십정공영주차장 이용",
+      "hasRoom": true,
+      "reservable": true,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "teenAppeal": 2,
+      "confidence": 1,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "한식",
+      "룸있음",
+      "예약가능"
+    ],
+    "driveMinutes": 24,
+    "driveKm": 7.8,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "215143121",
@@ -616383,12 +616464,31 @@
     "straightKm": 2.46,
     "driveMinutesEst": 3,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/FW3RRtfz1xe",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "분식",
+      "evidence": "칼국수부터 분식까지 저렴하고 맛있는 먹거리가 많아서 갈 때마다 이것저것 먹어보는 재미가 있는데요 ​ 이번에는 시장 구경을 하다가 부평시장에서 크레페로 유명한 티아크레페에 다녀왔어요",
+      "parkingGrade": "B",
+      "parkingEvidence": "주차 : 부평 시장 공영주차장 이용",
+      "hasRoom": false,
+      "reservable": false,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": false,
+      "teenAppeal": 4.5,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "분식"
+    ],
+    "driveMinutes": 12,
+    "driveKm": 3.3,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1656651007",
@@ -616427,12 +616527,28 @@
     "straightKm": 1.2,
     "driveMinutesEst": 2,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": true,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/19ROirvOPiw",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "분식",
+      "evidence": "과일모찌 1900원?! 가성비 좋은 모찌 맛집 솔직후기",
+      "parkingGrade": "D",
+      "parkingEvidence": "주차정보: 주차불가 (근처 노상, 공원 주차장 이용)",
+      "hasRoom": null,
+      "reservable": false,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "teenAppeal": 4.5,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "분식"
+    ]
   },
   {
     "kakaoPlaceId": "1975404005",
@@ -616666,12 +616782,31 @@
     "straightKm": 7.92,
     "driveMinutesEst": 11,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/FikLGzzKvLA",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "중식",
+      "evidence": "카카오 분류: 음식점 > 중식 > 양꼬치",
+      "parkingGrade": "B",
+      "parkingEvidence": "주차는 건물 주차장에 하면 되고 나갈 때 차령 번호를 말씀드리면 된다.",
+      "hasRoom": null,
+      "reservable": null,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "teenAppeal": 3.5,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "중식"
+    ],
+    "driveMinutes": 24,
+    "driveKm": 10.7,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "816432221",
@@ -616687,6 +616822,9 @@
     "phone": "010-7329-2106",
     "straightKm": 6.15,
     "driveMinutesEst": 8,
+    "driveMinutes": 20,
+    "driveKm": 8.1,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -616709,10 +616847,7 @@
     },
     "tags": [
       "양식"
-    ],
-    "driveMinutes": 20,
-    "driveKm": 8.1,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "661601741",
@@ -616771,6 +616906,9 @@
     "phone": null,
     "straightKm": 6.13,
     "driveMinutesEst": 8,
+    "driveMinutes": 19,
+    "driveKm": 8.7,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -616793,10 +616931,7 @@
     },
     "tags": [
       "고기구이"
-    ],
-    "driveMinutes": 19,
-    "driveKm": 8.7,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1009039871",
@@ -616813,11 +616948,25 @@
     "straightKm": 2.88,
     "driveMinutesEst": 4,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "동네 카페 (성격 태그 0개)",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/B4dMJETmWm6",
-    "attributes": null,
+    "attributes": {
+      "cuisineType": null,
+      "evidence": "베트남정통쌀국수전문점 호앙비엣 부평점",
+      "parkingGrade": "D",
+      "parkingEvidence": "전용 주차장은 별도로 없습니다",
+      "hasRoom": true,
+      "reservable": null,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "teenAppeal": 3.5,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
     "tags": []
   },
   {
@@ -616834,6 +616983,9 @@
     "phone": "032-568-5987",
     "straightKm": 8.94,
     "driveMinutesEst": 12,
+    "driveMinutes": 25,
+    "driveKm": 12,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -616856,10 +617008,7 @@
     },
     "tags": [
       "중식"
-    ],
-    "driveMinutes": 25,
-    "driveKm": 12,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "946546417",
@@ -616963,8 +617112,8 @@
     "straightKm": 22.42,
     "driveMinutesEst": 30,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -616984,8 +617133,8 @@
     "straightKm": 26.76,
     "driveMinutesEst": 36,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -617004,6 +617153,9 @@
     "phone": "032-278-8489",
     "straightKm": 20.89,
     "driveMinutesEst": 28,
+    "driveMinutes": 32,
+    "driveKm": 24.9,
+    "tollWon": 2000,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617026,10 +617178,7 @@
     },
     "tags": [
       "고기구이"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 24.9,
-    "tollWon": 2000
+    ]
   },
   {
     "kakaoPlaceId": "449656146",
@@ -617046,12 +617195,31 @@
     "straightKm": 29.29,
     "driveMinutesEst": 40,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/JpNaKLbx2xN",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "한식",
+      "evidence": "영종도 조개구이 맛집 현미네 조개구이 영업시간, 메뉴, 후기",
+      "parkingGrade": "B",
+      "parkingEvidence": "🅿️ 주차는 매장 앞에 가능",
+      "hasRoom": null,
+      "reservable": null,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "teenAppeal": 2,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "한식"
+    ],
+    "driveMinutes": 42,
+    "driveKm": 34.1,
+    "tollWon": 2000
   },
   {
     "kakaoPlaceId": "878983665",
@@ -617089,6 +617257,9 @@
     "phone": "032-568-8827",
     "straightKm": 10.41,
     "driveMinutesEst": 14,
+    "driveMinutes": 30,
+    "driveKm": 14.6,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617112,10 +617283,7 @@
     "tags": [
       "일식",
       "예약가능"
-    ],
-    "driveMinutes": 30,
-    "driveKm": 14.6,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1120631458",
@@ -617153,6 +617321,9 @@
     "phone": "032-567-8885",
     "straightKm": 9.51,
     "driveMinutesEst": 13,
+    "driveMinutes": 27,
+    "driveKm": 13.5,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617175,10 +617346,7 @@
     },
     "tags": [
       "중식"
-    ],
-    "driveMinutes": 27,
-    "driveKm": 13.5,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "14510242",
@@ -617237,6 +617405,9 @@
     "phone": null,
     "straightKm": 12.03,
     "driveMinutesEst": 16,
+    "driveMinutes": 34,
+    "driveKm": 16.7,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617261,10 +617432,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 34,
-    "driveKm": 16.7,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "2006717818",
@@ -617281,12 +617449,32 @@
     "straightKm": 12.29,
     "driveMinutesEst": 17,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/AjYVye0iVM0",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "cuisineType": "한식",
+      "evidence": "국내산 생닭을 매일 손질하고 염지해서 36시간 저온숙성을 거쳐 속까지 간이 자연스럽게 배도록 준비",
+      "parkingGrade": "C",
+      "parkingEvidence": "주차공간은 바로 옆 을지로 연탄구이랑 같이 써서 그냥 빈 곳에 대충 주차하면되고",
+      "hasRoom": true,
+      "reservable": null,
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "teenAppeal": 4,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-03T12:05:08.657Z",
+      "modelVersion": "gemini-3.1-flash-lite+r1"
+    },
+    "tags": [
+      "한식",
+      "룸있음"
+    ],
+    "driveMinutes": 41,
+    "driveKm": 18.8,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1788671308",
@@ -617302,6 +617490,9 @@
     "phone": null,
     "straightKm": 8.89,
     "driveMinutesEst": 12,
+    "driveMinutes": 27,
+    "driveKm": 12.5,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617324,10 +617515,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 27,
-    "driveKm": 12.5,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "705311315",
@@ -617343,6 +617531,9 @@
     "phone": "032-227-4846",
     "straightKm": 6.05,
     "driveMinutesEst": 8,
+    "driveMinutes": 16,
+    "driveKm": 8.3,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617367,10 +617558,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 16,
-    "driveKm": 8.3,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1956475223",
@@ -617407,6 +617595,9 @@
     "phone": null,
     "straightKm": 7.66,
     "driveMinutesEst": 10,
+    "driveMinutes": 17,
+    "driveKm": 9.4,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617431,10 +617622,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 17,
-    "driveKm": 9.4,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1829482922",
@@ -617450,6 +617638,9 @@
     "phone": null,
     "straightKm": 34.85,
     "driveMinutesEst": 47,
+    "driveMinutes": 49,
+    "driveKm": 47.7,
+    "tollWon": 1900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617474,10 +617665,7 @@
       "중식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 49,
-    "driveKm": 47.7,
-    "tollWon": 1900
+    ]
   },
   {
     "kakaoPlaceId": "659644104",
@@ -617494,8 +617682,8 @@
     "straightKm": 40.04,
     "driveMinutesEst": 54,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -617537,8 +617725,8 @@
     "straightKm": 38.17,
     "driveMinutesEst": 52,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -617638,8 +617826,8 @@
     "straightKm": 36.6,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -617659,8 +617847,8 @@
     "straightKm": 36.13,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.9건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/7B5QpqxutA1",
     "attributes": null,
@@ -617680,6 +617868,9 @@
     "phone": "031-716-9996",
     "straightKm": 36.38,
     "driveMinutesEst": 49,
+    "driveMinutes": 46,
+    "driveKm": 47.3,
+    "tollWon": 2800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617704,10 +617895,7 @@
       "중식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 46,
-    "driveKm": 47.3,
-    "tollWon": 2800
+    ]
   },
   {
     "kakaoPlaceId": "27229742",
@@ -617724,8 +617912,8 @@
     "straightKm": 37.38,
     "driveMinutesEst": 50,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -617767,8 +617955,8 @@
     "straightKm": 36.71,
     "driveMinutesEst": 50,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -617787,6 +617975,9 @@
     "phone": null,
     "straightKm": 35.79,
     "driveMinutesEst": 48,
+    "driveMinutes": 45,
+    "driveKm": 45.3,
+    "tollWon": 2800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617810,10 +618001,7 @@
     "tags": [
       "한식",
       "룸있음"
-    ],
-    "driveMinutes": 45,
-    "driveKm": 45.3,
-    "tollWon": 2800
+    ]
   },
   {
     "kakaoPlaceId": "417641975",
@@ -617872,6 +618060,9 @@
     "phone": null,
     "straightKm": 35.45,
     "driveMinutesEst": 48,
+    "driveMinutes": 42,
+    "driveKm": 43,
+    "tollWon": 2800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -617894,10 +618085,7 @@
     },
     "tags": [
       "일식"
-    ],
-    "driveMinutes": 42,
-    "driveKm": 43,
-    "tollWon": 2800
+    ]
   },
   {
     "kakaoPlaceId": "1995381116",
@@ -617993,8 +618181,8 @@
     "straightKm": 35.63,
     "driveMinutesEst": 48,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/4EUHVUHoljU",
     "attributes": null,
@@ -618015,8 +618203,8 @@
     "straightKm": 36.5,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/KhMk1k7DQb9",
     "attributes": null,
@@ -618037,8 +618225,8 @@
     "straightKm": 39.22,
     "driveMinutesEst": 53,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/FJGP7DK8kiP",
     "attributes": null,
@@ -618080,6 +618268,9 @@
     "phone": "031-872-1000",
     "straightKm": 36.24,
     "driveMinutesEst": 49,
+    "driveMinutes": 40,
+    "driveKm": 47.7,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618104,10 +618295,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 40,
-    "driveKm": 47.7,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "940418839",
@@ -618145,8 +618333,8 @@
     "straightKm": 40.66,
     "driveMinutesEst": 55,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -618226,6 +618414,9 @@
     "phone": "031-422-0045",
     "straightKm": 24.63,
     "driveMinutesEst": 33,
+    "driveMinutes": 37,
+    "driveKm": 33.7,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618249,10 +618440,7 @@
     "tags": [
       "일식",
       "예약가능"
-    ],
-    "driveMinutes": 37,
-    "driveKm": 33.7,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "1097935568",
@@ -618268,6 +618456,9 @@
     "phone": "0507-1418-2203",
     "straightKm": 23.34,
     "driveMinutesEst": 32,
+    "driveMinutes": 35,
+    "driveKm": 28,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618292,10 +618483,7 @@
       "일식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 35,
-    "driveKm": 28,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "451334690",
@@ -618311,6 +618499,9 @@
     "phone": "031-381-8810",
     "straightKm": 23.71,
     "driveMinutesEst": 32,
+    "driveMinutes": 35,
+    "driveKm": 32.6,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618335,10 +618526,7 @@
       "중식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 35,
-    "driveKm": 32.6,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "1237810006",
@@ -618355,8 +618543,8 @@
     "straightKm": 23.42,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 14% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/DSyadAcUQh7",
     "attributes": null,
@@ -618398,6 +618586,9 @@
     "phone": "031-465-9955",
     "straightKm": 24.35,
     "driveMinutesEst": 33,
+    "driveMinutes": 37,
+    "driveKm": 33.1,
+    "tollWon": 2100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618422,10 +618613,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 37,
-    "driveKm": 33.1,
-    "tollWon": 2100
+    ]
   },
   {
     "kakaoPlaceId": "372017193",
@@ -618441,6 +618629,9 @@
     "phone": "031-385-3336",
     "straightKm": 22.62,
     "driveMinutesEst": 31,
+    "driveMinutes": 37,
+    "driveKm": 27.9,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618465,10 +618656,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 37,
-    "driveKm": 27.9,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "637283229",
@@ -618484,6 +618672,9 @@
     "phone": "031-476-6006",
     "straightKm": 23.38,
     "driveMinutesEst": 32,
+    "driveMinutes": 35,
+    "driveKm": 28,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618508,10 +618699,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 35,
-    "driveKm": 28,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "17469767",
@@ -618681,6 +618869,9 @@
     "phone": "032-324-8686",
     "straightKm": 2.49,
     "driveMinutesEst": 3,
+    "driveMinutes": 11,
+    "driveKm": 3.8,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618705,10 +618896,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 11,
-    "driveKm": 3.8,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "16098537",
@@ -618832,6 +619020,9 @@
     "phone": "02-2066-3230",
     "straightKm": 12.1,
     "driveMinutesEst": 16,
+    "driveMinutes": 34,
+    "driveKm": 14.5,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618856,10 +619047,7 @@
       "양식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 34,
-    "driveKm": 14.5,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "14494931",
@@ -618897,6 +619085,9 @@
     "phone": "031-668-5982",
     "straightKm": 57.1,
     "driveMinutesEst": 77,
+    "driveMinutes": 79,
+    "driveKm": 73.3,
+    "tollWon": 3400,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -618920,10 +619111,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 79,
-    "driveKm": 73.3,
-    "tollWon": 3400
+    ]
   },
   {
     "kakaoPlaceId": "706284461",
@@ -619005,6 +619193,9 @@
     "phone": "010-5966-4390",
     "straightKm": 58.82,
     "driveMinutesEst": 79,
+    "driveMinutes": 73,
+    "driveKm": 78,
+    "tollWon": 4500,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619027,10 +619218,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 73,
-    "driveKm": 78,
-    "tollWon": 4500
+    ]
   },
   {
     "kakaoPlaceId": "845175113",
@@ -619046,6 +619234,9 @@
     "phone": "031-682-1101",
     "straightKm": 60.72,
     "driveMinutesEst": 82,
+    "driveMinutes": 68,
+    "driveKm": 69.6,
+    "tollWon": 3400,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619069,10 +619260,7 @@
     "tags": [
       "고기구이",
       "룸있음"
-    ],
-    "driveMinutes": 68,
-    "driveKm": 69.6,
-    "tollWon": 3400
+    ]
   },
   {
     "kakaoPlaceId": "840047285",
@@ -619152,6 +619340,9 @@
     "phone": "031-656-5641",
     "straightKm": 66.04,
     "driveMinutesEst": 89,
+    "driveMinutes": 82,
+    "driveKm": 82.9,
+    "tollWon": 4500,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619176,10 +619367,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 82,
-    "driveKm": 82.9,
-    "tollWon": 4500
+    ]
   },
   {
     "kakaoPlaceId": "15695054",
@@ -619196,8 +619384,8 @@
     "straightKm": 50.87,
     "driveMinutesEst": 69,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -619217,8 +619405,8 @@
     "straightKm": 51.38,
     "driveMinutesEst": 69,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -619238,8 +619426,8 @@
     "straightKm": 49.23,
     "driveMinutesEst": 66,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.2건 < 6건",
     "ambiguousName": true,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/KBfd9lctKkG",
     "attributes": null,
@@ -619281,8 +619469,8 @@
     "straightKm": 50.3,
     "driveMinutesEst": 68,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.5건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/90hS0DZ5ckQ",
     "attributes": null,
@@ -619325,8 +619513,8 @@
     "straightKm": 29.32,
     "driveMinutesEst": 40,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 4% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/7LdYdmETwRG",
     "attributes": null,
@@ -619368,8 +619556,8 @@
     "straightKm": 26.06,
     "driveMinutesEst": 35,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/Kfww8I4EAv3",
     "attributes": null,
@@ -619390,8 +619578,8 @@
     "straightKm": 26.77,
     "driveMinutesEst": 36,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 14% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/I0yJcUlVc1Y",
     "attributes": null,
@@ -619434,8 +619622,8 @@
     "straightKm": 24.01,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/4g2phF7o45k",
     "attributes": null,
@@ -619456,8 +619644,8 @@
     "straightKm": 20.55,
     "driveMinutesEst": 28,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 16% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/sXNHbpIoQn",
     "attributes": null,
@@ -619521,8 +619709,8 @@
     "straightKm": 20.7,
     "driveMinutesEst": 28,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -619585,8 +619773,8 @@
     "straightKm": 15.43,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.9건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/G8S0skvzqSn",
     "attributes": null,
@@ -619607,8 +619795,8 @@
     "straightKm": 17.41,
     "driveMinutesEst": 23,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 4건",
     "ambiguousName": true,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/8KhfZnCTR4x",
     "attributes": null,
@@ -619629,8 +619817,8 @@
     "straightKm": 19.64,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.1건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/BOQf2Ree5O7",
     "attributes": null,
@@ -619650,6 +619838,9 @@
     "phone": null,
     "straightKm": 19.92,
     "driveMinutesEst": 27,
+    "driveMinutes": 35,
+    "driveKm": 28.6,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619674,10 +619865,7 @@
       "일식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 35,
-    "driveKm": 28.6,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "280659191",
@@ -619693,6 +619881,9 @@
     "phone": "02-356-7791",
     "straightKm": 20.55,
     "driveMinutesEst": 28,
+    "driveMinutes": 31,
+    "driveKm": 32,
+    "tollWon": 1900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619720,10 +619911,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 31,
-    "driveKm": 32,
-    "tollWon": 1900
+    ]
   },
   {
     "kakaoPlaceId": "291686124",
@@ -619761,6 +619949,9 @@
     "phone": "031-969-4609",
     "straightKm": 19.19,
     "driveMinutesEst": 26,
+    "driveMinutes": 26,
+    "driveKm": 24.8,
+    "tollWon": 1800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619785,10 +619976,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 26,
-    "driveKm": 24.8,
-    "tollWon": 1800
+    ]
   },
   {
     "kakaoPlaceId": "777327875",
@@ -619805,8 +619993,8 @@
     "straightKm": 14.87,
     "driveMinutesEst": 20,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -619825,6 +620013,9 @@
     "phone": "070-8883-0304",
     "straightKm": 16.53,
     "driveMinutesEst": 22,
+    "driveMinutes": 25,
+    "driveKm": 25.1,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619849,10 +620040,7 @@
       "양식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 25,
-    "driveKm": 25.1,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "1134564144",
@@ -619868,6 +620056,9 @@
     "phone": "031-967-7477",
     "straightKm": 17.48,
     "driveMinutesEst": 24,
+    "driveMinutes": 26,
+    "driveKm": 24.7,
+    "tollWon": 1800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619891,10 +620082,7 @@
     "tags": [
       "고기구이",
       "예약가능"
-    ],
-    "driveMinutes": 26,
-    "driveKm": 24.7,
-    "tollWon": 1800
+    ]
   },
   {
     "kakaoPlaceId": "19272284",
@@ -619911,8 +620099,8 @@
     "straightKm": 15.29,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -619932,8 +620120,8 @@
     "straightKm": 16.58,
     "driveMinutesEst": 22,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 14% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/CKBEikklmyX",
     "attributes": null,
@@ -619953,6 +620141,9 @@
     "phone": "02-356-5962",
     "straightKm": 18.53,
     "driveMinutesEst": 25,
+    "driveMinutes": 32,
+    "driveKm": 29.3,
+    "tollWon": 1800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -619977,10 +620168,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 29.3,
-    "tollWon": 1800
+    ]
   },
   {
     "kakaoPlaceId": "26097585",
@@ -619996,6 +620184,9 @@
     "phone": "02-383-6779",
     "straightKm": 18.48,
     "driveMinutesEst": 25,
+    "driveMinutes": 32,
+    "driveKm": 29.9,
+    "tollWon": 1800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620018,10 +620209,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 29.9,
-    "tollWon": 1800
+    ]
   },
   {
     "kakaoPlaceId": "1776377680",
@@ -620038,8 +620226,8 @@
     "straightKm": 23.78,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/6h9nzKc4JtV",
     "attributes": null,
@@ -620060,8 +620248,8 @@
     "straightKm": 24.7,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 20% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/2wagW2tvyus",
     "attributes": null,
@@ -620081,6 +620269,9 @@
     "phone": "02-2088-0576",
     "straightKm": 23.85,
     "driveMinutesEst": 32,
+    "driveMinutes": 38,
+    "driveKm": 32.5,
+    "tollWon": 2100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620105,10 +620296,7 @@
       "일식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 38,
-    "driveKm": 32.5,
-    "tollWon": 2100
+    ]
   },
   {
     "kakaoPlaceId": "362322212",
@@ -620125,8 +620313,8 @@
     "straightKm": 36.29,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/20onlHmRNzv",
     "attributes": null,
@@ -620147,8 +620335,8 @@
     "straightKm": 36.6,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -620167,6 +620355,9 @@
     "phone": null,
     "straightKm": 36.62,
     "driveMinutesEst": 49,
+    "driveMinutes": 53,
+    "driveKm": 53.5,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620191,10 +620382,7 @@
       "일식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 53,
-    "driveKm": 53.5,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "1033268228",
@@ -620232,6 +620420,9 @@
     "phone": "031-558-5582",
     "straightKm": 36.99,
     "driveMinutesEst": 50,
+    "driveMinutes": 52,
+    "driveKm": 47.7,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620256,10 +620447,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 52,
-    "driveKm": 47.7,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "2008004624",
@@ -620275,6 +620463,9 @@
     "phone": "031-556-1097",
     "straightKm": 36.63,
     "driveMinutesEst": 49,
+    "driveMinutes": 50,
+    "driveKm": 52.4,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620298,10 +620489,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 50,
-    "driveKm": 52.4,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "10386334",
@@ -620340,8 +620528,8 @@
     "straightKm": 36.38,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.5건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/H4v9YhXuYpQ",
     "attributes": null,
@@ -620361,6 +620549,9 @@
     "phone": null,
     "straightKm": 37.89,
     "driveMinutesEst": 51,
+    "driveMinutes": 47,
+    "driveKm": 58.1,
+    "tollWon": 4100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620383,10 +620574,7 @@
     },
     "tags": [
       "일식"
-    ],
-    "driveMinutes": 47,
-    "driveKm": 58.1,
-    "tollWon": 4100
+    ]
   },
   {
     "kakaoPlaceId": "1740761276",
@@ -620403,8 +620591,8 @@
     "straightKm": 47.27,
     "driveMinutesEst": 64,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 26% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/HXtlcY120oB",
     "attributes": null,
@@ -620425,8 +620613,8 @@
     "straightKm": 47.13,
     "driveMinutesEst": 64,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -620446,8 +620634,8 @@
     "straightKm": 38.36,
     "driveMinutesEst": 52,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/FHb0lv8Ayxl",
     "attributes": null,
@@ -620489,6 +620677,9 @@
     "phone": "031-529-2281",
     "straightKm": 45.3,
     "driveMinutesEst": 61,
+    "driveMinutes": 56,
+    "driveKm": 68.5,
+    "tollWon": 4100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620513,10 +620704,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 56,
-    "driveKm": 68.5,
-    "tollWon": 4100
+    ]
   },
   {
     "kakaoPlaceId": "1296157456",
@@ -620576,8 +620764,8 @@
     "straightKm": 44.07,
     "driveMinutesEst": 59,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.7건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/EchgyICzak2",
     "attributes": null,
@@ -620597,6 +620785,9 @@
     "phone": "031-576-3336",
     "straightKm": 53.07,
     "driveMinutesEst": 72,
+    "driveMinutes": 66,
+    "driveKm": 72.3,
+    "tollWon": 5400,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620622,10 +620813,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 66,
-    "driveKm": 72.3,
-    "tollWon": 5400
+    ]
   },
   {
     "kakaoPlaceId": "1593679835",
@@ -620677,6 +620865,9 @@
     "phone": "031-594-5006",
     "straightKm": 54.12,
     "driveMinutesEst": 73,
+    "driveMinutes": 65,
+    "driveKm": 72.3,
+    "tollWon": 5400,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620703,10 +620894,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 65,
-    "driveKm": 72.3,
-    "tollWon": 5400
+    ]
   },
   {
     "kakaoPlaceId": "1800043756",
@@ -620744,6 +620932,9 @@
     "phone": "0503-7154-7898",
     "straightKm": 50.52,
     "driveMinutesEst": 68,
+    "driveMinutes": 63,
+    "driveKm": 67,
+    "tollWon": 4100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620768,10 +620959,7 @@
       "일식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 63,
-    "driveKm": 67,
-    "tollWon": 4100
+    ]
   },
   {
     "kakaoPlaceId": "1841021384",
@@ -620788,8 +620976,8 @@
     "straightKm": 50.46,
     "driveMinutesEst": 68,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -620809,8 +620997,8 @@
     "straightKm": 47.99,
     "driveMinutesEst": 65,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.7건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/A2kNHAGafE6",
     "attributes": null,
@@ -620831,8 +621019,8 @@
     "straightKm": 51.8,
     "driveMinutesEst": 70,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.1건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/Km0tlvfsh4w",
     "attributes": null,
@@ -620874,6 +621062,9 @@
     "phone": "0503-7153-9405",
     "straightKm": 47.89,
     "driveMinutesEst": 65,
+    "driveMinutes": 65,
+    "driveKm": 66.2,
+    "tollWon": 4500,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -620897,10 +621088,7 @@
     "tags": [
       "고기구이",
       "예약가능"
-    ],
-    "driveMinutes": 65,
-    "driveKm": 66.2,
-    "tollWon": 4500
+    ]
   },
   {
     "kakaoPlaceId": "473372452",
@@ -620939,8 +621127,8 @@
     "straightKm": 59.36,
     "driveMinutesEst": 80,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/6DUFaNky725",
     "attributes": null,
@@ -621004,6 +621192,9 @@
     "phone": null,
     "straightKm": 16.86,
     "driveMinutesEst": 23,
+    "driveMinutes": 32,
+    "driveKm": 23.6,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621027,10 +621218,7 @@
     "tags": [
       "양식",
       "룸있음"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 23.6,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "304884707",
@@ -621047,8 +621235,8 @@
     "straightKm": 15.31,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 6% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/DZyebIrpbm9",
     "attributes": null,
@@ -621069,8 +621257,8 @@
     "straightKm": 15.68,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/FbfBpPUbG84",
     "attributes": null,
@@ -621112,6 +621300,9 @@
     "phone": "0503-7152-4592",
     "straightKm": 9.25,
     "driveMinutesEst": 12,
+    "driveMinutes": 24,
+    "driveKm": 13.2,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621135,10 +621326,7 @@
     "tags": [
       "중식",
       "예약가능"
-    ],
-    "driveMinutes": 24,
-    "driveKm": 13.2,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "11387632",
@@ -621155,8 +621343,8 @@
     "straightKm": 19.76,
     "driveMinutesEst": 27,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 6% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -621196,6 +621384,9 @@
     "phone": null,
     "straightKm": 15.86,
     "driveMinutesEst": 21,
+    "driveMinutes": 29,
+    "driveKm": 21.3,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621218,10 +621409,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 29,
-    "driveKm": 21.3,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "19478518",
@@ -621301,6 +621489,9 @@
     "phone": "031-392-9234",
     "straightKm": 24.3,
     "driveMinutesEst": 33,
+    "driveMinutes": 34,
+    "driveKm": 31.2,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621325,10 +621516,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 34,
-    "driveKm": 31.2,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "89475638",
@@ -621345,8 +621533,8 @@
     "straightKm": 24.08,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 28% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/7cYS89vit3P",
     "attributes": null,
@@ -621388,8 +621576,8 @@
     "straightKm": 29.44,
     "driveMinutesEst": 40,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.7건 < 4건",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/CA9UmVmm42K",
     "attributes": null,
@@ -621453,6 +621641,9 @@
     "phone": "031-461-3777",
     "straightKm": 27.95,
     "driveMinutesEst": 38,
+    "driveMinutes": 39,
+    "driveKm": 37.6,
+    "tollWon": 2500,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621476,10 +621667,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 39,
-    "driveKm": 37.6,
-    "tollWon": 2500
+    ]
   },
   {
     "kakaoPlaceId": "188541076",
@@ -621495,6 +621683,9 @@
     "phone": null,
     "straightKm": 40.08,
     "driveMinutesEst": 54,
+    "driveMinutes": 53,
+    "driveKm": 51.1,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621521,10 +621712,7 @@
       "양식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 53,
-    "driveKm": 51.1,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "2085096653",
@@ -621541,8 +621729,8 @@
     "straightKm": 41.41,
     "driveMinutesEst": 56,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/3Lnfz05aoxt",
     "attributes": null,
@@ -621606,6 +621794,9 @@
     "phone": "031-795-7970",
     "straightKm": 41.29,
     "driveMinutesEst": 56,
+    "driveMinutes": 51,
+    "driveKm": 51.9,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621630,10 +621821,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 51,
-    "driveKm": 51.9,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "21544188",
@@ -621691,6 +621879,9 @@
     "phone": "031-526-6605",
     "straightKm": 50.05,
     "driveMinutesEst": 68,
+    "driveMinutes": 63,
+    "driveKm": 65.7,
+    "tollWon": 4300,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621715,10 +621906,7 @@
       "중식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 63,
-    "driveKm": 65.7,
-    "tollWon": 4300
+    ]
   },
   {
     "kakaoPlaceId": "1786979924",
@@ -621735,8 +621923,8 @@
     "straightKm": 37.78,
     "driveMinutesEst": 51,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 8% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/EZtclQc8PcP",
     "attributes": null,
@@ -621757,8 +621945,8 @@
     "straightKm": 36.5,
     "driveMinutesEst": 49,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -621799,6 +621987,9 @@
     "phone": "031-265-8827",
     "straightKm": 37.82,
     "driveMinutesEst": 51,
+    "driveMinutes": 52,
+    "driveKm": 48.2,
+    "tollWon": 2100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621823,10 +622014,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 52,
-    "driveKm": 48.2,
-    "tollWon": 2100
+    ]
   },
   {
     "kakaoPlaceId": "207046592",
@@ -621842,6 +622030,9 @@
     "phone": "031-264-1880",
     "straightKm": 37.94,
     "driveMinutesEst": 51,
+    "driveMinutes": 52,
+    "driveKm": 48.3,
+    "tollWon": 2100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621866,10 +622057,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 52,
-    "driveKm": 48.3,
-    "tollWon": 2100
+    ]
   },
   {
     "kakaoPlaceId": "1102421759",
@@ -621886,8 +622074,8 @@
     "straightKm": 45.4,
     "driveMinutesEst": 61,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 6건",
     "ambiguousName": true,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/D8M7abiimHm",
     "attributes": null,
@@ -621907,6 +622095,9 @@
     "phone": null,
     "straightKm": 50.67,
     "driveMinutesEst": 68,
+    "driveMinutes": 67,
+    "driveKm": 64.5,
+    "tollWon": 3400,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621929,10 +622120,7 @@
     },
     "tags": [
       "양식"
-    ],
-    "driveMinutes": 67,
-    "driveKm": 64.5,
-    "tollWon": 3400
+    ]
   },
   {
     "kakaoPlaceId": "396363597",
@@ -621969,6 +622157,9 @@
     "phone": "070-4365-7440",
     "straightKm": 23.62,
     "driveMinutesEst": 32,
+    "driveMinutes": 35,
+    "driveKm": 35.3,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -621992,10 +622183,7 @@
     "tags": [
       "일식",
       "예약가능"
-    ],
-    "driveMinutes": 35,
-    "driveKm": 35.3,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "1657015920",
@@ -622034,8 +622222,8 @@
     "straightKm": 38.18,
     "driveMinutesEst": 52,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 18% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/KGdrVfraDJD",
     "attributes": null,
@@ -622056,8 +622244,8 @@
     "straightKm": 27.07,
     "driveMinutesEst": 37,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/K5M0hB3AARR",
     "attributes": null,
@@ -622078,8 +622266,8 @@
     "straightKm": 28.29,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/6SGA15Mi4T4",
     "attributes": null,
@@ -622099,6 +622287,9 @@
     "phone": "0502-5553-3919",
     "straightKm": 39.08,
     "driveMinutesEst": 53,
+    "driveMinutes": 43,
+    "driveKm": 50.8,
+    "tollWon": 3400,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -622122,10 +622313,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 43,
-    "driveKm": 50.8,
-    "tollWon": 3400
+    ]
   },
   {
     "kakaoPlaceId": "1954339141",
@@ -622204,6 +622392,9 @@
     "phone": "031-948-8644",
     "straightKm": 30.49,
     "driveMinutesEst": 41,
+    "driveMinutes": 37,
+    "driveKm": 42.9,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -622228,10 +622419,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 37,
-    "driveKm": 42.9,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "1358791227",
@@ -622248,8 +622436,8 @@
     "straightKm": 23.37,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -622291,8 +622479,8 @@
     "straightKm": 68.43,
     "driveMinutesEst": 92,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.1건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/K9d8x7Xg2r4",
     "attributes": null,
@@ -622313,8 +622501,8 @@
     "straightKm": 65.61,
     "driveMinutesEst": 89,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.1건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/JSPIhsbxEWZ",
     "attributes": null,
@@ -622335,8 +622523,8 @@
     "straightKm": 67.3,
     "driveMinutesEst": 91,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/U90CrtDtGR",
     "attributes": null,
@@ -622357,8 +622545,8 @@
     "straightKm": 68.47,
     "driveMinutesEst": 92,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/K8RKLHtOtcb",
     "attributes": null,
@@ -622379,8 +622567,8 @@
     "straightKm": 68.26,
     "driveMinutesEst": 92,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -622399,6 +622587,9 @@
     "phone": "031-676-9151",
     "straightKm": 78.99,
     "driveMinutesEst": 107,
+    "driveMinutes": 83,
+    "driveKm": 101.2,
+    "tollWon": 5600,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -622421,10 +622612,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 83,
-    "driveKm": 101.2,
-    "tollWon": 5600
+    ]
   },
   {
     "kakaoPlaceId": "14511367",
@@ -622441,8 +622629,8 @@
     "straightKm": 77.19,
     "driveMinutesEst": 104,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/GcIoLSWqI0o",
     "attributes": null,
@@ -622462,6 +622650,9 @@
     "phone": null,
     "straightKm": 68.67,
     "driveMinutesEst": 93,
+    "driveMinutes": 75,
+    "driveKm": 85.9,
+    "tollWon": 5100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -622484,10 +622675,7 @@
     },
     "tags": [
       "양식"
-    ],
-    "driveMinutes": 75,
-    "driveKm": 85.9,
-    "tollWon": 5100
+    ]
   },
   {
     "kakaoPlaceId": "2108650336",
@@ -622504,8 +622692,8 @@
     "straightKm": 73.49,
     "driveMinutesEst": 99,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -622569,8 +622757,8 @@
     "straightKm": 22.95,
     "driveMinutesEst": 31,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 12% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/Dqp1gc1aFKL",
     "attributes": null,
@@ -622613,8 +622801,8 @@
     "straightKm": 15.75,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -622634,8 +622822,8 @@
     "straightKm": 15.47,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -622654,6 +622842,9 @@
     "phone": "0507-1304-9276",
     "straightKm": 9.59,
     "driveMinutesEst": 13,
+    "driveMinutes": 24,
+    "driveKm": 11.5,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -622677,10 +622868,7 @@
     "tags": [
       "고기구이",
       "예약가능"
-    ],
-    "driveMinutes": 24,
-    "driveKm": 11.5,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "236900693",
@@ -622697,8 +622885,8 @@
     "straightKm": 17.48,
     "driveMinutesEst": 24,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/LaXxO8qvwbf",
     "attributes": null,
@@ -622776,6 +622964,9 @@
     "phone": "010-4347-0218",
     "straightKm": 16.58,
     "driveMinutesEst": 22,
+    "driveMinutes": 32,
+    "driveKm": 26.8,
+    "tollWon": 900,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -622800,10 +622991,7 @@
       "고기구이",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 32,
-    "driveKm": 26.8,
-    "tollWon": 900
+    ]
   },
   {
     "kakaoPlaceId": "2026960587",
@@ -622819,6 +623007,9 @@
     "phone": null,
     "straightKm": 17.58,
     "driveMinutesEst": 24,
+    "driveMinutes": 37,
+    "driveKm": 22.8,
+    "tollWon": 0,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -622843,10 +623034,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 37,
-    "driveKm": 22.8,
-    "tollWon": 0
+    ]
   },
   {
     "kakaoPlaceId": "1414926666",
@@ -622862,6 +623050,9 @@
     "phone": null,
     "straightKm": 20.17,
     "driveMinutesEst": 27,
+    "driveMinutes": 33,
+    "driveKm": 31.4,
+    "tollWon": 2000,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -622885,10 +623076,7 @@
     "tags": [
       "한식",
       "예약가능"
-    ],
-    "driveMinutes": 33,
-    "driveKm": 31.4,
-    "tollWon": 2000
+    ]
   },
   {
     "kakaoPlaceId": "2047266800",
@@ -622941,8 +623129,8 @@
     "straightKm": 42.77,
     "driveMinutesEst": 58,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.8건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/Kmq4v1NrwLI",
     "attributes": null,
@@ -622985,8 +623173,8 @@
     "straightKm": 45.42,
     "driveMinutesEst": 61,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -623005,6 +623193,9 @@
     "phone": "0507-1419-1275",
     "straightKm": 47.35,
     "driveMinutesEst": 64,
+    "driveMinutes": 63,
+    "driveKm": 60.1,
+    "tollWon": 3600,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -623028,10 +623219,7 @@
     "tags": [
       "고기구이",
       "예약가능"
-    ],
-    "driveMinutes": 63,
-    "driveKm": 60.1,
-    "tollWon": 3600
+    ]
   },
   {
     "kakaoPlaceId": "134766151",
@@ -623048,8 +623236,8 @@
     "straightKm": 46.11,
     "driveMinutesEst": 62,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 4% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -623069,8 +623257,8 @@
     "straightKm": 34.07,
     "driveMinutesEst": 46,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 18% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/LxVYp4txtuO",
     "attributes": null,
@@ -623090,6 +623278,9 @@
     "phone": "010-7228-1964",
     "straightKm": 38.22,
     "driveMinutesEst": 52,
+    "driveMinutes": 53,
+    "driveKm": 47.5,
+    "tollWon": 1600,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -623114,10 +623305,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 53,
-    "driveKm": 47.5,
-    "tollWon": 1600
+    ]
   },
   {
     "kakaoPlaceId": "2037187363",
@@ -623133,6 +623321,9 @@
     "phone": null,
     "straightKm": 55.72,
     "driveMinutesEst": 75,
+    "driveMinutes": 61,
+    "driveKm": 65.8,
+    "tollWon": 2800,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -623155,10 +623346,7 @@
     },
     "tags": [
       "한식"
-    ],
-    "driveMinutes": 61,
-    "driveKm": 65.8,
-    "tollWon": 2800
+    ]
   },
   {
     "kakaoPlaceId": "663375518",
@@ -623175,8 +623363,8 @@
     "straightKm": 47.18,
     "driveMinutesEst": 64,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 17% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/2uhssRL9Yzs",
     "attributes": null,
@@ -623219,8 +623407,8 @@
     "straightKm": 53.13,
     "driveMinutesEst": 72,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 6% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/AK4P4aY3drv",
     "attributes": null,
@@ -623283,6 +623471,9 @@
     "phone": "031-821-2221",
     "straightKm": 45.7,
     "driveMinutesEst": 62,
+    "driveMinutes": 54,
+    "driveKm": 63.5,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -623307,10 +623498,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 54,
-    "driveKm": 63.5,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "13580431",
@@ -623371,8 +623559,8 @@
     "straightKm": 45.95,
     "driveMinutesEst": 62,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 1.0건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/1IQnDcQqcje",
     "attributes": null,
@@ -623393,8 +623581,8 @@
     "straightKm": 40.51,
     "driveMinutesEst": 55,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 16% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search2.kakaocdn.net/argon/130x130_85_c/7Xm14aOCheI",
     "attributes": null,
@@ -623436,8 +623624,8 @@
     "straightKm": 43.68,
     "driveMinutesEst": 59,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -623457,8 +623645,8 @@
     "straightKm": 70.65,
     "driveMinutesEst": 95,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 7% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/DATynCkumqh",
     "attributes": null,
@@ -623479,8 +623667,8 @@
     "straightKm": 52.68,
     "driveMinutesEst": 71,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.4건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/C8ymeSFPtTy",
     "attributes": null,
@@ -623501,8 +623689,8 @@
     "straightKm": 49.83,
     "driveMinutesEst": 67,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.1건 < 6건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/GTdfVfl1g08",
     "attributes": null,
@@ -623523,8 +623711,8 @@
     "straightKm": 47.08,
     "driveMinutesEst": 64,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/I7laQXxyo97",
     "attributes": null,
@@ -623545,8 +623733,8 @@
     "straightKm": 82.74,
     "driveMinutesEst": 112,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.2건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search3.kakaocdn.net/argon/130x130_85_c/7i478Ghi60c",
     "attributes": null,
@@ -623566,6 +623754,9 @@
     "phone": "031-542-0045",
     "straightKm": 50.81,
     "driveMinutesEst": 69,
+    "driveMinutes": 63,
+    "driveKm": 67,
+    "tollWon": 2700,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -623590,10 +623781,7 @@
       "한식",
       "룸있음",
       "예약가능"
-    ],
-    "driveMinutes": 63,
-    "driveKm": 67,
-    "tollWon": 2700
+    ]
   },
   {
     "kakaoPlaceId": "23008357",
@@ -623610,8 +623798,8 @@
     "straightKm": 70.8,
     "driveMinutesEst": 96,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.2건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/2kP8ZLIlkLA",
     "attributes": null,
@@ -623632,8 +623820,8 @@
     "straightKm": 89.73,
     "driveMinutesEst": 121,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.1건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/IIYvsf4Nyvk",
     "attributes": null,
@@ -623654,8 +623842,8 @@
     "straightKm": 82.97,
     "driveMinutesEst": 112,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.9건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/DcN1GpPfjaX",
     "attributes": null,
@@ -623783,8 +623971,8 @@
     "straightKm": 57.46,
     "driveMinutesEst": 78,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -623804,8 +623992,8 @@
     "straightKm": 60.53,
     "driveMinutesEst": 82,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.6건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/H4UL5P3Cy6V",
     "attributes": null,
@@ -623848,8 +624036,8 @@
     "straightKm": 53.92,
     "driveMinutesEst": 73,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.3건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/HstOKSFgN2n",
     "attributes": null,
@@ -623870,8 +624058,8 @@
     "straightKm": 63.51,
     "driveMinutesEst": 86,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 0% < 30%",
     "ambiguousName": false,
     "attributes": null,
     "tags": []
@@ -623911,6 +624099,9 @@
     "phone": "031-581-3749",
     "straightKm": 76.44,
     "driveMinutesEst": 103,
+    "driveMinutes": 93,
+    "driveKm": 104.8,
+    "tollWon": 4100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -623933,10 +624124,7 @@
     },
     "tags": [
       "양식"
-    ],
-    "driveMinutes": 93,
-    "driveKm": 104.8,
-    "tollWon": 4100
+    ]
   },
   {
     "kakaoPlaceId": "514585878",
@@ -623952,6 +624140,9 @@
     "phone": "0507-1365-6161",
     "straightKm": 76.6,
     "driveMinutesEst": 103,
+    "driveMinutes": 91,
+    "driveKm": 104.3,
+    "tollWon": 4100,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
@@ -623975,10 +624166,7 @@
     "tags": [
       "분식",
       "예약가능"
-    ],
-    "driveMinutes": 91,
-    "driveKm": 104.3,
-    "tollWon": 4100
+    ]
   },
   {
     "kakaoPlaceId": "1959412538",
@@ -623995,8 +624183,8 @@
     "straightKm": 68.03,
     "driveMinutesEst": 92,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 2% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/K0nFYQEH6dw",
     "attributes": null,
@@ -624017,8 +624205,8 @@
     "straightKm": 75.02,
     "driveMinutesEst": 101,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 20% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/C9XOMvFSu4g",
     "attributes": null,
@@ -624039,8 +624227,8 @@
     "straightKm": 64.69,
     "driveMinutesEst": 87,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "정밀도 18% < 30%",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/IawUT2K4lAe",
     "attributes": null,
@@ -624083,8 +624271,8 @@
     "straightKm": 60.22,
     "driveMinutesEst": 81,
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "월 0.2건 < 8건",
     "ambiguousName": false,
     "imageUrl": "https://search4.kakaocdn.net/argon/130x130_85_c/CdgprcWMF6x",
     "attributes": null,
