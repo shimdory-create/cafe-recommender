@@ -618824,6 +618824,7 @@
     "firstSeenAt": "2026-12-01T09:04:00.124Z",
     "status": "active",
     "excludeReason": null,
+    "quietSince": null,
     "ambiguousName": false,
     "imageUrl": "https://search1.kakaocdn.net/argon/130x130_85_c/OaGjFBJI5P",
     "attributes": {
@@ -618843,8 +618844,7 @@
     },
     "tags": [
       "일식"
-    ],
-    "quietSince": null
+    ]
   },
   {
     "kakaoPlaceId": "27266061",
