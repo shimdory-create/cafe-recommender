@@ -41,18 +41,18 @@
   },
   {
     "source": "kakao-local-restaurant",
-    "lastSuccessAt": "2026-12-01T09:04:00.124Z",
+    "lastSuccessAt": "2026-12-15T14:46:45.235Z",
     "lastError": null,
     "consecutiveFailures": 0,
-    "updatedAt": "2026-12-01T09:04:00.124Z",
+    "updatedAt": "2026-12-15T14:46:45.235Z",
     "quotaErrorsToday": 0
   },
   {
     "source": "harvest-restaurant",
     "lastSuccessAt": "2026-09-21T19:40:39.049Z",
-    "lastError": "LLM 스키마 검증 실패 (2회 시도): JSON 파싱 실패",
-    "consecutiveFailures": 19,
-    "updatedAt": "2026-12-01T09:04:00.124Z",
+    "lastError": "kakao-local HTTP 400: {\"code\":-2, \"msg\":\"Max (query) length 100\"}",
+    "consecutiveFailures": 27,
+    "updatedAt": "2026-12-15T14:46:45.235Z",
     "quotaErrorsToday": 0
   },
   {
