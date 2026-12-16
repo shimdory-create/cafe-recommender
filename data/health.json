@@ -66,17 +66,17 @@
   {
     "source": "classify-restaurant",
     "lastSuccessAt": "2026-12-16T04:33:52.072Z",
-    "lastError": null,
-    "consecutiveFailures": 0,
-    "updatedAt": "2026-12-16T04:33:52.072Z",
+    "lastError": "fetch failed",
+    "consecutiveFailures": 141,
+    "updatedAt": "2026-12-16T09:42:05.961Z",
     "quotaErrorsToday": 0
   },
   {
     "source": "kakao-directions-restaurant",
     "lastSuccessAt": "2026-12-03T21:19:17.515Z",
     "lastError": "fetch failed",
-    "consecutiveFailures": 1,
-    "updatedAt": "2026-12-07T02:59:00.619Z",
+    "consecutiveFailures": 2,
+    "updatedAt": "2026-12-16T10:06:49.681Z",
     "quotaErrorsToday": 0
   },
   {
