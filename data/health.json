@@ -81,18 +81,18 @@
   },
   {
     "source": "kakao-local-spot",
-    "lastSuccessAt": "2026-12-09T04:39:37.765Z",
+    "lastSuccessAt": "2026-12-23T00:19:31.824Z",
     "lastError": null,
     "consecutiveFailures": 0,
-    "updatedAt": "2026-12-09T04:39:37.765Z",
+    "updatedAt": "2026-12-23T00:19:31.824Z",
     "quotaErrorsToday": 0
   },
   {
     "source": "harvest-spot",
     "lastSuccessAt": "2026-09-22T20:16:38.188Z",
     "lastError": "kakao-local HTTP 400: {\"code\":-2, \"msg\":\"Max (query) length 100\"}",
-    "consecutiveFailures": 11,
-    "updatedAt": "2026-12-09T04:39:37.765Z",
+    "consecutiveFailures": 12,
+    "updatedAt": "2026-12-23T00:19:31.824Z",
     "quotaErrorsToday": 0
   },
   {
