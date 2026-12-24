@@ -106,17 +106,17 @@
   {
     "source": "classify-spot",
     "lastSuccessAt": "2026-12-23T17:29:31.464Z",
-    "lastError": null,
-    "consecutiveFailures": 0,
-    "updatedAt": "2026-12-23T17:29:31.464Z",
+    "lastError": "fetch failed",
+    "consecutiveFailures": 20,
+    "updatedAt": "2026-12-24T02:50:19.851Z",
     "quotaErrorsToday": 0
   },
   {
     "source": "kakao-directions-spot",
     "lastSuccessAt": "2026-12-11T03:46:45.292Z",
     "lastError": "fetch failed",
-    "consecutiveFailures": 75,
-    "updatedAt": "2026-12-23T02:40:14.469Z",
+    "consecutiveFailures": 100,
+    "updatedAt": "2026-12-24T02:53:52.012Z",
     "quotaErrorsToday": 0
   },
   {
