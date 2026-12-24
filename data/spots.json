@@ -330911,12 +330911,32 @@
     "straightKm": 20.92,
     "driveMinutesEst": 28,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search3.daumcdn.net/argon/130x130_85_c/6nOyIyx6wkz",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "관광지/명소",
+        "전시/박물관",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "이회영기념관은 일제강점기 독립운동가 우당 이회영 선생과 그 가족의 독립운동 정신을 기리는 역사 전시공간입니다",
+      "parkingGrade": "D",
+      "parkingEvidence": "이회영기념관 앞에는 주차할 수 있는 공간이 따로 없다. 공영주차장을 이용...",
+      "stayDuration": null,
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 3,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "관광지/명소",
+      "전시/박물관",
+      "아이와 가기 좋은 곳"
+    ]
   },
   {
     "kakaoPlaceId": "17952661",
@@ -331021,12 +331041,35 @@
     "straightKm": 22.21,
     "driveMinutesEst": 30,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search2.daumcdn.net/argon/130x130_85_c/6xJ4DEEgKMa",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "자연/공원",
+        "관광지/명소",
+        "계절명소"
+      ],
+      "evidence": "서울 중구 여행 남산 공원 길을 걷다가 우연히 발견한 철문 철문 너머로는 홍살문이 서있다 궁금증에 발걸음을 옮겨본다 와룡묘",
+      "parkingGrade": "C",
+      "parkingEvidence": "주차 : 불가",
+      "stayDuration": null,
+      "indoorOutdoor": "outdoor",
+      "season": "가을",
+      "teenAppeal": 1,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "자연/공원",
+      "관광지/명소",
+      "계절명소"
+    ],
+    "driveMinutes": 38,
+    "driveKm": 29,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "233135775",
@@ -331043,12 +331086,32 @@
     "straightKm": 22.24,
     "driveMinutesEst": 30,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search4.daumcdn.net/argon/130x130_85_c/GZkRYFwH9VR",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "관광지/명소",
+        "전시/박물관",
+        "체험"
+      ],
+      "evidence": "청계소울오션은 서울을 상징하는 해치의 물놀이와 서울의 랜드마크를 표현하며 클로드 모네의 명화를 바탕으로 미디어아트로 재해석한 작품도 제공됩니다",
+      "parkingGrade": "D",
+      "parkingEvidence": "전용 주차장 없음 (대중교통 권장)",
+      "stayDuration": null,
+      "indoorOutdoor": "outdoor",
+      "season": null,
+      "teenAppeal": 4,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "관광지/명소",
+      "전시/박물관",
+      "체험"
+    ]
   },
   {
     "kakaoPlaceId": "151572907",
@@ -331172,11 +331235,23 @@
     "straightKm": 21.94,
     "driveMinutesEst": 30,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "동네 카페 (성격 태그 0개)",
     "ambiguousName": false,
     "imageUrl": "https://search1.daumcdn.net/argon/130x130_85_c/DSp67wKHwyG",
-    "attributes": null,
+    "attributes": {
+      "tags": [],
+      "evidence": "용산2가동 주민센터 입구 왼편!! 무료 생수 자판기 이용 방법",
+      "parkingGrade": "B",
+      "parkingEvidence": "용산2가동 주민센터공영주차장 서울특별시 용산구 신흥로 90 ⏰ 24시간 연중무휴 (평일·토요일·공휴일 동일) 🚗 공영 노외주차장 60면",
+      "stayDuration": null,
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": null,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
     "tags": []
   },
   {
@@ -331282,12 +331357,35 @@
     "straightKm": 20.83,
     "driveMinutesEst": 28,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search2.daumcdn.net/argon/130x130_85_c/GcHN4M4otmZ",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "전시/박물관",
+        "체험",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "크라운해태제과가 운영하는 어린이 전용 뮤지엄입니다 구성주의 철학에 기초한 레지오 에밀리아 교육법을... 과자집 만들기 체험을 예약하고 다녀왔답니다",
+      "parkingGrade": "B",
+      "parkingEvidence": "주차 : 건물 지상에 가능 (주차 공간은 협소)",
+      "stayDuration": "3시간",
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 0,
+      "confidence": 1,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "전시/박물관",
+      "체험",
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 33,
+    "driveKm": 26.1,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "1202529903",
@@ -331537,12 +331635,30 @@
     "straightKm": 29.01,
     "driveMinutesEst": 39,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search1.daumcdn.net/argon/130x130_85_c/5FOQXkDIxyx",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "체험",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "어린이부터 성인까지 같이 즐길 수 있는 체험이라 건대가볼만한곳",
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 : 불가",
+      "stayDuration": "3시간",
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 4,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "체험",
+      "아이와 가기 좋은 곳"
+    ]
   },
   {
     "kakaoPlaceId": "27443130",
@@ -331816,12 +331932,30 @@
     "straightKm": 23.88,
     "driveMinutesEst": 32,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search1.daumcdn.net/argon/130x130_85_c/36OxnHwMMc1",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "관광지/명소",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "서울 성북구 북정마을은 한양도성 성곽 아래 자리한 오래된 마을입니다. 고즈넉한 골목과 서울 도심 전망, 독립운동가 한용운의 심우장이 어우러져 초등학교 2학년·4학년 아이들과 역사체험을 즐기기에 좋은 곳입니다.",
+      "parkingGrade": "D",
+      "parkingEvidence": "마을 전용 주차장이 없고 골목이 좁아 대중교통 이용을 추천합니다.",
+      "stayDuration": null,
+      "indoorOutdoor": "outdoor",
+      "season": null,
+      "teenAppeal": 3,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "관광지/명소",
+      "아이와 가기 좋은 곳"
+    ]
   },
   {
     "kakaoPlaceId": "10485530",
@@ -332565,12 +332699,30 @@
     "straightKm": 15.39,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search4.daumcdn.net/argon/130x130_85_c/3ddn952W4jZ",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "쇼핑/아울렛",
+        "소품샵/편집숍"
+      ],
+      "evidence": "365일 크리스마스를 만날 수 있는 소품샵이 망원동에 있다는 사실, 알고 계셨나요~? 🎄프레젠트모먼트 망원본점🎄",
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 : 매장 전용 주차장 없음",
+      "stayDuration": null,
+      "indoorOutdoor": "indoor",
+      "season": "사계절",
+      "teenAppeal": 4,
+      "confidence": 1,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "쇼핑/아울렛",
+      "소품샵/편집숍"
+    ]
   },
   {
     "kakaoPlaceId": "448668296",
@@ -332911,12 +333063,33 @@
     "straightKm": 10.68,
     "driveMinutesEst": 14,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search4.daumcdn.net/argon/130x130_85_c/LS73eCWshPr",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "쇼핑/아울렛",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "고척 아이파크몰에서 보낸 주말 오후, 카페, 식당부터 장난감 가게, 키즈카페까지... 4살 아이부터 9살 오빠까지 모두가 만족할 수 있었던 코스였다",
+      "parkingGrade": "B",
+      "parkingEvidence": "아이파크몰 주차 지원 (최초 30분 무료, 금액별 최대 4시간)",
+      "stayDuration": "반나절",
+      "indoorOutdoor": "indoor",
+      "season": "사계절",
+      "teenAppeal": 3,
+      "confidence": 1,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "쇼핑/아울렛",
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 29,
+    "driveKm": 13.7,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "10126185",
@@ -333064,12 +333237,30 @@
     "straightKm": 14.85,
     "driveMinutesEst": 20,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search1.daumcdn.net/argon/130x130_85_c/6Fh3mcl5ijv",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "체험",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "보드게임 뿐만 아니라 닌텐도,OTT 까지 다양한 컨텐츠를 한번에 즐길 수 있는 곳이라 영등포 데이트 코스",
+      "parkingGrade": "D",
+      "parkingEvidence": "주차: 주차 불가",
+      "stayDuration": "3시간",
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 5,
+      "confidence": 1,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "체험",
+      "아이와 가기 좋은 곳"
+    ]
   },
   {
     "kakaoPlaceId": "29533024",
@@ -333343,12 +333534,33 @@
     "straightKm": 26.94,
     "driveMinutesEst": 36,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search2.daumcdn.net/argon/130x130_85_c/2mMAx0ILSKT",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "쇼핑/아울렛",
+        "소품샵/편집숍"
+      ],
+      "evidence": "북유럽 디자인 가구, 조명에 관심 있는 분들에게 추천하는, 가구까지 한 자리에서 구경할 수 있어 양재천 볼거리로 손색없는 완벽한 데이트코스였다.",
+      "parkingGrade": "B",
+      "parkingEvidence": "주차: 매장 앞 소수 가능하나 협소한 편",
+      "stayDuration": null,
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 2,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "쇼핑/아울렛",
+      "소품샵/편집숍"
+    ],
+    "driveMinutes": 37,
+    "driveKm": 36.6,
+    "tollWon": 2700
   },
   {
     "kakaoPlaceId": "26331691",
@@ -333712,12 +333924,31 @@
     "straightKm": 11.06,
     "driveMinutesEst": 15,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search2.daumcdn.net/argon/130x130_85_c/3nhR8DJde7t",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "쇼핑/아울렛"
+      ],
+      "evidence": "평소 빈티지 의류에 관심이 있거나 부담 없는 가격으로 옷을 구매하고 싶은 분들에게 소개하고 싶은 곳입니다.",
+      "parkingGrade": "B",
+      "parkingEvidence": "주차는 신포시장 맞은편에 위치한 답동성당에 주차하시면 2시간까지 무료 가능해요!",
+      "stayDuration": null,
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 4,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "쇼핑/아울렛"
+    ],
+    "driveMinutes": 27,
+    "driveKm": 15.9,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "21160515",
@@ -333949,12 +334180,37 @@
     "straightKm": 24.36,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search1.daumcdn.net/argon/130x130_85_c/2EbyxCbep53",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "자연/공원",
+        "관광지/명소",
+        "드라이브",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "강화 광성보 용두돈대까지 걸어보다 있었습니다. ... 아이와 함께 둘러봐도 좋고 데이트를 하면서 걷기... 강화 광성보, 용두돈대까지 천천히 걸어본 강화도 역사 여행 마주한 용두돈대까지 이어서 둘러보는 재미가 있다. ... 강화 광성보 용두돈대 드라이브 추천",
+      "parkingGrade": "A",
+      "parkingEvidence": "주차료 : 무료",
+      "stayDuration": "1시간",
+      "indoorOutdoor": "outdoor",
+      "season": null,
+      "teenAppeal": 3,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "자연/공원",
+      "관광지/명소",
+      "드라이브",
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 55,
+    "driveKm": 36.1,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1626049845",
@@ -333971,12 +334227,35 @@
     "straightKm": 24.63,
     "driveMinutesEst": 33,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search2.daumcdn.net/argon/130x130_85_c/Kw99JdetG4g",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "자연/공원",
+        "관광지/명소",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "강화도 아이와 가볼만한 곳 - 26.10.11 내려다볼 수 있어 잠시 멈춰 풍경을 감상하게 된다. 강화도 특유의 너른 물길과 섬, 숲이 어우러진 모습이 생각보다 훨씬 시원하게 다가왔다.",
+      "parkingGrade": "A",
+      "parkingEvidence": "🅿️주차장 : 무료",
+      "stayDuration": "1~2시간",
+      "indoorOutdoor": "outdoor",
+      "season": null,
+      "teenAppeal": 2,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "자연/공원",
+      "관광지/명소",
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 54,
+    "driveKm": 36,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "1894651605",
@@ -334081,12 +334360,37 @@
     "straightKm": 20.73,
     "driveMinutesEst": 28,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search3.daumcdn.net/argon/130x130_85_c/AQlP3QvDs5T",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "관광지/명소",
+        "전시/박물관",
+        "체험",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "인천학생과학관 아이와 가볼 만한 곳, 무료 과학체험부터 수족관까지",
+      "parkingGrade": "B",
+      "parkingEvidence": "인천학생과학관 주차장은 무료로 이용할 수 있지만 공간이 다소 협소한 편이니 주말에는 조금 여유롭게",
+      "stayDuration": "2시간",
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 3,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "관광지/명소",
+      "전시/박물관",
+      "체험",
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 31,
+    "driveKm": 25.6,
+    "tollWon": 2000
   },
   {
     "kakaoPlaceId": "622585882",
@@ -335154,12 +335458,31 @@
     "straightKm": 21.88,
     "driveMinutesEst": 30,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search4.daumcdn.net/argon/130x130_85_c/DT0pype3hqA",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "0~36개월 미만 아기들만 입장할 수 있는 바니바니베이비키즈카페에 다녀왔어요!",
+      "parkingGrade": "B",
+      "parkingEvidence": "건물 내 주차자리는 협소할 수 있습니다. 비산이마트에 주차 가능합니다.",
+      "stayDuration": null,
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 0,
+      "confidence": 1,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 25,
+    "driveKm": 26.4,
+    "tollWon": 900
   },
   {
     "kakaoPlaceId": "1524275017",
@@ -335605,12 +335928,35 @@
     "straightKm": 67.37,
     "driveMinutesEst": 91,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search1.daumcdn.net/argon/130x130_85_c/rID0OmlBW6",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "관광지/명소",
+        "체험",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "마토예술제는 마지막 주 토요일에 하는 예술제라는 뜻이에요. 평택시문화재단이 주관하여 지역 주민과 방문객들에게 수준 높은 문화 예술 향유 기회를 선사하는 대표적인 도심형 축제입니다.",
+      "parkingGrade": "B",
+      "parkingEvidence": "주차: 커뮤니티센터 앞 공터주차장(무료), 팽성안정리쇼핑몰 공영주차장(유료)",
+      "stayDuration": "4시간",
+      "indoorOutdoor": "mixed",
+      "season": "가을",
+      "teenAppeal": 3,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "관광지/명소",
+      "체험",
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 62,
+    "driveKm": 82.6,
+    "tollWon": 4200
   },
   {
     "kakaoPlaceId": "1959984917",
@@ -336181,12 +336527,33 @@
     "straightKm": 15.64,
     "driveMinutesEst": 21,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": true,
     "imageUrl": "https://search1.daumcdn.net/argon/130x130_85_c/2MaYtYC5omF",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "쇼핑/아울렛",
+        "소품샵/편집숍"
+      ],
+      "evidence": "일본 100엔샵 와츠(Watts)가 고양 향동에 문을 열었다는 소식을 듣고 저도 발 빠르게 다녀왔어요.",
+      "parkingGrade": "B",
+      "parkingEvidence": "주차는 구매 고객에 한 해 1시간 무료",
+      "stayDuration": null,
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 4,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "쇼핑/아울렛",
+      "소품샵/편집숍"
+    ],
+    "driveMinutes": 29,
+    "driveKm": 27.9,
+    "tollWon": 900
   },
   {
     "kakaoPlaceId": "23613322",
@@ -336503,12 +336870,31 @@
     "straightKm": 21.35,
     "driveMinutesEst": 29,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search3.daumcdn.net/argon/130x130_85_c/L9mZwP1bY78",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "약 1000평 규모의 초대형 키즈카페로 소개되는 곳으로, 넓은 실내 놀이공간을 찾는 가족들에게 관심을 받을 만한 장소예요.",
+      "parkingGrade": "A",
+      "parkingEvidence": "주차가 편하고 식사도 괜찮았던 브레드이발소타운 시화점.",
+      "stayDuration": "2시간",
+      "indoorOutdoor": "indoor",
+      "season": null,
+      "teenAppeal": 0,
+      "confidence": 1,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 31,
+    "driveKm": 26.8,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "494889141",
@@ -336782,12 +337168,37 @@
     "straightKm": 51.81,
     "driveMinutesEst": 70,
     "firstSeenAt": "2026-12-23T00:19:31.824Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search1.daumcdn.net/argon/130x130_85_c/BWJGyEwIeV",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "tags": [
+        "관광지/명소",
+        "전시/박물관",
+        "체험",
+        "아이와 가기 좋은 곳"
+      ],
+      "evidence": "지상 3층, 연면적 1,737㎡ 규모의 건물에는 박세리 기념관... 세리박위드용인은 박세리 선수, 감독님의 이름을 딴 복합문화공간입니당 경기도 용인시 처인구 용인종합운동장에 건물과 공원이 있더라구여~ 박세리 전시관과... 스포츠 체험부터 전시 관람, 독서와 야외 휴식까지 한 번에 즐길 수 있는 세리박위드 용인을 소개해 드리겠습니다.",
+      "parkingGrade": "A",
+      "parkingEvidence": "주차장은 넓고 쾌적합니다... 주차 공간도 넓어서 갈 때마다 자리가 꽤 널널했어요 :)",
+      "stayDuration": null,
+      "indoorOutdoor": "mixed",
+      "season": null,
+      "teenAppeal": 3,
+      "confidence": 0.9,
+      "extractedAt": "2026-12-24T17:24:30.727Z",
+      "modelVersion": "gemini-3.1-flash-lite+s1"
+    },
+    "tags": [
+      "관광지/명소",
+      "전시/박물관",
+      "체험",
+      "아이와 가기 좋은 곳"
+    ],
+    "driveMinutes": 48,
+    "driveKm": 63.2,
+    "tollWon": 3800
   },
   {
     "kakaoPlaceId": "2140774542",
