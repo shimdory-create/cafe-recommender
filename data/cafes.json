@@ -249449,12 +249449,41 @@
     "straightKm": 27.83,
     "driveMinutesEst": 38,
     "firstSeenAt": "2026-12-27T22:41:20.721Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search4.daumcdn.net/argon/130x130_85_c/mBNeKIHmJA",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "scale": "중형",
+      "seatsEstimate": null,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": null,
+      "bakerySignal": "베이커리 카페",
+      "menuLevel": 3,
+      "mealTypes": [
+        "빵",
+        "케이크",
+        "샌드위치"
+      ],
+      "signatureMenu": "롤케이크",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 불가",
+      "photoSpot": null,
+      "teenAppeal": 3,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "점심으로 할라피뇨 소세지 하나랑 모닝롤 포장해 왔습니다",
+      "extractedAt": "2026-12-31T17:17:27.726Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "브런치카페",
+      "디저트특화"
+    ]
   },
   {
     "kakaoPlaceId": "1387324500",
@@ -250389,12 +250418,38 @@
     "straightKm": 29.95,
     "driveMinutesEst": 40,
     "firstSeenAt": "2026-12-27T22:41:20.721Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search2.daumcdn.net/argon/130x130_85_c/2k47mCyfTWj",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "scale": "소형",
+      "seatsEstimate": 2,
+      "floors": 1,
+      "hasBakery": true,
+      "breadBakedOnsite": true,
+      "bakerySignal": "소금빵, 치아바타, 식빵, 스콘, 샌드위치 등 다양한 빵 판매",
+      "menuLevel": 3,
+      "mealTypes": [
+        "샌드위치"
+      ],
+      "signatureMenu": "소금빵",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 : 전용 주차장 없음 (포장 시 매장 앞 잠시 정차 가능)",
+      "photoSpot": null,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "당근라페 샌드위치를 보고 당장 달려갔답니다",
+      "extractedAt": "2026-12-31T17:17:27.726Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "브런치카페"
+    ]
   },
   {
     "kakaoPlaceId": "1018192221",
@@ -253052,11 +253107,33 @@
     "straightKm": 31.4,
     "driveMinutesEst": 42,
     "firstSeenAt": "2026-12-27T22:41:20.721Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "동네 카페 (성격 태그 0개)",
     "ambiguousName": false,
     "imageUrl": "https://search2.daumcdn.net/argon/130x130_85_c/Kt4To0xIGOt",
-    "attributes": null,
+    "attributes": {
+      "scale": null,
+      "seatsEstimate": null,
+      "floors": null,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 1,
+      "mealTypes": [],
+      "signatureMenu": "슬라임",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "B",
+      "parkingEvidence": "슬라라 이용 시 매장에서 4시간 무료 주차 등록 가능",
+      "photoSpot": null,
+      "teenAppeal": 1,
+      "stayDuration": "2시간",
+      "confidence": 0.9,
+      "evidence": "인천 영종구 공항문화로 127 인스파이어 엔터테인먼트 리조트 1층에 위치한 슬라임 키즈카페입니다.",
+      "extractedAt": "2026-12-31T17:17:27.726Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
     "tags": []
   },
   {
@@ -253732,12 +253809,43 @@
     "straightKm": 10.61,
     "driveMinutesEst": 14,
     "firstSeenAt": "2026-12-27T22:41:20.721Z",
-    "status": "pending_extraction",
+    "status": "active",
     "excludeReason": null,
     "ambiguousName": false,
     "imageUrl": "https://search4.daumcdn.net/argon/130x130_85_c/1oiyqDxnC4j",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": null,
+      "menuLevel": 2,
+      "mealTypes": [
+        "커피",
+        "팥빙수",
+        "차"
+      ],
+      "signatureMenu": "싸리재 팥빙수",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": null,
+      "parkingGrade": "C",
+      "parkingEvidence": "주차장x (인근 공영주차장 이용, 1분거리에 있음)",
+      "photoSpot": 4,
+      "teenAppeal": 4,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "싸리재는 머신을 사용하지 모카포트 전문점이라고 한다. 메뉴는 이렇게 구성되어 있다. 다음에는 싸리재에서 가장 유명한 팥빙수 먹으러 방문하려고요!",
+      "extractedAt": "2026-12-31T17:17:27.726Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페"
+    ],
+    "driveMinutes": 26,
+    "driveKm": 15.1,
+    "tollWon": 0
   },
   {
     "kakaoPlaceId": "520505939",
@@ -253805,12 +253913,41 @@
     "straightKm": 11.41,
     "driveMinutesEst": 15,
     "firstSeenAt": "2026-12-27T22:41:20.721Z",
-    "status": "pending_extraction",
-    "excludeReason": null,
+    "status": "excluded_auto",
+    "excludeReason": "주차 불가 — 차로 갈 수 없다",
     "ambiguousName": false,
     "imageUrl": "https://search3.daumcdn.net/argon/130x130_85_c/GEIlHPHunM4",
-    "attributes": null,
-    "tags": []
+    "attributes": {
+      "scale": "대형",
+      "seatsEstimate": null,
+      "floors": 2,
+      "hasBakery": null,
+      "breadBakedOnsite": null,
+      "bakerySignal": "티그레, 베이글 언급",
+      "menuLevel": 2,
+      "mealTypes": [
+        "커피",
+        "드립커피",
+        "티그레",
+        "베이글"
+      ],
+      "signatureMenu": "드립커피",
+      "viewStrength": 0,
+      "viewTypes": [],
+      "outdoorSeating": true,
+      "parkingGrade": "D",
+      "parkingEvidence": "주차 : 주차장 없음. 근처 개항장 공영주차장에 댐.",
+      "photoSpot": 5,
+      "teenAppeal": 5,
+      "stayDuration": null,
+      "confidence": 0.9,
+      "evidence": "카페 안에 나룻배가 있고, 깔끔해서 좋았던 시나루였는데요. 1층~2층 시나루. 나룻배가 있는 드립커피 카페. 티그레~ 보기만해도 딱딱해서 안짤릴거 같았는데 전혀요~~칼로 스르륵 잘리면서 꾸덕했고 초코 가득에다가 한입 먹었더니 소금의 짠맛이 같이나서 완전 단짠단짠 그잡채~~",
+      "extractedAt": "2026-12-31T17:17:27.726Z",
+      "modelVersion": "gemini-3.1-flash-lite+p2"
+    },
+    "tags": [
+      "대형카페"
+    ]
   },
   {
     "kakaoPlaceId": "472766372",
