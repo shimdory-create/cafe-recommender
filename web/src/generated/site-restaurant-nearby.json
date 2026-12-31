@@ -1012,7 +1012,7 @@
       {
         "id": "520505939",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "719850234",
@@ -1180,7 +1180,7 @@
       {
         "id": "1080888736",
         "distanceKm": 0,
-        "driveMinutes": null
+        "driveMinutes": 0
       },
       {
         "id": "1586942536",
@@ -1519,11 +1519,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "395646592",
-        "distanceKm": 1.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1080888736",
         "distanceKm": 2.1,
         "driveMinutes": null
@@ -1531,6 +1526,11 @@
       {
         "id": "619000766",
         "distanceKm": 0.4,
+        "driveMinutes": 5
+      },
+      {
+        "id": "395646592",
+        "distanceKm": 1.3,
         "driveMinutes": 5
       },
       {
@@ -3082,14 +3082,14 @@
   "7992623": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "156680146",
         "distanceKm": 0.8,
         "driveMinutes": 4
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 0.8,
+        "driveMinutes": 5
       },
       {
         "id": "1267167296",
@@ -3138,18 +3138,13 @@
   "7995681": {
     "cafes": [
       {
-        "id": "2066972976",
-        "distanceKm": 3.8,
-        "driveMinutes": null
-      },
-      {
-        "id": "204066896",
-        "distanceKm": 5.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1162383067",
         "distanceKm": 3.4,
+        "driveMinutes": 14
+      },
+      {
+        "id": "2066972976",
+        "distanceKm": 3.8,
         "driveMinutes": 14
       },
       {
@@ -3161,6 +3156,11 @@
         "id": "809187735",
         "distanceKm": 6.4,
         "driveMinutes": 19
+      },
+      {
+        "id": "315404546",
+        "distanceKm": 3.5,
+        "driveMinutes": 20
       }
     ],
     "spots": [
@@ -4426,11 +4426,6 @@
   "8050978": {
     "cafes": [
       {
-        "id": "2030750304",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1439030131",
         "distanceKm": 2,
         "driveMinutes": null
@@ -4439,6 +4434,11 @@
         "id": "803375233",
         "distanceKm": 2.8,
         "driveMinutes": null
+      },
+      {
+        "id": "2030750304",
+        "distanceKm": 1.1,
+        "driveMinutes": 7
       },
       {
         "id": "1928816021",
@@ -4874,14 +4874,14 @@
   "8081757": {
     "cafes": [
       {
-        "id": "520505939",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "956290678",
         "distanceKm": 0.5,
         "driveMinutes": 3
+      },
+      {
+        "id": "520505939",
+        "distanceKm": 0.6,
+        "driveMinutes": 5
       },
       {
         "id": "719850234",
@@ -6274,11 +6274,6 @@
   "8174854": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "9496658",
         "distanceKm": 0.7,
         "driveMinutes": 4
@@ -6287,6 +6282,11 @@
         "id": "1641825044",
         "distanceKm": 0.8,
         "driveMinutes": 5
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 0.6,
+        "driveMinutes": 6
       },
       {
         "id": "1678015703",
@@ -6447,14 +6447,14 @@
         "driveMinutes": 1
       },
       {
-        "id": "870725188",
-        "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
         "id": "1257256997",
         "distanceKm": 0.2,
         "driveMinutes": 3
+      },
+      {
+        "id": "870725188",
+        "distanceKm": 1,
+        "driveMinutes": 4
       },
       {
         "id": "2141579317",
@@ -8290,14 +8290,14 @@
   "8494566": {
     "cafes": [
       {
-        "id": "520505939",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "956290678",
         "distanceKm": 0.2,
         "driveMinutes": 2
+      },
+      {
+        "id": "520505939",
+        "distanceKm": 0.8,
+        "driveMinutes": 8
       },
       {
         "id": "1383641227",
@@ -9420,11 +9420,6 @@
         "driveMinutes": 3
       },
       {
-        "id": "309157935",
-        "distanceKm": 2.5,
-        "driveMinutes": null
-      },
-      {
         "id": "39371190",
         "distanceKm": 1.8,
         "driveMinutes": 9
@@ -9433,6 +9428,11 @@
         "id": "1798358924",
         "distanceKm": 4.1,
         "driveMinutes": 10
+      },
+      {
+        "id": "1613645122",
+        "distanceKm": 2.3,
+        "driveMinutes": 11
       }
     ],
     "spots": [
@@ -9473,7 +9473,7 @@
       {
         "id": "520505939",
         "distanceKm": 0.9,
-        "driveMinutes": null
+        "driveMinutes": 7
       },
       {
         "id": "1383641227",
@@ -11202,13 +11202,13 @@
   "8969599": {
     "cafes": [
       {
-        "id": "395646592",
-        "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
         "id": "1860681564",
         "distanceKm": 0.4,
+        "driveMinutes": 5
+      },
+      {
+        "id": "395646592",
+        "distanceKm": 1,
         "driveMinutes": 5
       },
       {
@@ -11482,14 +11482,14 @@
   "8998929": {
     "cafes": [
       {
-        "id": "1247528193",
-        "distanceKm": 2.5,
-        "driveMinutes": null
-      },
-      {
         "id": "573613481",
         "distanceKm": 3,
         "driveMinutes": 7
+      },
+      {
+        "id": "1247528193",
+        "distanceKm": 2.5,
+        "driveMinutes": 9
       },
       {
         "id": "220847791",
@@ -12271,11 +12271,6 @@
         "driveMinutes": 4
       },
       {
-        "id": "309157935",
-        "distanceKm": 3.4,
-        "driveMinutes": null
-      },
-      {
         "id": "1613645122",
         "distanceKm": 3.1,
         "driveMinutes": 8
@@ -12284,6 +12279,11 @@
         "id": "39371190",
         "distanceKm": 3.4,
         "driveMinutes": 8
+      },
+      {
+        "id": "309157935",
+        "distanceKm": 3.4,
+        "driveMinutes": 11
       },
       {
         "id": "940882119",
@@ -13108,7 +13108,7 @@
       {
         "id": "204066896",
         "distanceKm": 0.7,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "700301230",
@@ -14411,7 +14411,7 @@
       {
         "id": "93163829",
         "distanceKm": 2.1,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "55603359",
@@ -15297,7 +15297,7 @@
       {
         "id": "800094383",
         "distanceKm": 1.8,
-        "driveMinutes": null
+        "driveMinutes": 10
       },
       {
         "id": "1911608159",
@@ -19490,14 +19490,14 @@
   "10439711": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "156680146",
         "distanceKm": 0.8,
         "driveMinutes": 4
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 0.8,
+        "driveMinutes": 5
       },
       {
         "id": "1267167296",
@@ -20111,11 +20111,6 @@
         "driveMinutes": null
       },
       {
-        "id": "205376613",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "645966224",
         "distanceKm": 0.3,
         "driveMinutes": 3
@@ -20129,6 +20124,11 @@
         "id": "735590501",
         "distanceKm": 0.6,
         "driveMinutes": 5
+      },
+      {
+        "id": "1230484797",
+        "distanceKm": 0.8,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -20330,11 +20330,6 @@
   "10521125": {
     "cafes": [
       {
-        "id": "1247528193",
-        "distanceKm": 4.8,
-        "driveMinutes": null
-      },
-      {
         "id": "67561951",
         "distanceKm": 3,
         "driveMinutes": 7
@@ -20343,6 +20338,11 @@
         "id": "573613481",
         "distanceKm": 5.5,
         "driveMinutes": 10
+      },
+      {
+        "id": "1247528193",
+        "distanceKm": 4.8,
+        "driveMinutes": 11
       },
       {
         "id": "418139021",
@@ -20671,11 +20671,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "204066896",
-        "distanceKm": 4.5,
-        "driveMinutes": null
-      },
-      {
         "id": "577450141",
         "distanceKm": 6.3,
         "driveMinutes": 15
@@ -20684,6 +20679,11 @@
         "id": "1813530177",
         "distanceKm": 6.6,
         "driveMinutes": 15
+      },
+      {
+        "id": "204066896",
+        "distanceKm": 4.5,
+        "driveMinutes": 16
       },
       {
         "id": "700301230",
@@ -23636,7 +23636,7 @@
       {
         "id": "1203202992",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1318834576",
@@ -23858,11 +23858,6 @@
   "11093004": {
     "cafes": [
       {
-        "id": "1897082384",
-        "distanceKm": 1.8,
-        "driveMinutes": null
-      },
-      {
         "id": "1305273143",
         "distanceKm": 0.6,
         "driveMinutes": 3
@@ -23880,6 +23875,11 @@
       {
         "id": "1739938856",
         "distanceKm": 1.2,
+        "driveMinutes": 6
+      },
+      {
+        "id": "200529765",
+        "distanceKm": 1.7,
         "driveMinutes": 6
       }
     ],
@@ -24250,17 +24250,17 @@
   "11157084": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1227861021",
         "distanceKm": 0.2,
         "driveMinutes": 3
       },
       {
         "id": "1160451122",
+        "distanceKm": 0.2,
+        "driveMinutes": 3
+      },
+      {
+        "id": "1112269354",
         "distanceKm": 0.2,
         "driveMinutes": 3
       },
@@ -24810,14 +24810,14 @@
   "11221819": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 0,
-        "driveMinutes": null
-      },
-      {
         "id": "65633748",
         "distanceKm": 0.7,
         "driveMinutes": 4
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 0,
+        "driveMinutes": 5
       },
       {
         "id": "2068241629",
@@ -26561,13 +26561,13 @@
         "driveMinutes": 3
       },
       {
-        "id": "1897082384",
-        "distanceKm": 2.1,
-        "driveMinutes": null
-      },
-      {
         "id": "7874462",
         "distanceKm": 1.3,
+        "driveMinutes": 4
+      },
+      {
+        "id": "8743858",
+        "distanceKm": 1.4,
         "driveMinutes": 4
       }
     ],
@@ -27953,22 +27953,22 @@
       {
         "id": "2030750304",
         "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
-        "id": "1439030131",
-        "distanceKm": 1.4,
-        "driveMinutes": null
-      },
-      {
-        "id": "1795268318",
-        "distanceKm": 1.7,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "1928816021",
         "distanceKm": 1.1,
         "driveMinutes": 5
+      },
+      {
+        "id": "1234273423",
+        "distanceKm": 0.9,
+        "driveMinutes": 7
+      },
+      {
+        "id": "82148624",
+        "distanceKm": 1.1,
+        "driveMinutes": 8
       }
     ],
     "spots": [
@@ -29290,11 +29290,6 @@
   "12307456": {
     "cafes": [
       {
-        "id": "204066896",
-        "distanceKm": 2.4,
-        "driveMinutes": null
-      },
-      {
         "id": "305323988",
         "distanceKm": 2.2,
         "driveMinutes": 7
@@ -29308,6 +29303,11 @@
         "id": "700301230",
         "distanceKm": 2.4,
         "driveMinutes": 11
+      },
+      {
+        "id": "204066896",
+        "distanceKm": 2.4,
+        "driveMinutes": 12
       },
       {
         "id": "1510097231",
@@ -29794,14 +29794,14 @@
   "12418029": {
     "cafes": [
       {
-        "id": "1080888736",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1753564399",
         "distanceKm": 2.4,
         "driveMinutes": null
+      },
+      {
+        "id": "1080888736",
+        "distanceKm": 0.5,
+        "driveMinutes": 4
       },
       {
         "id": "1586942536",
@@ -30356,7 +30356,7 @@
       {
         "id": "738877876",
         "distanceKm": 3.4,
-        "driveMinutes": null
+        "driveMinutes": 11
       },
       {
         "id": "1442457647",
@@ -31250,11 +31250,6 @@
   "13070102": {
     "cafes": [
       {
-        "id": "205376613",
-        "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
         "id": "1766226020",
         "distanceKm": 1.4,
         "driveMinutes": null
@@ -31272,6 +31267,11 @@
       {
         "id": "645966224",
         "distanceKm": 1,
+        "driveMinutes": 6
+      },
+      {
+        "id": "758322129",
+        "distanceKm": 1.5,
         "driveMinutes": 6
       }
     ],
@@ -31364,7 +31364,7 @@
       {
         "id": "1791060574",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "19028574",
@@ -31754,14 +31754,14 @@
   "13098122": {
     "cafes": [
       {
-        "id": "1842280497",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "1766226020",
         "distanceKm": 0.5,
         "driveMinutes": null
+      },
+      {
+        "id": "1842280497",
+        "distanceKm": 0.4,
+        "driveMinutes": 4
       },
       {
         "id": "7932458",
@@ -33215,13 +33215,13 @@
         "driveMinutes": null
       },
       {
-        "id": "1203202992",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "27272500",
         "distanceKm": 0.4,
+        "driveMinutes": 6
+      },
+      {
+        "id": "1203202992",
+        "distanceKm": 1.1,
         "driveMinutes": 6
       },
       {
@@ -34060,11 +34060,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "808539471",
-        "distanceKm": 2.5,
-        "driveMinutes": null
-      },
-      {
         "id": "850275015",
         "distanceKm": 2.6,
         "driveMinutes": 4
@@ -34072,6 +34067,11 @@
       {
         "id": "1063557059",
         "distanceKm": 2.8,
+        "driveMinutes": 5
+      },
+      {
+        "id": "2039993822",
+        "distanceKm": 3,
         "driveMinutes": 5
       }
     ],
@@ -35674,14 +35674,14 @@
   "14614296": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1160451122",
         "distanceKm": 0.5,
         "driveMinutes": 4
+      },
+      {
+        "id": "1112269354",
+        "distanceKm": 0.3,
+        "driveMinutes": 5
       },
       {
         "id": "1227861021",
@@ -35786,14 +35786,14 @@
   "14650000": {
     "cafes": [
       {
-        "id": "1842280497",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1766226020",
         "distanceKm": 0.7,
         "driveMinutes": null
+      },
+      {
+        "id": "1842280497",
+        "distanceKm": 0.5,
+        "driveMinutes": 4
       },
       {
         "id": "7932458",
@@ -35956,7 +35956,7 @@
       {
         "id": "2030750304",
         "distanceKm": 0.6,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "1439030131",
@@ -36346,14 +36346,14 @@
   "14752945": {
     "cafes": [
       {
-        "id": "1634093796",
-        "distanceKm": 2,
-        "driveMinutes": null
-      },
-      {
         "id": "1724525848",
         "distanceKm": 1.6,
         "driveMinutes": 7
+      },
+      {
+        "id": "1634093796",
+        "distanceKm": 2,
+        "driveMinutes": 8
       },
       {
         "id": "1200176292",
@@ -36404,7 +36404,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1.5,
-        "driveMinutes": null
+        "driveMinutes": 8
       },
       {
         "id": "111198818",
@@ -41666,11 +41666,6 @@
   "16318622": {
     "cafes": [
       {
-        "id": "1848531301",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "1583056543",
         "distanceKm": 1.8,
         "driveMinutes": 8
@@ -41679,6 +41674,11 @@
         "id": "370174203",
         "distanceKm": 2.3,
         "driveMinutes": 9
+      },
+      {
+        "id": "1848531301",
+        "distanceKm": 1.9,
+        "driveMinutes": 10
       },
       {
         "id": "22400367",
@@ -43458,14 +43458,14 @@
   "16625359": {
     "cafes": [
       {
-        "id": "1247528193",
-        "distanceKm": 4.2,
-        "driveMinutes": null
-      },
-      {
         "id": "573613481",
         "distanceKm": 3.5,
         "driveMinutes": 7
+      },
+      {
+        "id": "1247528193",
+        "distanceKm": 4.2,
+        "driveMinutes": 9
       },
       {
         "id": "220847791",
@@ -44074,11 +44074,6 @@
   "16733078": {
     "cafes": [
       {
-        "id": "205376613",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1766226020",
         "distanceKm": 1.6,
         "driveMinutes": null
@@ -44092,6 +44087,11 @@
         "id": "1774555947",
         "distanceKm": 1.3,
         "driveMinutes": 7
+      },
+      {
+        "id": "205376613",
+        "distanceKm": 0.5,
+        "driveMinutes": 8
       },
       {
         "id": "1513862640",
@@ -45649,7 +45649,7 @@
       {
         "id": "1668493264",
         "distanceKm": 1.2,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "375567648",
@@ -45761,7 +45761,7 @@
       {
         "id": "738877876",
         "distanceKm": 4.2,
-        "driveMinutes": null
+        "driveMinutes": 11
       },
       {
         "id": "1442457647",
@@ -46148,7 +46148,7 @@
       {
         "id": "738877876",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "1442457647",
@@ -46377,7 +46377,7 @@
       {
         "id": "800094383",
         "distanceKm": 1.9,
-        "driveMinutes": null
+        "driveMinutes": 10
       },
       {
         "id": "1911608159",
@@ -47602,13 +47602,13 @@
   "17785239": {
     "cafes": [
       {
-        "id": "190669443",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "598525014",
         "distanceKm": 0.7,
+        "driveMinutes": 3
+      },
+      {
+        "id": "190669443",
+        "distanceKm": 1.1,
         "driveMinutes": 3
       },
       {
@@ -48890,11 +48890,6 @@
   "18159889": {
     "cafes": [
       {
-        "id": "1766226020",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "758322129",
         "distanceKm": 0.1,
         "driveMinutes": 1
@@ -48913,6 +48908,11 @@
         "id": "1842280497",
         "distanceKm": 0.6,
         "driveMinutes": null
+      },
+      {
+        "id": "1230484797",
+        "distanceKm": 0.1,
+        "driveMinutes": 2
       }
     ],
     "spots": [
@@ -49676,7 +49676,7 @@
       {
         "id": "738877876",
         "distanceKm": 2.1,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "1873480065",
@@ -49788,7 +49788,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1.5,
-        "driveMinutes": null
+        "driveMinutes": 8
       },
       {
         "id": "111198818",
@@ -50463,13 +50463,13 @@
         "driveMinutes": 1
       },
       {
-        "id": "870725188",
-        "distanceKm": 0.9,
-        "driveMinutes": null
-      },
-      {
         "id": "2141579317",
         "distanceKm": 0.8,
+        "driveMinutes": 4
+      },
+      {
+        "id": "870725188",
+        "distanceKm": 0.9,
         "driveMinutes": 4
       },
       {
@@ -50738,11 +50738,6 @@
   "18742645": {
     "cafes": [
       {
-        "id": "395646592",
-        "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
         "id": "11354494",
         "distanceKm": 0.4,
         "driveMinutes": 4
@@ -50761,6 +50756,11 @@
         "id": "3791696",
         "distanceKm": 1.1,
         "driveMinutes": 4
+      },
+      {
+        "id": "307030782",
+        "distanceKm": 0.8,
+        "driveMinutes": 5
       }
     ],
     "spots": [
@@ -51020,7 +51020,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1.6,
-        "driveMinutes": null
+        "driveMinutes": 8
       },
       {
         "id": "111198818",
@@ -51524,7 +51524,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1.7,
-        "driveMinutes": null
+        "driveMinutes": 9
       },
       {
         "id": "111198818",
@@ -51970,29 +51970,29 @@
   "19238595": {
     "cafes": [
       {
-        "id": "803375233",
-        "distanceKm": 0.7,
-        "driveMinutes": null
+        "id": "1234273423",
+        "distanceKm": 0.8,
+        "driveMinutes": 5
       },
       {
         "id": "2030750304",
         "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
-        "id": "1439030131",
-        "distanceKm": 1.5,
-        "driveMinutes": null
-      },
-      {
-        "id": "1795268318",
-        "distanceKm": 1.7,
-        "driveMinutes": null
-      },
-      {
-        "id": "1234273423",
-        "distanceKm": 0.8,
         "driveMinutes": 5
+      },
+      {
+        "id": "803375233",
+        "distanceKm": 0.7,
+        "driveMinutes": 6
+      },
+      {
+        "id": "1928816021",
+        "distanceKm": 1.1,
+        "driveMinutes": 6
+      },
+      {
+        "id": "924717447",
+        "distanceKm": 0.8,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -52647,11 +52647,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1203202992",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "27272500",
         "distanceKm": 0.4,
         "driveMinutes": 6
@@ -52659,6 +52654,11 @@
       {
         "id": "12706144",
         "distanceKm": 0.9,
+        "driveMinutes": 6
+      },
+      {
+        "id": "1203202992",
+        "distanceKm": 1.1,
         "driveMinutes": 6
       },
       {
@@ -53095,11 +53095,6 @@
         "driveMinutes": 2
       },
       {
-        "id": "309157935",
-        "distanceKm": 2,
-        "driveMinutes": null
-      },
-      {
         "id": "710497927",
         "distanceKm": 0.9,
         "driveMinutes": 4
@@ -53108,6 +53103,11 @@
         "id": "39371190",
         "distanceKm": 1.3,
         "driveMinutes": 8
+      },
+      {
+        "id": "309157935",
+        "distanceKm": 2,
+        "driveMinutes": 9
       },
       {
         "id": "1613645122",
@@ -53316,7 +53316,7 @@
       {
         "id": "1080888736",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "688515276",
@@ -55615,11 +55615,6 @@
         "driveMinutes": null
       },
       {
-        "id": "205376613",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "645966224",
         "distanceKm": 0.3,
         "driveMinutes": 3
@@ -55633,6 +55628,11 @@
         "id": "735590501",
         "distanceKm": 0.6,
         "driveMinutes": 4
+      },
+      {
+        "id": "758322129",
+        "distanceKm": 0.8,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -55666,11 +55666,6 @@
   "20747449": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 0.7,
-        "driveMinutes": null
-      },
-      {
         "id": "9496658",
         "distanceKm": 0.8,
         "driveMinutes": 5
@@ -55679,6 +55674,11 @@
         "id": "1641825044",
         "distanceKm": 0.8,
         "driveMinutes": 5
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 0.7,
+        "driveMinutes": 6
       },
       {
         "id": "1678015703",
@@ -56340,7 +56340,7 @@
       {
         "id": "5974910",
         "distanceKm": 1.3,
-        "driveMinutes": null
+        "driveMinutes": 7
       },
       {
         "id": "131735695",
@@ -56801,14 +56801,14 @@
         "driveMinutes": 3
       },
       {
-        "id": "1897082384",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "1305273143",
         "distanceKm": 0.5,
         "driveMinutes": 4
+      },
+      {
+        "id": "7874462",
+        "distanceKm": 1.6,
+        "driveMinutes": 5
       }
     ],
     "spots": [
@@ -58466,14 +58466,14 @@
   "21387563": {
     "cafes": [
       {
-        "id": "800094383",
-        "distanceKm": 0.9,
-        "driveMinutes": null
-      },
-      {
         "id": "954503179",
         "distanceKm": 0.3,
         "driveMinutes": 2
+      },
+      {
+        "id": "800094383",
+        "distanceKm": 0.9,
+        "driveMinutes": 6
       },
       {
         "id": "1283806502",
@@ -60706,29 +60706,29 @@
   "21929635": {
     "cafes": [
       {
-        "id": "803375233",
-        "distanceKm": 0.6,
-        "driveMinutes": null
+        "id": "924717447",
+        "distanceKm": 0.9,
+        "driveMinutes": 4
       },
       {
-        "id": "1439030131",
-        "distanceKm": 1.4,
-        "driveMinutes": null
+        "id": "82148624",
+        "distanceKm": 1,
+        "driveMinutes": 5
       },
       {
         "id": "2030750304",
         "distanceKm": 1.4,
-        "driveMinutes": null
+        "driveMinutes": 6
       },
       {
-        "id": "1795268318",
-        "distanceKm": 1.5,
-        "driveMinutes": null
+        "id": "1928816021",
+        "distanceKm": 1.4,
+        "driveMinutes": 7
       },
       {
-        "id": "924717447",
-        "distanceKm": 0.9,
-        "driveMinutes": 4
+        "id": "1439030131",
+        "distanceKm": 1.4,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -61490,11 +61490,6 @@
   "22379210": {
     "cafes": [
       {
-        "id": "1848531301",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "1583056543",
         "distanceKm": 1.3,
         "driveMinutes": 5
@@ -61512,6 +61507,11 @@
       {
         "id": "1017264275",
         "distanceKm": 1.7,
+        "driveMinutes": 8
+      },
+      {
+        "id": "370174203",
+        "distanceKm": 1.9,
         "driveMinutes": 8
       }
     ],
@@ -62108,7 +62108,7 @@
       {
         "id": "108660992",
         "distanceKm": 0.7,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "485427783",
@@ -62274,14 +62274,14 @@
   "22837446": {
     "cafes": [
       {
-        "id": "520505939",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "956290678",
         "distanceKm": 0.6,
         "driveMinutes": 4
+      },
+      {
+        "id": "520505939",
+        "distanceKm": 0.6,
+        "driveMinutes": 6
       },
       {
         "id": "719850234",
@@ -62393,7 +62393,7 @@
       {
         "id": "870725188",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "1257256997",
@@ -62574,9 +62574,9 @@
         "driveMinutes": 5
       },
       {
-        "id": "845353110",
-        "distanceKm": 3.5,
-        "driveMinutes": null
+        "id": "244291844",
+        "distanceKm": 2.8,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -65130,13 +65130,13 @@
   "24726263": {
     "cafes": [
       {
-        "id": "680626395",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "480278297",
         "distanceKm": 0.1,
+        "driveMinutes": 1
+      },
+      {
+        "id": "680626395",
+        "distanceKm": 0.2,
         "driveMinutes": 1
       },
       {
@@ -65473,12 +65473,7 @@
       {
         "id": "1766226020",
         "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
-        "id": "1842280497",
-        "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1230484797",
@@ -65488,6 +65483,11 @@
       {
         "id": "758322129",
         "distanceKm": 0.1,
+        "driveMinutes": 3
+      },
+      {
+        "id": "735590501",
+        "distanceKm": 0.5,
         "driveMinutes": 3
       }
     ],
@@ -67151,11 +67151,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "324956324",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1015795307",
         "distanceKm": 0.5,
         "driveMinutes": 3
@@ -67164,6 +67159,11 @@
         "id": "533709409",
         "distanceKm": 0.7,
         "driveMinutes": 4
+      },
+      {
+        "id": "324956324",
+        "distanceKm": 0.5,
+        "driveMinutes": 5
       },
       {
         "id": "421311684",
@@ -67538,14 +67538,14 @@
   "25744174": {
     "cafes": [
       {
-        "id": "395646592",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "2014699390",
         "distanceKm": 0.6,
         "driveMinutes": 3
+      },
+      {
+        "id": "395646592",
+        "distanceKm": 0.8,
+        "driveMinutes": 5
       },
       {
         "id": "21551188",
@@ -67596,7 +67596,7 @@
       {
         "id": "1157224974",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "986222311",
@@ -70905,7 +70905,7 @@
       {
         "id": "93163829",
         "distanceKm": 1.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "55603359",
@@ -71015,13 +71015,13 @@
         "driveMinutes": 1
       },
       {
-        "id": "108660992",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "485427783",
         "distanceKm": 0.7,
+        "driveMinutes": 2
+      },
+      {
+        "id": "108660992",
+        "distanceKm": 0.8,
         "driveMinutes": 2
       },
       {
@@ -71290,14 +71290,14 @@
   "26628252": {
     "cafes": [
       {
-        "id": "288778590",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1366999935",
         "distanceKm": 0,
         "driveMinutes": 1
+      },
+      {
+        "id": "288778590",
+        "distanceKm": 0.2,
+        "driveMinutes": 2
       },
       {
         "id": "1572962342",
@@ -71346,11 +71346,6 @@
   "26631170": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1227861021",
         "distanceKm": 0.1,
         "driveMinutes": 2
@@ -71359,6 +71354,11 @@
         "id": "1160451122",
         "distanceKm": 0.1,
         "driveMinutes": 2
+      },
+      {
+        "id": "1112269354",
+        "distanceKm": 0.3,
+        "driveMinutes": 4
       },
       {
         "id": "1240755767",
@@ -72807,11 +72807,6 @@
         "driveMinutes": 3
       },
       {
-        "id": "309157935",
-        "distanceKm": 2.7,
-        "driveMinutes": null
-      },
-      {
         "id": "710497927",
         "distanceKm": 1.6,
         "driveMinutes": 5
@@ -72825,6 +72820,11 @@
         "id": "1129775438",
         "distanceKm": 4.9,
         "driveMinutes": 8
+      },
+      {
+        "id": "309157935",
+        "distanceKm": 2.7,
+        "driveMinutes": 9
       }
     ],
     "spots": [
@@ -73530,17 +73530,17 @@
   "26969937": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1227861021",
         "distanceKm": 0.2,
         "driveMinutes": 3
       },
       {
         "id": "1160451122",
+        "distanceKm": 0.2,
+        "driveMinutes": 3
+      },
+      {
+        "id": "1112269354",
         "distanceKm": 0.2,
         "driveMinutes": 3
       },
@@ -73980,7 +73980,7 @@
       {
         "id": "1791060574",
         "distanceKm": 0.5,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "19028574",
@@ -75154,11 +75154,6 @@
   "27211999": {
     "cafes": [
       {
-        "id": "800094383",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "954503179",
         "distanceKm": 0.4,
         "driveMinutes": 3
@@ -75167,6 +75162,11 @@
         "id": "1283806502",
         "distanceKm": 1.8,
         "driveMinutes": 8
+      },
+      {
+        "id": "800094383",
+        "distanceKm": 0.8,
+        "driveMinutes": 9
       },
       {
         "id": "1745634375",
@@ -75217,7 +75217,7 @@
       {
         "id": "93163829",
         "distanceKm": 0.5,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "182786501",
@@ -77226,11 +77226,6 @@
   "27307273": {
     "cafes": [
       {
-        "id": "300295149",
-        "distanceKm": 2.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1555832725",
         "distanceKm": 1.7,
         "driveMinutes": 7
@@ -77248,6 +77243,11 @@
       {
         "id": "1709366574",
         "distanceKm": 1.5,
+        "driveMinutes": 8
+      },
+      {
+        "id": "300295149",
+        "distanceKm": 2.2,
         "driveMinutes": 8
       }
     ],
@@ -77842,18 +77842,13 @@
   "27356171": {
     "cafes": [
       {
-        "id": "2066972976",
-        "distanceKm": 2.8,
-        "driveMinutes": null
-      },
-      {
-        "id": "204066896",
-        "distanceKm": 3.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1510097231",
         "distanceKm": 2.5,
+        "driveMinutes": 9
+      },
+      {
+        "id": "2066972976",
+        "distanceKm": 2.8,
         "driveMinutes": 9
       },
       {
@@ -77865,6 +77860,11 @@
         "id": "305323988",
         "distanceKm": 5.2,
         "driveMinutes": 10
+      },
+      {
+        "id": "1162383067",
+        "distanceKm": 3.4,
+        "driveMinutes": 11
       }
     ],
     "spots": [
@@ -77898,14 +77898,14 @@
   "27356428": {
     "cafes": [
       {
-        "id": "93163829",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "27305859",
         "distanceKm": 0.7,
         "driveMinutes": 3
+      },
+      {
+        "id": "93163829",
+        "distanceKm": 1.2,
+        "driveMinutes": 4
       },
       {
         "id": "1539477309",
@@ -78684,7 +78684,7 @@
       {
         "id": "680626395",
         "distanceKm": 0,
-        "driveMinutes": null
+        "driveMinutes": 0
       },
       {
         "id": "364738569",
@@ -79242,13 +79242,13 @@
   "27469398": {
     "cafes": [
       {
-        "id": "190669443",
-        "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
         "id": "598525014",
         "distanceKm": 0.6,
+        "driveMinutes": 4
+      },
+      {
+        "id": "190669443",
+        "distanceKm": 1,
         "driveMinutes": 4
       },
       {
@@ -80194,11 +80194,6 @@
   "27508472": {
     "cafes": [
       {
-        "id": "300295149",
-        "distanceKm": 2.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1366817206",
         "distanceKm": 1,
         "driveMinutes": 7
@@ -80216,6 +80211,11 @@
       {
         "id": "1566245848",
         "distanceKm": 1.4,
+        "driveMinutes": 8
+      },
+      {
+        "id": "1709366574",
+        "distanceKm": 1.5,
         "driveMinutes": 8
       }
     ],
@@ -83340,11 +83340,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "691252881",
-        "distanceKm": 0.7,
-        "driveMinutes": null
-      },
-      {
         "id": "604749104",
         "distanceKm": 0.5,
         "driveMinutes": 2
@@ -83352,6 +83347,11 @@
       {
         "id": "144978579",
         "distanceKm": 0.2,
+        "driveMinutes": 3
+      },
+      {
+        "id": "691252881",
+        "distanceKm": 0.7,
         "driveMinutes": 3
       }
     ],
@@ -86076,7 +86076,7 @@
       {
         "id": "1242703716",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "574653226",
@@ -86132,7 +86132,7 @@
       {
         "id": "803375233",
         "distanceKm": 0.6,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "82148624",
@@ -86972,7 +86972,7 @@
       {
         "id": "800094383",
         "distanceKm": 1.4,
-        "driveMinutes": null
+        "driveMinutes": 6
       },
       {
         "id": "954503179",
@@ -87591,11 +87591,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "324956324",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "1015795307",
         "distanceKm": 0.5,
         "driveMinutes": 4
@@ -87608,6 +87603,11 @@
       {
         "id": "1047930408",
         "distanceKm": 0.7,
+        "driveMinutes": 5
+      },
+      {
+        "id": "533709409",
+        "distanceKm": 0.8,
         "driveMinutes": 5
       }
     ],
@@ -87983,11 +87983,6 @@
         "driveMinutes": 4
       },
       {
-        "id": "845353110",
-        "distanceKm": 3.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1658734537",
         "distanceKm": 0.8,
         "driveMinutes": 7
@@ -88000,6 +87995,11 @@
       {
         "id": "954388693",
         "distanceKm": 2.4,
+        "driveMinutes": 9
+      },
+      {
+        "id": "1729488251",
+        "distanceKm": 2.6,
         "driveMinutes": 9
       }
     ],
@@ -88492,19 +88492,19 @@
         "driveMinutes": 2
       },
       {
-        "id": "300295149",
-        "distanceKm": 1.7,
-        "driveMinutes": null
+        "id": "382243433",
+        "distanceKm": 1.6,
+        "driveMinutes": 6
       },
       {
         "id": "190669443",
         "distanceKm": 3.1,
-        "driveMinutes": null
+        "driveMinutes": 6
       },
       {
-        "id": "382243433",
-        "distanceKm": 1.6,
-        "driveMinutes": 6
+        "id": "300295149",
+        "distanceKm": 1.7,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -88874,18 +88874,13 @@
   "104962846": {
     "cafes": [
       {
-        "id": "2066972976",
-        "distanceKm": 2.6,
-        "driveMinutes": null
-      },
-      {
-        "id": "204066896",
-        "distanceKm": 3.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1510097231",
         "distanceKm": 1.8,
+        "driveMinutes": 7
+      },
+      {
+        "id": "2066972976",
+        "distanceKm": 2.6,
         "driveMinutes": 7
       },
       {
@@ -88896,6 +88891,11 @@
       {
         "id": "1162383067",
         "distanceKm": 3.4,
+        "driveMinutes": 9
+      },
+      {
+        "id": "1531981404",
+        "distanceKm": 3.6,
         "driveMinutes": 9
       }
     ],
@@ -89268,7 +89268,7 @@
       {
         "id": "1791060574",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "19028574",
@@ -91060,7 +91060,7 @@
       {
         "id": "49690151",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "1994673848",
@@ -91282,11 +91282,6 @@
   "123117167": {
     "cafes": [
       {
-        "id": "1848531301",
-        "distanceKm": 2.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1583056543",
         "distanceKm": 1,
         "driveMinutes": 5
@@ -91305,6 +91300,11 @@
         "id": "2134877849",
         "distanceKm": 1.9,
         "driveMinutes": 7
+      },
+      {
+        "id": "1017264275",
+        "distanceKm": 1.4,
+        "driveMinutes": 8
       }
     ],
     "spots": [
@@ -91623,11 +91623,6 @@
         "driveMinutes": 4
       },
       {
-        "id": "1848531301",
-        "distanceKm": 3.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1583056543",
         "distanceKm": 0.4,
         "driveMinutes": 5
@@ -91640,6 +91635,11 @@
       {
         "id": "1017264275",
         "distanceKm": 0.2,
+        "driveMinutes": 6
+      },
+      {
+        "id": "28506620",
+        "distanceKm": 1.3,
         "driveMinutes": 6
       }
     ],
@@ -92068,7 +92068,7 @@
       {
         "id": "1112269354",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1160451122",
@@ -92626,11 +92626,6 @@
   "136182980": {
     "cafes": [
       {
-        "id": "1203202992",
-        "distanceKm": 1.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1758569654",
         "distanceKm": 0.6,
         "driveMinutes": 3
@@ -92643,6 +92638,11 @@
       {
         "id": "27272500",
         "distanceKm": 1.4,
+        "driveMinutes": 5
+      },
+      {
+        "id": "1203202992",
+        "distanceKm": 1.5,
         "driveMinutes": 5
       },
       {
@@ -93466,11 +93466,6 @@
   "141453992": {
     "cafes": [
       {
-        "id": "108660992",
-        "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
         "id": "636409511",
         "distanceKm": 0.8,
         "driveMinutes": 5
@@ -93484,6 +93479,11 @@
         "id": "1444758818",
         "distanceKm": 1.6,
         "driveMinutes": 6
+      },
+      {
+        "id": "108660992",
+        "distanceKm": 1,
+        "driveMinutes": 7
       },
       {
         "id": "738370192",
@@ -93527,11 +93527,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1318834576",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "1416428207",
         "distanceKm": 0.1,
         "driveMinutes": 2
@@ -93545,6 +93540,11 @@
         "id": "631501149",
         "distanceKm": 0.7,
         "driveMinutes": 4
+      },
+      {
+        "id": "660680960",
+        "distanceKm": 0.6,
+        "driveMinutes": 5
       }
     ],
     "spots": [
@@ -93578,11 +93578,6 @@
   "142439579": {
     "cafes": [
       {
-        "id": "1318834576",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "141840729",
         "distanceKm": 0.2,
         "driveMinutes": 1
@@ -93596,6 +93591,11 @@
         "id": "12706144",
         "distanceKm": 0.6,
         "driveMinutes": 3
+      },
+      {
+        "id": "1318834576",
+        "distanceKm": 0.3,
+        "driveMinutes": 4
       },
       {
         "id": "27524253",
@@ -95996,14 +95996,14 @@
         "driveMinutes": 2
       },
       {
-        "id": "5974910",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "337970195",
         "distanceKm": 0.9,
         "driveMinutes": 6
+      },
+      {
+        "id": "5974910",
+        "distanceKm": 1.2,
+        "driveMinutes": 9
       },
       {
         "id": "1344660940",
@@ -96334,7 +96334,7 @@
       {
         "id": "1668493264",
         "distanceKm": 2,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "996928652",
@@ -96882,14 +96882,14 @@
   "182118684": {
     "cafes": [
       {
-        "id": "93163829",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1539477309",
         "distanceKm": 1.3,
         "driveMinutes": 5
+      },
+      {
+        "id": "93163829",
+        "distanceKm": 1.1,
+        "driveMinutes": 6
       },
       {
         "id": "182786501",
@@ -97388,7 +97388,7 @@
       {
         "id": "288778590",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1572962342",
@@ -97722,11 +97722,6 @@
   "189440272": {
     "cafes": [
       {
-        "id": "1318834576",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1772949090",
         "distanceKm": 0.2,
         "driveMinutes": 2
@@ -97744,6 +97739,11 @@
       {
         "id": "27524253",
         "distanceKm": 0.2,
+        "driveMinutes": 5
+      },
+      {
+        "id": "141840729",
+        "distanceKm": 0.4,
         "driveMinutes": 5
       }
     ],
@@ -99290,11 +99290,6 @@
   "203537069": {
     "cafes": [
       {
-        "id": "808539471",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1063557059",
         "distanceKm": 0.8,
         "driveMinutes": 2
@@ -99312,6 +99307,11 @@
       {
         "id": "826410723",
         "distanceKm": 1.1,
+        "driveMinutes": 3
+      },
+      {
+        "id": "1458492767",
+        "distanceKm": 2.1,
         "driveMinutes": 3
       }
     ],
@@ -99850,14 +99850,14 @@
   "209019808": {
     "cafes": [
       {
-        "id": "1157224974",
-        "distanceKm": 0,
-        "driveMinutes": null
-      },
-      {
         "id": "1946085948",
         "distanceKm": 0.1,
         "driveMinutes": 1
+      },
+      {
+        "id": "1157224974",
+        "distanceKm": 0,
+        "driveMinutes": 4
       },
       {
         "id": "1693980811",
@@ -99964,7 +99964,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1.3,
-        "driveMinutes": null
+        "driveMinutes": 6
       },
       {
         "id": "111198818",
@@ -100858,11 +100858,6 @@
   "218673607": {
     "cafes": [
       {
-        "id": "803375233",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "924717447",
         "distanceKm": 0.1,
         "driveMinutes": 1
@@ -100873,14 +100868,19 @@
         "driveMinutes": 2
       },
       {
-        "id": "2030750304",
-        "distanceKm": 1.5,
-        "driveMinutes": null
+        "id": "803375233",
+        "distanceKm": 0.3,
+        "driveMinutes": 3
       },
       {
         "id": "1439030131",
         "distanceKm": 2.2,
         "driveMinutes": null
+      },
+      {
+        "id": "82148624",
+        "distanceKm": 0.4,
+        "driveMinutes": 4
       }
     ],
     "spots": [
@@ -101084,7 +101084,7 @@
       {
         "id": "1634093796",
         "distanceKm": 1.6,
-        "driveMinutes": null
+        "driveMinutes": 8
       },
       {
         "id": "1200176292",
@@ -101698,14 +101698,14 @@
   "230350467": {
     "cafes": [
       {
-        "id": "800094383",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "954503179",
         "distanceKm": 0.3,
         "driveMinutes": 2
+      },
+      {
+        "id": "800094383",
+        "distanceKm": 0.6,
+        "driveMinutes": 6
       },
       {
         "id": "1283806502",
@@ -102095,11 +102095,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "680626395",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "480278297",
         "distanceKm": 0.2,
         "driveMinutes": 2
@@ -102107,6 +102102,11 @@
       {
         "id": "364738569",
         "distanceKm": 0.3,
+        "driveMinutes": 3
+      },
+      {
+        "id": "680626395",
+        "distanceKm": 0.4,
         "driveMinutes": 3
       },
       {
@@ -103553,7 +103553,7 @@
       {
         "id": "5974910",
         "distanceKm": 1.6,
-        "driveMinutes": null
+        "driveMinutes": 7
       },
       {
         "id": "1344660940",
@@ -103882,11 +103882,6 @@
   "250669791": {
     "cafes": [
       {
-        "id": "49690151",
-        "distanceKm": 2.9,
-        "driveMinutes": null
-      },
-      {
         "id": "875277247",
         "distanceKm": 1.1,
         "driveMinutes": 5
@@ -103895,6 +103890,11 @@
         "id": "643694944",
         "distanceKm": 1.6,
         "driveMinutes": 9
+      },
+      {
+        "id": "49690151",
+        "distanceKm": 2.9,
+        "driveMinutes": 10
       },
       {
         "id": "359264662",
@@ -104050,11 +104050,6 @@
   "252504281": {
     "cafes": [
       {
-        "id": "808539471",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "850275015",
         "distanceKm": 0.4,
         "driveMinutes": 1
@@ -104073,6 +104068,11 @@
         "id": "826410723",
         "distanceKm": 0.9,
         "driveMinutes": 2
+      },
+      {
+        "id": "1012506923",
+        "distanceKm": 1.8,
+        "driveMinutes": 3
       }
     ],
     "spots": [
@@ -106626,14 +106626,14 @@
   "280256872": {
     "cafes": [
       {
-        "id": "1842280497",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1766226020",
         "distanceKm": 0.7,
         "driveMinutes": null
+      },
+      {
+        "id": "1842280497",
+        "distanceKm": 0.5,
+        "driveMinutes": 4
       },
       {
         "id": "7932458",
@@ -106682,11 +106682,6 @@
   "280659191": {
     "cafes": [
       {
-        "id": "300295149",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "764882703",
         "distanceKm": 0.6,
         "driveMinutes": 3
@@ -106700,6 +106695,11 @@
         "id": "1959116090",
         "distanceKm": 1.2,
         "driveMinutes": 5
+      },
+      {
+        "id": "300295149",
+        "distanceKm": 1.1,
+        "driveMinutes": 9
       },
       {
         "id": "791436778",
@@ -108866,11 +108866,6 @@
   "309714081": {
     "cafes": [
       {
-        "id": "691252881",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "604749104",
         "distanceKm": 0.5,
         "driveMinutes": 2
@@ -108889,6 +108884,11 @@
         "id": "465575327",
         "distanceKm": 0.9,
         "driveMinutes": 3
+      },
+      {
+        "id": "1364802831",
+        "distanceKm": 1,
+        "driveMinutes": 4
       }
     ],
     "spots": [
@@ -109820,7 +109820,7 @@
       {
         "id": "1242703716",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "574653226",
@@ -110098,11 +110098,6 @@
   "323978195": {
     "cafes": [
       {
-        "id": "395646592",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1860681564",
         "distanceKm": 0.5,
         "driveMinutes": 3
@@ -110116,6 +110111,11 @@
         "id": "1415591700",
         "distanceKm": 1.1,
         "driveMinutes": 4
+      },
+      {
+        "id": "395646592",
+        "distanceKm": 1.2,
+        "driveMinutes": 5
       },
       {
         "id": "737014061",
@@ -110604,7 +110604,7 @@
       {
         "id": "1080888736",
         "distanceKm": 0.5,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1586942536",
@@ -111724,7 +111724,7 @@
       {
         "id": "1242703716",
         "distanceKm": 0.6,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "2042656573",
@@ -112513,7 +112513,7 @@
       {
         "id": "680626395",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "480278297",
@@ -112618,11 +112618,6 @@
   "360009717": {
     "cafes": [
       {
-        "id": "808539471",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "850275015",
         "distanceKm": 0.1,
         "driveMinutes": 0
@@ -112641,6 +112636,11 @@
         "id": "826410723",
         "distanceKm": 0.7,
         "driveMinutes": 1
+      },
+      {
+        "id": "1012506923",
+        "distanceKm": 2,
+        "driveMinutes": 3
       }
     ],
     "spots": [
@@ -112791,11 +112791,6 @@
         "driveMinutes": 3
       },
       {
-        "id": "808539471",
-        "distanceKm": 3,
-        "driveMinutes": null
-      },
-      {
         "id": "302052626",
         "distanceKm": 1.4,
         "driveMinutes": 16
@@ -112808,6 +112803,11 @@
       {
         "id": "826410723",
         "distanceKm": 2.4,
+        "driveMinutes": 18
+      },
+      {
+        "id": "2039993822",
+        "distanceKm": 2.5,
         "driveMinutes": 18
       }
     ],
@@ -113292,7 +113292,7 @@
       {
         "id": "300295149",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "791436778",
@@ -113911,11 +113911,6 @@
         "driveMinutes": 3
       },
       {
-        "id": "1897082384",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "805037061",
         "distanceKm": 0.6,
         "driveMinutes": 4
@@ -113929,6 +113924,11 @@
         "id": "1739938856",
         "distanceKm": 1.1,
         "driveMinutes": 5
+      },
+      {
+        "id": "200529765",
+        "distanceKm": 1.7,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -115252,7 +115252,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1.7,
-        "driveMinutes": null
+        "driveMinutes": 8
       },
       {
         "id": "111198818",
@@ -115535,16 +115535,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1439030131",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
-        "id": "1795268318",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "2030750304",
         "distanceKm": 1.9,
         "driveMinutes": null
@@ -115553,6 +115543,16 @@
         "id": "803375233",
         "distanceKm": 2.4,
         "driveMinutes": null
+      },
+      {
+        "id": "1439030131",
+        "distanceKm": 0.3,
+        "driveMinutes": 5
+      },
+      {
+        "id": "1682810369",
+        "distanceKm": 0.7,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -116314,11 +116314,6 @@
   "389728567": {
     "cafes": [
       {
-        "id": "1766226020",
-        "distanceKm": 0,
-        "driveMinutes": null
-      },
-      {
         "id": "1842280497",
         "distanceKm": 0.6,
         "driveMinutes": null
@@ -116332,6 +116327,11 @@
         "id": "259982607",
         "distanceKm": 0.3,
         "driveMinutes": 2
+      },
+      {
+        "id": "1766226020",
+        "distanceKm": 0,
+        "driveMinutes": 3
       },
       {
         "id": "1230484797",
@@ -116484,7 +116484,7 @@
       {
         "id": "1791060574",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "19028574",
@@ -116988,7 +116988,7 @@
       {
         "id": "738877876",
         "distanceKm": 0.9,
-        "driveMinutes": null
+        "driveMinutes": 6
       },
       {
         "id": "1442457647",
@@ -119289,7 +119289,7 @@
       {
         "id": "324956324",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1047930408",
@@ -119396,7 +119396,7 @@
       {
         "id": "1242703716",
         "distanceKm": 1.2,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "447808628",
@@ -120234,14 +120234,14 @@
   "430288454": {
     "cafes": [
       {
-        "id": "738877876",
-        "distanceKm": 2.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1873480065",
         "distanceKm": 2.8,
         "driveMinutes": 6
+      },
+      {
+        "id": "738877876",
+        "distanceKm": 2.3,
+        "driveMinutes": 12
       },
       {
         "id": "1194425720",
@@ -123148,7 +123148,7 @@
       {
         "id": "1858017793",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "1641825044",
@@ -123260,7 +123260,7 @@
       {
         "id": "5974910",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "131735695",
@@ -124602,14 +124602,14 @@
   "480891413": {
     "cafes": [
       {
-        "id": "800094383",
-        "distanceKm": 0.9,
-        "driveMinutes": null
-      },
-      {
         "id": "954503179",
         "distanceKm": 0.3,
         "driveMinutes": 4
+      },
+      {
+        "id": "800094383",
+        "distanceKm": 0.9,
+        "driveMinutes": 5
       },
       {
         "id": "1283806502",
@@ -126233,7 +126233,7 @@
       {
         "id": "288778590",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "1366999935",
@@ -126340,7 +126340,7 @@
       {
         "id": "680626395",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "364738569",
@@ -127015,14 +127015,14 @@
         "driveMinutes": 4
       },
       {
-        "id": "49690151",
-        "distanceKm": 2.6,
-        "driveMinutes": null
-      },
-      {
         "id": "643694944",
         "distanceKm": 2.1,
         "driveMinutes": 9
+      },
+      {
+        "id": "49690151",
+        "distanceKm": 2.6,
+        "driveMinutes": 10
       },
       {
         "id": "923917446",
@@ -127682,14 +127682,14 @@
   "514296870": {
     "cafes": [
       {
-        "id": "1842280497",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1766226020",
         "distanceKm": 0.7,
         "driveMinutes": null
+      },
+      {
+        "id": "1842280497",
+        "distanceKm": 0.3,
+        "driveMinutes": 3
       },
       {
         "id": "259982607",
@@ -127794,14 +127794,14 @@
   "515439022": {
     "cafes": [
       {
-        "id": "324956324",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "421311684",
         "distanceKm": 0.1,
         "driveMinutes": 1
+      },
+      {
+        "id": "324956324",
+        "distanceKm": 0.2,
+        "driveMinutes": 2
       },
       {
         "id": "1594100558",
@@ -127906,16 +127906,6 @@
   "516341711": {
     "cafes": [
       {
-        "id": "803375233",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
-        "id": "2030750304",
-        "distanceKm": 1.4,
-        "driveMinutes": null
-      },
-      {
         "id": "1439030131",
         "distanceKm": 1.7,
         "driveMinutes": null
@@ -127926,9 +127916,19 @@
         "driveMinutes": null
       },
       {
+        "id": "2030750304",
+        "distanceKm": 1.4,
+        "driveMinutes": 7
+      },
+      {
         "id": "2047149434",
         "distanceKm": 2,
         "driveMinutes": 7
+      },
+      {
+        "id": "1234273423",
+        "distanceKm": 0.5,
+        "driveMinutes": 8
       }
     ],
     "spots": [
@@ -128804,7 +128804,7 @@
       {
         "id": "5974910",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "247599542",
@@ -129082,11 +129082,6 @@
   "530305987": {
     "cafes": [
       {
-        "id": "1318834576",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1772949090",
         "distanceKm": 0.2,
         "driveMinutes": 2
@@ -129099,6 +129094,11 @@
       {
         "id": "141840729",
         "distanceKm": 0.4,
+        "driveMinutes": 5
+      },
+      {
+        "id": "1318834576",
+        "distanceKm": 0.5,
         "driveMinutes": 5
       },
       {
@@ -129306,18 +129306,13 @@
   "533466165": {
     "cafes": [
       {
-        "id": "1439030131",
-        "distanceKm": 0.7,
-        "driveMinutes": null
+        "id": "1682810369",
+        "distanceKm": 0.2,
+        "driveMinutes": 3
       },
       {
         "id": "1795268318",
         "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
-        "id": "1682810369",
-        "distanceKm": 0.2,
         "driveMinutes": 3
       },
       {
@@ -129329,6 +129324,11 @@
         "id": "2030750304",
         "distanceKm": 2.4,
         "driveMinutes": null
+      },
+      {
+        "id": "1439030131",
+        "distanceKm": 0.7,
+        "driveMinutes": 4
       }
     ],
     "spots": [
@@ -130334,9 +130334,9 @@
         "driveMinutes": 3
       },
       {
-        "id": "1897082384",
-        "distanceKm": 2.3,
-        "driveMinutes": null
+        "id": "1739938856",
+        "distanceKm": 1,
+        "driveMinutes": 5
       }
     ],
     "spots": [
@@ -130894,9 +130894,9 @@
         "driveMinutes": 4
       },
       {
-        "id": "845353110",
-        "distanceKm": 3.4,
-        "driveMinutes": null
+        "id": "244291844",
+        "distanceKm": 3.1,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -131266,14 +131266,14 @@
   "556141830": {
     "cafes": [
       {
-        "id": "800094383",
-        "distanceKm": 0.9,
-        "driveMinutes": null
-      },
-      {
         "id": "954503179",
         "distanceKm": 0.3,
         "driveMinutes": 3
+      },
+      {
+        "id": "800094383",
+        "distanceKm": 0.9,
+        "driveMinutes": 5
       },
       {
         "id": "1283806502",
@@ -132169,7 +132169,7 @@
       {
         "id": "324956324",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1047930408",
@@ -133116,7 +133116,7 @@
       {
         "id": "395646592",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "619000766",
@@ -134850,13 +134850,13 @@
   "597300660": {
     "cafes": [
       {
-        "id": "1634093796",
-        "distanceKm": 2.9,
-        "driveMinutes": null
-      },
-      {
         "id": "56927584",
         "distanceKm": 2.5,
+        "driveMinutes": 8
+      },
+      {
+        "id": "1634093796",
+        "distanceKm": 2.9,
         "driveMinutes": 8
       },
       {
@@ -135354,11 +135354,6 @@
   "604516878": {
     "cafes": [
       {
-        "id": "691252881",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1748484967",
         "distanceKm": 0,
         "driveMinutes": 2
@@ -135376,6 +135371,11 @@
       {
         "id": "691707373",
         "distanceKm": 0.2,
+        "driveMinutes": 3
+      },
+      {
+        "id": "691252881",
+        "distanceKm": 0.5,
         "driveMinutes": 3
       }
     ],
@@ -136540,11 +136540,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "1318834576",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "1917308615",
         "distanceKm": 0.5,
         "driveMinutes": 2
@@ -136553,6 +136548,11 @@
         "id": "12706144",
         "distanceKm": 0.2,
         "driveMinutes": 3
+      },
+      {
+        "id": "660680960",
+        "distanceKm": 0.4,
+        "driveMinutes": 4
       }
     ],
     "spots": [
@@ -138268,7 +138268,7 @@
       {
         "id": "395646592",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "1860681564",
@@ -138322,11 +138322,6 @@
   "635587331": {
     "cafes": [
       {
-        "id": "808539471",
-        "distanceKm": 2.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1458492767",
         "distanceKm": 0.8,
         "driveMinutes": 5
@@ -138344,6 +138339,11 @@
       {
         "id": "2039993822",
         "distanceKm": 2.6,
+        "driveMinutes": 11
+      },
+      {
+        "id": "826410723",
+        "distanceKm": 2.8,
         "driveMinutes": 11
       }
     ],
@@ -138378,11 +138378,6 @@
   "635959133": {
     "cafes": [
       {
-        "id": "324956324",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1015795307",
         "distanceKm": 0.1,
         "driveMinutes": 2
@@ -138400,6 +138395,11 @@
       {
         "id": "1594100558",
         "distanceKm": 0.5,
+        "driveMinutes": 5
+      },
+      {
+        "id": "1047930408",
+        "distanceKm": 0.7,
         "driveMinutes": 5
       }
     ],
@@ -139162,14 +139162,14 @@
   "639357654": {
     "cafes": [
       {
-        "id": "1247528193",
-        "distanceKm": 4.2,
-        "driveMinutes": null
-      },
-      {
         "id": "573613481",
         "distanceKm": 3.5,
         "driveMinutes": 7
+      },
+      {
+        "id": "1247528193",
+        "distanceKm": 4.2,
+        "driveMinutes": 9
       },
       {
         "id": "220847791",
@@ -140284,7 +140284,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1,
-        "driveMinutes": null
+        "driveMinutes": 7
       },
       {
         "id": "111198818",
@@ -140788,7 +140788,7 @@
       {
         "id": "288778590",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "730524741",
@@ -140954,14 +140954,14 @@
   "655739001": {
     "cafes": [
       {
-        "id": "108660992",
-        "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
         "id": "636409511",
         "distanceKm": 0.6,
         "driveMinutes": 2
+      },
+      {
+        "id": "108660992",
+        "distanceKm": 1,
+        "driveMinutes": 3
       },
       {
         "id": "485427783",
@@ -141572,7 +141572,7 @@
       {
         "id": "1766226020",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "1842280497",
@@ -143255,11 +143255,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "680626395",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "352099592",
         "distanceKm": 0.2,
         "driveMinutes": 3
@@ -143267,6 +143262,11 @@
       {
         "id": "364738569",
         "distanceKm": 0.1,
+        "driveMinutes": 4
+      },
+      {
+        "id": "680626395",
+        "distanceKm": 0.2,
         "driveMinutes": 4
       },
       {
@@ -143535,11 +143535,6 @@
         "driveMinutes": 2
       },
       {
-        "id": "309157935",
-        "distanceKm": 2.4,
-        "driveMinutes": null
-      },
-      {
         "id": "710497927",
         "distanceKm": 0.7,
         "driveMinutes": 4
@@ -143548,6 +143543,11 @@
         "id": "39371190",
         "distanceKm": 1.7,
         "driveMinutes": 5
+      },
+      {
+        "id": "309157935",
+        "distanceKm": 2.4,
+        "driveMinutes": 7
       },
       {
         "id": "1613645122",
@@ -143642,13 +143642,13 @@
   "683151306": {
     "cafes": [
       {
-        "id": "520505939",
-        "distanceKm": 0.7,
-        "driveMinutes": null
-      },
-      {
         "id": "719850234",
         "distanceKm": 0.6,
+        "driveMinutes": 4
+      },
+      {
+        "id": "520505939",
+        "distanceKm": 0.7,
         "driveMinutes": 4
       },
       {
@@ -144372,7 +144372,7 @@
       {
         "id": "1791060574",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "19028574",
@@ -144482,11 +144482,6 @@
   "694808188": {
     "cafes": [
       {
-        "id": "1848531301",
-        "distanceKm": 1.8,
-        "driveMinutes": null
-      },
-      {
         "id": "1583056543",
         "distanceKm": 3,
         "driveMinutes": 9
@@ -144505,6 +144500,11 @@
         "id": "370174203",
         "distanceKm": 3.4,
         "driveMinutes": 11
+      },
+      {
+        "id": "1848531301",
+        "distanceKm": 1.8,
+        "driveMinutes": 12
       }
     ],
     "spots": [
@@ -146174,7 +146174,7 @@
       {
         "id": "1247528193",
         "distanceKm": 5.5,
-        "driveMinutes": null
+        "driveMinutes": 12
       },
       {
         "id": "1870213598",
@@ -147562,14 +147562,14 @@
   "734596180": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 1,
-        "driveMinutes": null
-      },
-      {
         "id": "9496658",
         "distanceKm": 0.8,
         "driveMinutes": 5
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 1,
+        "driveMinutes": 6
       },
       {
         "id": "1641825044",
@@ -148850,11 +148850,6 @@
   "749713238": {
     "cafes": [
       {
-        "id": "1766226020",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1230484797",
         "distanceKm": 0.1,
         "driveMinutes": 1
@@ -148862,6 +148857,11 @@
       {
         "id": "758322129",
         "distanceKm": 0.1,
+        "driveMinutes": 1
+      },
+      {
+        "id": "1766226020",
+        "distanceKm": 0.2,
         "driveMinutes": 1
       },
       {
@@ -150306,11 +150306,6 @@
   "767249714": {
     "cafes": [
       {
-        "id": "1439030131",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "1795268318",
         "distanceKm": 1.7,
         "driveMinutes": null
@@ -150329,6 +150324,11 @@
         "id": "803375233",
         "distanceKm": 2.7,
         "driveMinutes": null
+      },
+      {
+        "id": "1439030131",
+        "distanceKm": 0.8,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -150530,11 +150530,6 @@
   "770620856": {
     "cafes": [
       {
-        "id": "93163829",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "1154869084",
         "distanceKm": 0.7,
         "driveMinutes": 4
@@ -150548,6 +150543,11 @@
         "id": "1684848518",
         "distanceKm": 1.1,
         "driveMinutes": 5
+      },
+      {
+        "id": "93163829",
+        "distanceKm": 1.9,
+        "driveMinutes": 7
       },
       {
         "id": "296514496",
@@ -152324,7 +152324,7 @@
       {
         "id": "1080888736",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1586942536",
@@ -153332,7 +153332,7 @@
       {
         "id": "93163829",
         "distanceKm": 1.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "27305859",
@@ -154226,11 +154226,6 @@
   "809678224": {
     "cafes": [
       {
-        "id": "300295149",
-        "distanceKm": 2,
-        "driveMinutes": null
-      },
-      {
         "id": "1366817206",
         "distanceKm": 1.3,
         "driveMinutes": 7
@@ -154249,6 +154244,11 @@
         "id": "1566245848",
         "distanceKm": 1.7,
         "driveMinutes": 8
+      },
+      {
+        "id": "1709366574",
+        "distanceKm": 1.7,
+        "driveMinutes": 9
       }
     ],
     "spots": [
@@ -154572,11 +154572,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "1766226020",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "409589446",
         "distanceKm": 0.1,
         "driveMinutes": 1
@@ -154585,6 +154580,11 @@
         "id": "259982607",
         "distanceKm": 0.2,
         "driveMinutes": 1
+      },
+      {
+        "id": "1766226020",
+        "distanceKm": 0.1,
+        "driveMinutes": 3
       }
     ],
     "spots": [
@@ -155460,7 +155460,7 @@
       {
         "id": "1242703716",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 6
       },
       {
         "id": "1801880646",
@@ -157196,7 +157196,7 @@
       {
         "id": "1668493264",
         "distanceKm": 0.6,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "996928652",
@@ -157362,11 +157362,6 @@
   "843631440": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1227861021",
         "distanceKm": 0.1,
         "driveMinutes": 2
@@ -157375,6 +157370,11 @@
         "id": "1160451122",
         "distanceKm": 0.1,
         "driveMinutes": 2
+      },
+      {
+        "id": "1112269354",
+        "distanceKm": 0.2,
+        "driveMinutes": 3
       },
       {
         "id": "1240755767",
@@ -157866,11 +157866,6 @@
   "850495076": {
     "cafes": [
       {
-        "id": "1157224974",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "986222311",
         "distanceKm": 0.1,
         "driveMinutes": 0
@@ -157884,6 +157879,11 @@
         "id": "1932685318",
         "distanceKm": 0.5,
         "driveMinutes": 4
+      },
+      {
+        "id": "1157224974",
+        "distanceKm": 0.1,
+        "driveMinutes": 5
       },
       {
         "id": "1626265862",
@@ -158932,7 +158932,7 @@
       {
         "id": "738877876",
         "distanceKm": 2.3,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "1194425720",
@@ -160442,11 +160442,6 @@
   "875452852": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "1641825044",
         "distanceKm": 0.2,
         "driveMinutes": 2
@@ -160454,6 +160449,11 @@
       {
         "id": "9496658",
         "distanceKm": 0.5,
+        "driveMinutes": 3
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 0.8,
         "driveMinutes": 3
       },
       {
@@ -161114,11 +161114,6 @@
   "879709544": {
     "cafes": [
       {
-        "id": "300295149",
-        "distanceKm": 1.8,
-        "driveMinutes": null
-      },
-      {
         "id": "474407093",
         "distanceKm": 0.2,
         "driveMinutes": 3
@@ -161129,13 +161124,18 @@
         "driveMinutes": 3
       },
       {
-        "id": "190669443",
-        "distanceKm": 3.2,
-        "driveMinutes": null
-      },
-      {
         "id": "382243433",
         "distanceKm": 1.8,
+        "driveMinutes": 7
+      },
+      {
+        "id": "300295149",
+        "distanceKm": 1.8,
+        "driveMinutes": 7
+      },
+      {
+        "id": "190669443",
+        "distanceKm": 3.2,
         "driveMinutes": 7
       }
     ],
@@ -161847,13 +161847,13 @@
         "driveMinutes": 2
       },
       {
-        "id": "93163829",
-        "distanceKm": 1.4,
-        "driveMinutes": null
-      },
-      {
         "id": "55603359",
         "distanceKm": 0.5,
+        "driveMinutes": 3
+      },
+      {
+        "id": "93163829",
+        "distanceKm": 1.4,
         "driveMinutes": 3
       },
       {
@@ -161908,13 +161908,13 @@
         "driveMinutes": 1
       },
       {
-        "id": "691252881",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "144978579",
         "distanceKm": 0.2,
+        "driveMinutes": 3
+      },
+      {
+        "id": "691252881",
+        "distanceKm": 0.5,
         "driveMinutes": 3
       },
       {
@@ -165377,7 +165377,7 @@
       {
         "id": "324956324",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1047930408",
@@ -166380,7 +166380,7 @@
       {
         "id": "803375233",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "2030750304",
@@ -168793,7 +168793,7 @@
       {
         "id": "1668493264",
         "distanceKm": 1.2,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "996928652",
@@ -170018,11 +170018,6 @@
   "968582821": {
     "cafes": [
       {
-        "id": "1848531301",
-        "distanceKm": 3.1,
-        "driveMinutes": null
-      },
-      {
         "id": "22400367",
         "distanceKm": 1.1,
         "driveMinutes": 5
@@ -170041,6 +170036,11 @@
         "id": "2134877849",
         "distanceKm": 2,
         "driveMinutes": 8
+      },
+      {
+        "id": "28506620",
+        "distanceKm": 2.4,
+        "driveMinutes": 9
       }
     ],
     "spots": [
@@ -170354,11 +170354,6 @@
   "973501080": {
     "cafes": [
       {
-        "id": "680626395",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "480278297",
         "distanceKm": 0.1,
         "driveMinutes": 1
@@ -170372,6 +170367,11 @@
         "id": "352099592",
         "distanceKm": 0.3,
         "driveMinutes": 3
+      },
+      {
+        "id": "680626395",
+        "distanceKm": 0.2,
+        "driveMinutes": 4
       },
       {
         "id": "1259296023",
@@ -170580,7 +170580,7 @@
       {
         "id": "870725188",
         "distanceKm": 1.3,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "1257256997",
@@ -170916,7 +170916,7 @@
       {
         "id": "93163829",
         "distanceKm": 1.1,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "27305859",
@@ -170970,14 +170970,14 @@
   "982059213": {
     "cafes": [
       {
-        "id": "49690151",
-        "distanceKm": 2.9,
-        "driveMinutes": null
-      },
-      {
         "id": "875277247",
         "distanceKm": 1,
         "driveMinutes": 6
+      },
+      {
+        "id": "49690151",
+        "distanceKm": 2.9,
+        "driveMinutes": 10
       },
       {
         "id": "643694944",
@@ -171145,7 +171145,7 @@
       {
         "id": "205376613",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "1513862640",
@@ -171374,7 +171374,7 @@
       {
         "id": "1157224974",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "1932685318",
@@ -172484,7 +172484,7 @@
       {
         "id": "300295149",
         "distanceKm": 0,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "791436778",
@@ -173607,11 +173607,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "691252881",
-        "distanceKm": 0.7,
-        "driveMinutes": null
-      },
-      {
         "id": "434334164",
         "distanceKm": 0.2,
         "driveMinutes": 2
@@ -173619,6 +173614,11 @@
       {
         "id": "465575327",
         "distanceKm": 0.1,
+        "driveMinutes": 3
+      },
+      {
+        "id": "691252881",
+        "distanceKm": 0.7,
         "driveMinutes": 3
       },
       {
@@ -173994,14 +173994,14 @@
   "1015246108": {
     "cafes": [
       {
-        "id": "190669443",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "1844731170",
         "distanceKm": 0.7,
         "driveMinutes": 5
+      },
+      {
+        "id": "190669443",
+        "distanceKm": 0.8,
+        "driveMinutes": 6
       },
       {
         "id": "107842687",
@@ -174834,11 +174834,6 @@
   "1022946279": {
     "cafes": [
       {
-        "id": "870725188",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "233244253",
         "distanceKm": 0.2,
         "driveMinutes": 3
@@ -174847,6 +174842,11 @@
         "id": "1257256997",
         "distanceKm": 0.3,
         "driveMinutes": 5
+      },
+      {
+        "id": "870725188",
+        "distanceKm": 1.2,
+        "driveMinutes": 6
       },
       {
         "id": "2141579317",
@@ -175287,24 +175287,24 @@
         "driveMinutes": null
       },
       {
-        "id": "1439030131",
-        "distanceKm": 1.2,
-        "driveMinutes": null
+        "id": "1928816021",
+        "distanceKm": 1.3,
+        "driveMinutes": 5
       },
       {
         "id": "2030750304",
         "distanceKm": 1.3,
-        "driveMinutes": null
-      },
-      {
-        "id": "1795268318",
-        "distanceKm": 1.4,
-        "driveMinutes": null
-      },
-      {
-        "id": "1928816021",
-        "distanceKm": 1.3,
         "driveMinutes": 5
+      },
+      {
+        "id": "1439030131",
+        "distanceKm": 1.2,
+        "driveMinutes": 7
+      },
+      {
+        "id": "1234273423",
+        "distanceKm": 1,
+        "driveMinutes": 8
       }
     ],
     "spots": [
@@ -175396,7 +175396,7 @@
       {
         "id": "1791060574",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "19028574",
@@ -175791,11 +175791,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1842280497",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "1230484797",
         "distanceKm": 0.2,
         "driveMinutes": 2
@@ -175807,6 +175802,11 @@
       },
       {
         "id": "409589446",
+        "distanceKm": 0.1,
+        "driveMinutes": 3
+      },
+      {
+        "id": "259982607",
         "distanceKm": 0.1,
         "driveMinutes": 3
       }
@@ -176178,14 +176178,14 @@
   "1035095777": {
     "cafes": [
       {
-        "id": "324956324",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "421311684",
         "distanceKm": 0.2,
         "driveMinutes": 1
+      },
+      {
+        "id": "324956324",
+        "distanceKm": 0.3,
+        "driveMinutes": 2
       },
       {
         "id": "1594100558",
@@ -176234,14 +176234,14 @@
   "1036209672": {
     "cafes": [
       {
-        "id": "520505939",
-        "distanceKm": 0.9,
-        "driveMinutes": null
-      },
-      {
         "id": "956290678",
         "distanceKm": 0.5,
         "driveMinutes": 3
+      },
+      {
+        "id": "520505939",
+        "distanceKm": 0.9,
+        "driveMinutes": 5
       },
       {
         "id": "719850234",
@@ -176794,16 +176794,6 @@
   "1043926074": {
     "cafes": [
       {
-        "id": "803375233",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
-        "id": "1795268318",
-        "distanceKm": 1.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1439030131",
         "distanceKm": 1.8,
         "driveMinutes": null
@@ -176817,6 +176807,16 @@
         "id": "2047149434",
         "distanceKm": 1.9,
         "driveMinutes": 5
+      },
+      {
+        "id": "1732267395",
+        "distanceKm": 1.9,
+        "driveMinutes": 6
+      },
+      {
+        "id": "1928816021",
+        "distanceKm": 2,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -178985,7 +178985,7 @@
       {
         "id": "93163829",
         "distanceKm": 1.4,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "55603359",
@@ -179039,11 +179039,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "1318834576",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "1772949090",
         "distanceKm": 0.1,
         "driveMinutes": 2
@@ -179055,6 +179050,11 @@
       },
       {
         "id": "141840729",
+        "distanceKm": 0.4,
+        "driveMinutes": 4
+      },
+      {
+        "id": "1917308615",
         "distanceKm": 0.4,
         "driveMinutes": 4
       }
@@ -179874,14 +179874,14 @@
   "1088897048": {
     "cafes": [
       {
-        "id": "1247528193",
-        "distanceKm": 2.2,
-        "driveMinutes": null
-      },
-      {
         "id": "573613481",
         "distanceKm": 2.8,
         "driveMinutes": 7
+      },
+      {
+        "id": "1247528193",
+        "distanceKm": 2.2,
+        "driveMinutes": 8
       },
       {
         "id": "220847791",
@@ -182618,11 +182618,6 @@
   "1122079028": {
     "cafes": [
       {
-        "id": "2030750304",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "803375233",
         "distanceKm": 2.2,
         "driveMinutes": null
@@ -182631,6 +182626,11 @@
         "id": "1439030131",
         "distanceKm": 2.5,
         "driveMinutes": null
+      },
+      {
+        "id": "2030750304",
+        "distanceKm": 0.8,
+        "driveMinutes": 5
       },
       {
         "id": "1928816021",
@@ -183514,14 +183514,14 @@
   "1129375872": {
     "cafes": [
       {
-        "id": "803375233",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "82148624",
         "distanceKm": 0.4,
         "driveMinutes": 3
+      },
+      {
+        "id": "803375233",
+        "distanceKm": 0.6,
+        "driveMinutes": 4
       },
       {
         "id": "1234273423",
@@ -183626,11 +183626,6 @@
   "1130284759": {
     "cafes": [
       {
-        "id": "205376613",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "1766226020",
         "distanceKm": 1.6,
         "driveMinutes": null
@@ -183644,6 +183639,11 @@
         "id": "1774555947",
         "distanceKm": 1.2,
         "driveMinutes": 7
+      },
+      {
+        "id": "205376613",
+        "distanceKm": 0.6,
+        "driveMinutes": 8
       },
       {
         "id": "1513862640",
@@ -184471,11 +184471,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "1842280497",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "409589446",
         "distanceKm": 0.4,
         "driveMinutes": 1
@@ -184488,6 +184483,11 @@
       {
         "id": "7932458",
         "distanceKm": 0.3,
+        "driveMinutes": 2
+      },
+      {
+        "id": "1230484797",
+        "distanceKm": 0.5,
         "driveMinutes": 2
       }
     ],
@@ -184748,7 +184748,7 @@
       {
         "id": "1247528193",
         "distanceKm": 3.4,
-        "driveMinutes": null
+        "driveMinutes": 9
       },
       {
         "id": "573613481",
@@ -185140,7 +185140,7 @@
       {
         "id": "1634093796",
         "distanceKm": 0.9,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "56927584",
@@ -186484,7 +186484,7 @@
       {
         "id": "870725188",
         "distanceKm": 1,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "1257256997",
@@ -187042,11 +187042,6 @@
   "1165592124": {
     "cafes": [
       {
-        "id": "1766226020",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1230484797",
         "distanceKm": 0.2,
         "driveMinutes": 1
@@ -187063,6 +187058,11 @@
       },
       {
         "id": "758322129",
+        "distanceKm": 0.3,
+        "driveMinutes": 2
+      },
+      {
+        "id": "409589446",
         "distanceKm": 0.3,
         "driveMinutes": 2
       }
@@ -187546,12 +187546,12 @@
   "1169111477": {
     "cafes": [
       {
-        "id": "205376613",
+        "id": "237233206",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
-        "id": "237233206",
+        "id": "205376613",
         "distanceKm": 0.3,
         "driveMinutes": 1
       },
@@ -187770,13 +187770,13 @@
   "1170988019": {
     "cafes": [
       {
-        "id": "870725188",
-        "distanceKm": 0.9,
-        "driveMinutes": null
-      },
-      {
         "id": "1257256997",
         "distanceKm": 0.6,
+        "driveMinutes": 4
+      },
+      {
+        "id": "870725188",
+        "distanceKm": 0.9,
         "driveMinutes": 4
       },
       {
@@ -193153,7 +193153,7 @@
       {
         "id": "288778590",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "1366999935",
@@ -193258,11 +193258,6 @@
   "1230643173": {
     "cafes": [
       {
-        "id": "395646592",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1795268318",
         "distanceKm": 2,
         "driveMinutes": null
@@ -193276,6 +193271,11 @@
         "id": "737014061",
         "distanceKm": 1,
         "driveMinutes": 6
+      },
+      {
+        "id": "395646592",
+        "distanceKm": 1.2,
+        "driveMinutes": 7
       },
       {
         "id": "1860681564",
@@ -193767,11 +193767,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "309157935",
-        "distanceKm": 2.3,
-        "driveMinutes": null
-      },
-      {
         "id": "710497927",
         "distanceKm": 0.8,
         "driveMinutes": 4
@@ -193780,6 +193775,11 @@
         "id": "39371190",
         "distanceKm": 1.7,
         "driveMinutes": 5
+      },
+      {
+        "id": "309157935",
+        "distanceKm": 2.3,
+        "driveMinutes": 7
       },
       {
         "id": "1613645122",
@@ -194999,11 +194999,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "309157935",
-        "distanceKm": 3.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1816750585",
         "distanceKm": 4.5,
         "driveMinutes": 6
@@ -195017,6 +195012,11 @@
         "id": "39371190",
         "distanceKm": 2.6,
         "driveMinutes": 8
+      },
+      {
+        "id": "309157935",
+        "distanceKm": 3.2,
+        "driveMinutes": 11
       }
     ],
     "spots": [
@@ -195330,11 +195330,6 @@
   "1253427188": {
     "cafes": [
       {
-        "id": "680626395",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "480278297",
         "distanceKm": 0.1,
         "driveMinutes": 1
@@ -195347,6 +195342,11 @@
       {
         "id": "352099592",
         "distanceKm": 0.2,
+        "driveMinutes": 4
+      },
+      {
+        "id": "680626395",
+        "distanceKm": 0.3,
         "driveMinutes": 4
       },
       {
@@ -196002,11 +196002,6 @@
   "1257249822": {
     "cafes": [
       {
-        "id": "691252881",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1748484967",
         "distanceKm": 0,
         "driveMinutes": 2
@@ -196024,6 +196019,11 @@
       {
         "id": "691707373",
         "distanceKm": 0.2,
+        "driveMinutes": 3
+      },
+      {
+        "id": "691252881",
+        "distanceKm": 0.5,
         "driveMinutes": 3
       }
     ],
@@ -196282,14 +196282,14 @@
   "1260419534": {
     "cafes": [
       {
-        "id": "1080888736",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1586942536",
         "distanceKm": 0.1,
         "driveMinutes": 0
+      },
+      {
+        "id": "1080888736",
+        "distanceKm": 0.1,
+        "driveMinutes": 1
       },
       {
         "id": "395646592",
@@ -197962,11 +197962,6 @@
   "1271276195": {
     "cafes": [
       {
-        "id": "520505939",
-        "distanceKm": 0.7,
-        "driveMinutes": null
-      },
-      {
         "id": "956290678",
         "distanceKm": 0.6,
         "driveMinutes": 3
@@ -197975,6 +197970,11 @@
         "id": "719850234",
         "distanceKm": 0.7,
         "driveMinutes": 4
+      },
+      {
+        "id": "520505939",
+        "distanceKm": 0.7,
+        "driveMinutes": 5
       },
       {
         "id": "1383641227",
@@ -198244,7 +198244,7 @@
       {
         "id": "1766226020",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "1842280497",
@@ -198636,7 +198636,7 @@
       {
         "id": "5974910",
         "distanceKm": 0.5,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "247599542",
@@ -198914,11 +198914,6 @@
   "1282149196": {
     "cafes": [
       {
-        "id": "2058991126",
-        "distanceKm": 0,
-        "driveMinutes": null
-      },
-      {
         "id": "1193039649",
         "distanceKm": 1.2,
         "driveMinutes": null
@@ -198937,6 +198932,11 @@
         "id": "19237495",
         "distanceKm": 0.6,
         "driveMinutes": 4
+      },
+      {
+        "id": "1228346130",
+        "distanceKm": 0.2,
+        "driveMinutes": 5
       }
     ],
     "spots": [
@@ -199250,11 +199250,6 @@
   "1284801093": {
     "cafes": [
       {
-        "id": "395646592",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "21551188",
         "distanceKm": 0.3,
         "driveMinutes": 2
@@ -199268,6 +199263,11 @@
         "id": "3791696",
         "distanceKm": 0.3,
         "driveMinutes": 3
+      },
+      {
+        "id": "395646592",
+        "distanceKm": 1.1,
+        "driveMinutes": 5
       },
       {
         "id": "960665483",
@@ -199591,11 +199591,6 @@
         "driveMinutes": 3
       },
       {
-        "id": "800094383",
-        "distanceKm": 2,
-        "driveMinutes": null
-      },
-      {
         "id": "1561731133",
         "distanceKm": 2,
         "driveMinutes": 7
@@ -199604,6 +199599,11 @@
         "id": "954503179",
         "distanceKm": 2.6,
         "driveMinutes": 8
+      },
+      {
+        "id": "800094383",
+        "distanceKm": 2,
+        "driveMinutes": 10
       },
       {
         "id": "597842220",
@@ -199978,11 +199978,6 @@
   "1291766355": {
     "cafes": [
       {
-        "id": "5974910",
-        "distanceKm": 1.5,
-        "driveMinutes": null
-      },
-      {
         "id": "235894783",
         "distanceKm": 0.4,
         "driveMinutes": 3
@@ -200001,6 +199996,11 @@
         "id": "337970195",
         "distanceKm": 0.8,
         "driveMinutes": 7
+      },
+      {
+        "id": "5974910",
+        "distanceKm": 1.5,
+        "driveMinutes": 10
       }
     ],
     "spots": [
@@ -200764,7 +200764,7 @@
       {
         "id": "870725188",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "2141579317",
@@ -200823,11 +200823,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "309157935",
-        "distanceKm": 2.3,
-        "driveMinutes": null
-      },
-      {
         "id": "710497927",
         "distanceKm": 0.8,
         "driveMinutes": 4
@@ -200836,6 +200831,11 @@
         "id": "39371190",
         "distanceKm": 1.7,
         "driveMinutes": 5
+      },
+      {
+        "id": "309157935",
+        "distanceKm": 2.3,
+        "driveMinutes": 7
       },
       {
         "id": "1613645122",
@@ -201660,7 +201660,7 @@
       {
         "id": "803375233",
         "distanceKm": 0.7,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "82148624",
@@ -204796,7 +204796,7 @@
       {
         "id": "288778590",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1572962342",
@@ -205188,7 +205188,7 @@
       {
         "id": "738877876",
         "distanceKm": 1.2,
-        "driveMinutes": null
+        "driveMinutes": 9
       },
       {
         "id": "1873480065",
@@ -205527,11 +205527,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1157224974",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1626265862",
         "distanceKm": 0,
         "driveMinutes": 1
@@ -205543,6 +205538,11 @@
       },
       {
         "id": "146931773",
+        "distanceKm": 0,
+        "driveMinutes": 1
+      },
+      {
+        "id": "1629692286",
         "distanceKm": 0,
         "driveMinutes": 1
       }
@@ -205804,7 +205804,7 @@
       {
         "id": "845353110",
         "distanceKm": 1.8,
-        "driveMinutes": null
+        "driveMinutes": 6
       },
       {
         "id": "1658734537",
@@ -206978,11 +206978,6 @@
   "1370605206": {
     "cafes": [
       {
-        "id": "1634093796",
-        "distanceKm": 1.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1200176292",
         "distanceKm": 0.3,
         "driveMinutes": 5
@@ -206991,6 +206986,11 @@
         "id": "56927584",
         "distanceKm": 2,
         "driveMinutes": 5
+      },
+      {
+        "id": "1634093796",
+        "distanceKm": 1.5,
+        "driveMinutes": 6
       },
       {
         "id": "1724525848",
@@ -207538,11 +207538,6 @@
   "1380603770": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 0.9,
-        "driveMinutes": null
-      },
-      {
         "id": "1641825044",
         "distanceKm": 0.3,
         "driveMinutes": 2
@@ -207550,6 +207545,11 @@
       {
         "id": "9496658",
         "distanceKm": 0.4,
+        "driveMinutes": 4
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 0.9,
         "driveMinutes": 4
       },
       {
@@ -211198,9 +211198,9 @@
         "driveMinutes": 0
       },
       {
-        "id": "1157224974",
+        "id": "986222311",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 0
       }
     ],
     "spots": [
@@ -211460,7 +211460,7 @@
       {
         "id": "1080888736",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1586942536",
@@ -211964,7 +211964,7 @@
       {
         "id": "190669443",
         "distanceKm": 1.4,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "598525014",
@@ -213866,11 +213866,6 @@
   "1450525833": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1227861021",
         "distanceKm": 0.1,
         "driveMinutes": 1
@@ -213879,6 +213874,11 @@
         "id": "1160451122",
         "distanceKm": 0.1,
         "driveMinutes": 1
+      },
+      {
+        "id": "1112269354",
+        "distanceKm": 0.3,
+        "driveMinutes": 3
       },
       {
         "id": "1240755767",
@@ -213924,7 +213924,7 @@
       {
         "id": "800094383",
         "distanceKm": 0.5,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "954503179",
@@ -214711,11 +214711,6 @@
         "driveMinutes": null
       },
       {
-        "id": "205376613",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "645966224",
         "distanceKm": 0.3,
         "driveMinutes": 2
@@ -214729,6 +214724,11 @@
         "id": "735590501",
         "distanceKm": 0.6,
         "driveMinutes": 4
+      },
+      {
+        "id": "758322129",
+        "distanceKm": 0.8,
+        "driveMinutes": 5
       }
     ],
     "spots": [
@@ -215098,13 +215098,13 @@
   "1463578274": {
     "cafes": [
       {
-        "id": "108660992",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "485427783",
         "distanceKm": 0.2,
+        "driveMinutes": 1
+      },
+      {
+        "id": "108660992",
+        "distanceKm": 0.3,
         "driveMinutes": 1
       },
       {
@@ -216276,7 +216276,7 @@
       {
         "id": "288778590",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "1572962342",
@@ -216391,11 +216391,6 @@
         "driveMinutes": 2
       },
       {
-        "id": "190669443",
-        "distanceKm": 1.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1200602899",
         "distanceKm": 1.6,
         "driveMinutes": 3
@@ -216403,6 +216398,11 @@
       {
         "id": "598525014",
         "distanceKm": 0.9,
+        "driveMinutes": 4
+      },
+      {
+        "id": "190669443",
+        "distanceKm": 1.3,
         "driveMinutes": 4
       },
       {
@@ -217900,7 +217900,7 @@
       {
         "id": "738877876",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "1442457647",
@@ -218570,11 +218570,6 @@
   "1495313746": {
     "cafes": [
       {
-        "id": "1157224974",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1629692286",
         "distanceKm": 0.1,
         "driveMinutes": 2
@@ -218591,6 +218586,11 @@
       },
       {
         "id": "1749258781",
+        "distanceKm": 0.2,
+        "driveMinutes": 2
+      },
+      {
+        "id": "146931773",
         "distanceKm": 0.2,
         "driveMinutes": 2
       }
@@ -218796,7 +218796,7 @@
       {
         "id": "520505939",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "719850234",
@@ -219018,11 +219018,6 @@
   "1497981598": {
     "cafes": [
       {
-        "id": "324956324",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1594100558",
         "distanceKm": 0.4,
         "driveMinutes": 3
@@ -219040,6 +219035,11 @@
       {
         "id": "533709409",
         "distanceKm": 0.5,
+        "driveMinutes": 4
+      },
+      {
+        "id": "421311684",
+        "distanceKm": 0.7,
         "driveMinutes": 4
       }
     ],
@@ -220140,7 +220140,7 @@
       {
         "id": "520505939",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "719850234",
@@ -221202,11 +221202,6 @@
   "1520104168": {
     "cafes": [
       {
-        "id": "288778590",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "730524741",
         "distanceKm": 0.2,
         "driveMinutes": 1
@@ -221224,6 +221219,11 @@
       {
         "id": "1560493689",
         "distanceKm": 0.2,
+        "driveMinutes": 2
+      },
+      {
+        "id": "288778590",
+        "distanceKm": 0.3,
         "driveMinutes": 2
       }
     ],
@@ -222322,11 +222322,6 @@
   "1531531447": {
     "cafes": [
       {
-        "id": "1634093796",
-        "distanceKm": 1.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1200176292",
         "distanceKm": 0.3,
         "driveMinutes": 5
@@ -222339,6 +222334,11 @@
       {
         "id": "1689613215",
         "distanceKm": 1.4,
+        "driveMinutes": 6
+      },
+      {
+        "id": "1634093796",
+        "distanceKm": 1.5,
         "driveMinutes": 6
       },
       {
@@ -222607,11 +222607,6 @@
         "driveMinutes": 2
       },
       {
-        "id": "190669443",
-        "distanceKm": 1.6,
-        "driveMinutes": null
-      },
-      {
         "id": "598525014",
         "distanceKm": 1.2,
         "driveMinutes": 3
@@ -222624,6 +222619,11 @@
       {
         "id": "107842687",
         "distanceKm": 1.3,
+        "driveMinutes": 3
+      },
+      {
+        "id": "190669443",
+        "distanceKm": 1.6,
         "driveMinutes": 3
       }
     ],
@@ -223844,11 +223844,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "1318834576",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "1917308615",
         "distanceKm": 0.5,
         "driveMinutes": 2
@@ -223857,6 +223852,11 @@
         "id": "12706144",
         "distanceKm": 0.2,
         "driveMinutes": 3
+      },
+      {
+        "id": "660680960",
+        "distanceKm": 0.3,
+        "driveMinutes": 4
       }
     ],
     "spots": [
@@ -224338,19 +224338,14 @@
   "1553703333": {
     "cafes": [
       {
-        "id": "1318834576",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "141840729",
         "distanceKm": 0.5,
         "driveMinutes": 2
       },
       {
-        "id": "1203202992",
-        "distanceKm": 1.2,
-        "driveMinutes": null
+        "id": "1318834576",
+        "distanceKm": 0.1,
+        "driveMinutes": 3
       },
       {
         "id": "1416428207",
@@ -224361,6 +224356,11 @@
         "id": "12706144",
         "distanceKm": 0.9,
         "driveMinutes": 5
+      },
+      {
+        "id": "660680960",
+        "distanceKm": 1,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -224564,7 +224564,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1.6,
-        "driveMinutes": null
+        "driveMinutes": 8
       },
       {
         "id": "111198818",
@@ -224786,14 +224786,14 @@
   "1558659270": {
     "cafes": [
       {
-        "id": "300295149",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "791436778",
         "distanceKm": 0.4,
         "driveMinutes": 5
+      },
+      {
+        "id": "300295149",
+        "distanceKm": 0.4,
+        "driveMinutes": 6
       },
       {
         "id": "1738807190",
@@ -225628,7 +225628,7 @@
       {
         "id": "1242703716",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1807382168",
@@ -226412,7 +226412,7 @@
       {
         "id": "1318834576",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "660680960",
@@ -226466,11 +226466,6 @@
   "1578163848": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1227861021",
         "distanceKm": 0.1,
         "driveMinutes": 1
@@ -226479,6 +226474,11 @@
         "id": "1160451122",
         "distanceKm": 0.1,
         "driveMinutes": 1
+      },
+      {
+        "id": "1112269354",
+        "distanceKm": 0.2,
+        "driveMinutes": 3
       },
       {
         "id": "1240755767",
@@ -226868,11 +226868,6 @@
         "driveMinutes": 4
       },
       {
-        "id": "1848531301",
-        "distanceKm": 3,
-        "driveMinutes": null
-      },
-      {
         "id": "1017264275",
         "distanceKm": 0.5,
         "driveMinutes": 5
@@ -226880,6 +226875,11 @@
       {
         "id": "22400367",
         "distanceKm": 0.5,
+        "driveMinutes": 5
+      },
+      {
+        "id": "370174203",
+        "distanceKm": 0.8,
         "driveMinutes": 5
       }
     ],
@@ -227476,7 +227476,7 @@
       {
         "id": "1242703716",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1801880646",
@@ -228650,13 +228650,13 @@
   "1600049049": {
     "cafes": [
       {
-        "id": "870725188",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "1257256997",
         "distanceKm": 0.1,
+        "driveMinutes": 4
+      },
+      {
+        "id": "870725188",
+        "distanceKm": 0.8,
         "driveMinutes": 4
       },
       {
@@ -229826,11 +229826,6 @@
   "1616794819": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1227861021",
         "distanceKm": 0.2,
         "driveMinutes": 3
@@ -229839,6 +229834,11 @@
         "id": "1160451122",
         "distanceKm": 0.2,
         "driveMinutes": 3
+      },
+      {
+        "id": "1112269354",
+        "distanceKm": 0.3,
+        "driveMinutes": 4
       },
       {
         "id": "1240755767",
@@ -230678,7 +230678,7 @@
       {
         "id": "1848531301",
         "distanceKm": 2.9,
-        "driveMinutes": null
+        "driveMinutes": 7
       },
       {
         "id": "1583056543",
@@ -230946,13 +230946,13 @@
   "1625317452": {
     "cafes": [
       {
-        "id": "1634093796",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "1200176292",
         "distanceKm": 1.4,
+        "driveMinutes": 8
+      },
+      {
+        "id": "1634093796",
+        "distanceKm": 1.9,
         "driveMinutes": 8
       },
       {
@@ -231058,11 +231058,6 @@
   "1625778867": {
     "cafes": [
       {
-        "id": "1858017793",
-        "distanceKm": 0.8,
-        "driveMinutes": null
-      },
-      {
         "id": "1641825044",
         "distanceKm": 0.2,
         "driveMinutes": 2
@@ -231070,6 +231065,11 @@
       {
         "id": "9496658",
         "distanceKm": 0.5,
+        "driveMinutes": 3
+      },
+      {
+        "id": "1858017793",
+        "distanceKm": 0.8,
         "driveMinutes": 3
       },
       {
@@ -231170,17 +231170,17 @@
   "1626736808": {
     "cafes": [
       {
-        "id": "2030750304",
-        "distanceKm": 1.4,
-        "driveMinutes": null
-      },
-      {
         "id": "803375233",
         "distanceKm": 2.3,
         "driveMinutes": null
       },
       {
         "id": "1928816021",
+        "distanceKm": 1.4,
+        "driveMinutes": 7
+      },
+      {
+        "id": "2030750304",
         "distanceKm": 1.4,
         "driveMinutes": 7
       },
@@ -231847,11 +231847,6 @@
         "driveMinutes": 3
       },
       {
-        "id": "1897082384",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "805037061",
         "distanceKm": 0.6,
         "driveMinutes": 4
@@ -231865,6 +231860,11 @@
         "id": "1739938856",
         "distanceKm": 1.1,
         "driveMinutes": 5
+      },
+      {
+        "id": "200529765",
+        "distanceKm": 1.7,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -232022,7 +232022,7 @@
       {
         "id": "1157224974",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "1693980811",
@@ -232178,11 +232178,6 @@
   "1640932721": {
     "cafes": [
       {
-        "id": "1247528193",
-        "distanceKm": 0.9,
-        "driveMinutes": null
-      },
-      {
         "id": "573613481",
         "distanceKm": 0.9,
         "driveMinutes": 4
@@ -232191,6 +232186,11 @@
         "id": "220847791",
         "distanceKm": 4.6,
         "driveMinutes": 6
+      },
+      {
+        "id": "1247528193",
+        "distanceKm": 0.9,
+        "driveMinutes": 7
       },
       {
         "id": "614616722",
@@ -232962,11 +232962,6 @@
   "1646882379": {
     "cafes": [
       {
-        "id": "1766226020",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1230484797",
         "distanceKm": 0.2,
         "driveMinutes": 1
@@ -232983,6 +232978,11 @@
       },
       {
         "id": "758322129",
+        "distanceKm": 0.3,
+        "driveMinutes": 2
+      },
+      {
+        "id": "409589446",
         "distanceKm": 0.3,
         "driveMinutes": 2
       }
@@ -233079,14 +233079,14 @@
         "driveMinutes": 2
       },
       {
-        "id": "1897082384",
-        "distanceKm": 1.7,
-        "driveMinutes": null
-      },
-      {
         "id": "1092942845",
         "distanceKm": 1.5,
         "driveMinutes": 4
+      },
+      {
+        "id": "1897082384",
+        "distanceKm": 1.7,
+        "driveMinutes": 5
       },
       {
         "id": "1242703716",
@@ -233186,13 +233186,13 @@
   "1649527609": {
     "cafes": [
       {
-        "id": "803375233",
-        "distanceKm": 0.7,
-        "driveMinutes": null
-      },
-      {
         "id": "82148624",
         "distanceKm": 0.4,
+        "driveMinutes": 4
+      },
+      {
+        "id": "803375233",
+        "distanceKm": 0.7,
         "driveMinutes": 4
       },
       {
@@ -233359,11 +233359,6 @@
         "driveMinutes": 5
       },
       {
-        "id": "845353110",
-        "distanceKm": 5,
-        "driveMinutes": null
-      },
-      {
         "id": "1313445681",
         "distanceKm": 3.5,
         "driveMinutes": 9
@@ -233376,6 +233371,11 @@
       {
         "id": "954388693",
         "distanceKm": 3.5,
+        "driveMinutes": 9
+      },
+      {
+        "id": "1729488251",
+        "distanceKm": 3.6,
         "driveMinutes": 9
       }
     ],
@@ -233583,11 +233583,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "309157935",
-        "distanceKm": 2.3,
-        "driveMinutes": null
-      },
-      {
         "id": "710497927",
         "distanceKm": 0.7,
         "driveMinutes": 4
@@ -233596,6 +233591,11 @@
         "id": "39371190",
         "distanceKm": 1.7,
         "driveMinutes": 5
+      },
+      {
+        "id": "309157935",
+        "distanceKm": 2.3,
+        "driveMinutes": 7
       },
       {
         "id": "1613645122",
@@ -234481,7 +234481,7 @@
       {
         "id": "845353110",
         "distanceKm": 3.8,
-        "driveMinutes": null
+        "driveMinutes": 9
       },
       {
         "id": "1577638899",
@@ -235148,7 +235148,7 @@
       {
         "id": "1242703716",
         "distanceKm": 1.4,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "1807382168",
@@ -236436,7 +236436,7 @@
       {
         "id": "1242703716",
         "distanceKm": 0.7,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "1801880646",
@@ -237666,11 +237666,6 @@
   "1701818961": {
     "cafes": [
       {
-        "id": "288778590",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1366999935",
         "distanceKm": 0.2,
         "driveMinutes": 1
@@ -237684,6 +237679,11 @@
         "id": "1560493689",
         "distanceKm": 0.2,
         "driveMinutes": 1
+      },
+      {
+        "id": "288778590",
+        "distanceKm": 0.3,
+        "driveMinutes": 2
       },
       {
         "id": "1572962342",
@@ -239575,11 +239575,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "5974910",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "235894783",
         "distanceKm": 0.4,
         "driveMinutes": 3
@@ -239588,6 +239583,11 @@
         "id": "337970195",
         "distanceKm": 0.8,
         "driveMinutes": 6
+      },
+      {
+        "id": "5974910",
+        "distanceKm": 1.2,
+        "driveMinutes": 11
       },
       {
         "id": "247599542",
@@ -240690,14 +240690,14 @@
   "1730356539": {
     "cafes": [
       {
-        "id": "1668493264",
-        "distanceKm": 4.1,
-        "driveMinutes": null
-      },
-      {
         "id": "706764141",
         "distanceKm": 1.5,
         "driveMinutes": 7
+      },
+      {
+        "id": "1668493264",
+        "distanceKm": 4.1,
+        "driveMinutes": 9
       },
       {
         "id": "1418426988",
@@ -241031,11 +241031,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "288778590",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "730524741",
         "distanceKm": 0,
         "driveMinutes": 2
@@ -241043,6 +241038,11 @@
       {
         "id": "1366999935",
         "distanceKm": 0.3,
+        "driveMinutes": 3
+      },
+      {
+        "id": "288778590",
+        "distanceKm": 0.4,
         "driveMinutes": 3
       },
       {
@@ -242932,7 +242932,7 @@
       {
         "id": "300295149",
         "distanceKm": 0.5,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "791436778",
@@ -243943,11 +243943,6 @@
         "driveMinutes": 2
       },
       {
-        "id": "808539471",
-        "distanceKm": 2.5,
-        "driveMinutes": null
-      },
-      {
         "id": "302052626",
         "distanceKm": 1.8,
         "driveMinutes": 16
@@ -243960,6 +243955,11 @@
       {
         "id": "850275015",
         "distanceKm": 2.4,
+        "driveMinutes": 18
+      },
+      {
+        "id": "1052857526",
+        "distanceKm": 3,
         "driveMinutes": 18
       }
     ],
@@ -244442,11 +244442,6 @@
   "1773050884": {
     "cafes": [
       {
-        "id": "108660992",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "636409511",
         "distanceKm": 0.6,
         "driveMinutes": 2
@@ -244454,6 +244449,11 @@
       {
         "id": "485427783",
         "distanceKm": 1,
+        "driveMinutes": 3
+      },
+      {
+        "id": "108660992",
+        "distanceKm": 1.1,
         "driveMinutes": 3
       },
       {
@@ -244503,11 +244503,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "691252881",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "144978579",
         "distanceKm": 0.2,
         "driveMinutes": 2
@@ -244520,6 +244515,11 @@
       {
         "id": "604749104",
         "distanceKm": 0.3,
+        "driveMinutes": 3
+      },
+      {
+        "id": "1364802831",
+        "distanceKm": 0.7,
         "driveMinutes": 3
       }
     ],
@@ -244834,11 +244834,6 @@
   "1775610017": {
     "cafes": [
       {
-        "id": "5974910",
-        "distanceKm": 1.4,
-        "driveMinutes": null
-      },
-      {
         "id": "131735695",
         "distanceKm": 0.7,
         "driveMinutes": 5
@@ -244847,6 +244842,11 @@
         "id": "235894783",
         "distanceKm": 1.3,
         "driveMinutes": 7
+      },
+      {
+        "id": "5974910",
+        "distanceKm": 1.4,
+        "driveMinutes": 8
       },
       {
         "id": "337970195",
@@ -247697,7 +247697,7 @@
       {
         "id": "680626395",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "480278297",
@@ -247868,11 +247868,6 @@
         "driveMinutes": 2
       },
       {
-        "id": "808539471",
-        "distanceKm": 2.4,
-        "driveMinutes": null
-      },
-      {
         "id": "850275015",
         "distanceKm": 2.5,
         "driveMinutes": 5
@@ -247880,6 +247875,11 @@
       {
         "id": "1063557059",
         "distanceKm": 2.7,
+        "driveMinutes": 6
+      },
+      {
+        "id": "2039993822",
+        "distanceKm": 2.9,
         "driveMinutes": 6
       }
     ],
@@ -248026,11 +248026,6 @@
   "1810596889": {
     "cafes": [
       {
-        "id": "1848531301",
-        "distanceKm": 3.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1583056543",
         "distanceKm": 0.3,
         "driveMinutes": 5
@@ -248048,6 +248043,11 @@
       {
         "id": "744804897",
         "distanceKm": 0.8,
+        "driveMinutes": 6
+      },
+      {
+        "id": "1397981045",
+        "distanceKm": 1.2,
         "driveMinutes": 6
       }
     ],
@@ -249650,11 +249650,6 @@
   "1832173330": {
     "cafes": [
       {
-        "id": "1668493264",
-        "distanceKm": 4.4,
-        "driveMinutes": null
-      },
-      {
         "id": "1832632933",
         "distanceKm": 2.3,
         "driveMinutes": 7
@@ -249672,6 +249667,11 @@
       {
         "id": "375567648",
         "distanceKm": 3.7,
+        "driveMinutes": 12
+      },
+      {
+        "id": "924498541",
+        "distanceKm": 4.3,
         "driveMinutes": 12
       }
     ],
@@ -251834,11 +251834,6 @@
   "1854745418": {
     "cafes": [
       {
-        "id": "108660992",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "636409511",
         "distanceKm": 0.3,
         "driveMinutes": 3
@@ -251846,6 +251841,11 @@
       {
         "id": "485427783",
         "distanceKm": 0.4,
+        "driveMinutes": 4
+      },
+      {
+        "id": "108660992",
+        "distanceKm": 0.5,
         "driveMinutes": 4
       },
       {
@@ -252121,7 +252121,7 @@
       {
         "id": "1203202992",
         "distanceKm": 1.4,
-        "driveMinutes": null
+        "driveMinutes": 3
       },
       {
         "id": "1318834576",
@@ -252450,14 +252450,14 @@
   "1858748642": {
     "cafes": [
       {
-        "id": "1055427760",
-        "distanceKm": 2,
-        "driveMinutes": null
-      },
-      {
         "id": "85411389",
         "distanceKm": 3.8,
         "driveMinutes": 8
+      },
+      {
+        "id": "1055427760",
+        "distanceKm": 2,
+        "driveMinutes": 9
       },
       {
         "id": "27325640",
@@ -253626,11 +253626,6 @@
   "1871159422": {
     "cafes": [
       {
-        "id": "1897082384",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "12768298",
         "distanceKm": 1.4,
         "driveMinutes": 4
@@ -253649,6 +253644,11 @@
         "id": "8743858",
         "distanceKm": 3,
         "driveMinutes": 6
+      },
+      {
+        "id": "1807382168",
+        "distanceKm": 2.6,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -254300,7 +254300,7 @@
       {
         "id": "1791060574",
         "distanceKm": 0.3,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "19028574",
@@ -254466,11 +254466,6 @@
   "1886669580": {
     "cafes": [
       {
-        "id": "1848531301",
-        "distanceKm": 2.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1583056543",
         "distanceKm": 0.8,
         "driveMinutes": 4
@@ -254489,6 +254484,11 @@
         "id": "370174203",
         "distanceKm": 1.5,
         "driveMinutes": 6
+      },
+      {
+        "id": "744804897",
+        "distanceKm": 1.5,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -254634,14 +254634,14 @@
   "1890069478": {
     "cafes": [
       {
-        "id": "1247528193",
-        "distanceKm": 5.1,
-        "driveMinutes": null
-      },
-      {
         "id": "573613481",
         "distanceKm": 4.5,
         "driveMinutes": 10
+      },
+      {
+        "id": "1247528193",
+        "distanceKm": 5.1,
+        "driveMinutes": 11
       },
       {
         "id": "220847791",
@@ -255530,11 +255530,6 @@
   "1901791198": {
     "cafes": [
       {
-        "id": "691252881",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1748484967",
         "distanceKm": 0,
         "driveMinutes": 2
@@ -255552,6 +255547,11 @@
       {
         "id": "691707373",
         "distanceKm": 0.2,
+        "driveMinutes": 3
+      },
+      {
+        "id": "691252881",
+        "distanceKm": 0.5,
         "driveMinutes": 3
       }
     ],
@@ -256314,14 +256314,14 @@
   "1908376030": {
     "cafes": [
       {
-        "id": "870725188",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "1257256997",
         "distanceKm": 0.7,
         "driveMinutes": 5
+      },
+      {
+        "id": "870725188",
+        "distanceKm": 1.2,
+        "driveMinutes": 6
       },
       {
         "id": "233244253",
@@ -256706,11 +256706,6 @@
   "1911829249": {
     "cafes": [
       {
-        "id": "691252881",
-        "distanceKm": 0.7,
-        "driveMinutes": null
-      },
-      {
         "id": "949870503",
         "distanceKm": 0.9,
         "driveMinutes": null
@@ -256729,6 +256724,11 @@
         "id": "1748484967",
         "distanceKm": 0.5,
         "driveMinutes": 5
+      },
+      {
+        "id": "691252881",
+        "distanceKm": 0.7,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -257777,7 +257777,7 @@
       {
         "id": "1634093796",
         "distanceKm": 0.9,
-        "driveMinutes": null
+        "driveMinutes": 5
       },
       {
         "id": "1689613215",
@@ -258722,19 +258722,14 @@
   "1933720184": {
     "cafes": [
       {
-        "id": "1318834576",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "141840729",
         "distanceKm": 0.5,
         "driveMinutes": 2
       },
       {
-        "id": "1203202992",
-        "distanceKm": 1.2,
-        "driveMinutes": null
+        "id": "1318834576",
+        "distanceKm": 0.1,
+        "driveMinutes": 3
       },
       {
         "id": "1416428207",
@@ -258745,6 +258740,11 @@
         "id": "12706144",
         "distanceKm": 0.9,
         "driveMinutes": 5
+      },
+      {
+        "id": "660680960",
+        "distanceKm": 1,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -259338,14 +259338,14 @@
   "1941368323": {
     "cafes": [
       {
-        "id": "1112269354",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1227861021",
         "distanceKm": 0.2,
         "driveMinutes": 2
+      },
+      {
+        "id": "1112269354",
+        "distanceKm": 0.1,
+        "driveMinutes": 3
       },
       {
         "id": "1160451122",
@@ -259564,7 +259564,7 @@
       {
         "id": "1242703716",
         "distanceKm": 1.4,
-        "driveMinutes": null
+        "driveMinutes": 7
       },
       {
         "id": "1801880646",
@@ -259903,11 +259903,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1157224974",
-        "distanceKm": 0.1,
-        "driveMinutes": null
-      },
-      {
         "id": "1626265862",
         "distanceKm": 0,
         "driveMinutes": 1
@@ -259919,6 +259914,11 @@
       },
       {
         "id": "146931773",
+        "distanceKm": 0,
+        "driveMinutes": 1
+      },
+      {
+        "id": "1629692286",
         "distanceKm": 0,
         "driveMinutes": 1
       }
@@ -260127,11 +260127,6 @@
         "driveMinutes": 4
       },
       {
-        "id": "309157935",
-        "distanceKm": 2.8,
-        "driveMinutes": null
-      },
-      {
         "id": "940882119",
         "distanceKm": 0.9,
         "driveMinutes": 6
@@ -260143,6 +260138,11 @@
       },
       {
         "id": "1613645122",
+        "distanceKm": 2.3,
+        "driveMinutes": 13
+      },
+      {
+        "id": "1759753278",
         "distanceKm": 2.3,
         "driveMinutes": 13
       }
@@ -260687,11 +260687,6 @@
         "driveMinutes": 1
       },
       {
-        "id": "324956324",
-        "distanceKm": 0.5,
-        "driveMinutes": null
-      },
-      {
         "id": "1015795307",
         "distanceKm": 0.5,
         "driveMinutes": 4
@@ -260705,6 +260700,11 @@
         "id": "1932685318",
         "distanceKm": 0.9,
         "driveMinutes": 5
+      },
+      {
+        "id": "421311684",
+        "distanceKm": 0.6,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -261926,7 +261926,7 @@
       {
         "id": "1157224974",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "1749258781",
@@ -262255,13 +262255,13 @@
         "driveMinutes": 0
       },
       {
-        "id": "108660992",
-        "distanceKm": 0.6,
-        "driveMinutes": null
-      },
-      {
         "id": "485427783",
         "distanceKm": 0.5,
+        "driveMinutes": 2
+      },
+      {
+        "id": "108660992",
+        "distanceKm": 0.6,
         "driveMinutes": 2
       },
       {
@@ -263148,7 +263148,7 @@
       {
         "id": "1055427760",
         "distanceKm": 1.8,
-        "driveMinutes": null
+        "driveMinutes": 8
       },
       {
         "id": "85411389",
@@ -263484,12 +263484,7 @@
       {
         "id": "1766226020",
         "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
-        "id": "1842280497",
-        "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 1
       },
       {
         "id": "1230484797",
@@ -263503,6 +263498,11 @@
       },
       {
         "id": "409589446",
+        "distanceKm": 0.1,
+        "driveMinutes": 3
+      },
+      {
+        "id": "259982607",
         "distanceKm": 0.1,
         "driveMinutes": 3
       }
@@ -263876,7 +263876,7 @@
       {
         "id": "49690151",
         "distanceKm": 0.7,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "1994673848",
@@ -264882,14 +264882,14 @@
   "1995554304": {
     "cafes": [
       {
-        "id": "1247528193",
-        "distanceKm": 1.9,
-        "driveMinutes": null
-      },
-      {
         "id": "573613481",
         "distanceKm": 2.5,
         "driveMinutes": 6
+      },
+      {
+        "id": "1247528193",
+        "distanceKm": 1.9,
+        "driveMinutes": 7
       },
       {
         "id": "220847791",
@@ -265732,11 +265732,6 @@
         "driveMinutes": 3
       },
       {
-        "id": "1897082384",
-        "distanceKm": 2,
-        "driveMinutes": null
-      },
-      {
         "id": "1516080986",
         "distanceKm": 0.9,
         "driveMinutes": 4
@@ -265744,6 +265739,11 @@
       {
         "id": "1739938856",
         "distanceKm": 1,
+        "driveMinutes": 5
+      },
+      {
+        "id": "200529765",
+        "distanceKm": 1.7,
         "driveMinutes": 5
       }
     ],
@@ -266674,11 +266674,6 @@
   "2011092566": {
     "cafes": [
       {
-        "id": "1080888736",
-        "distanceKm": 0.2,
-        "driveMinutes": null
-      },
-      {
         "id": "688515276",
         "distanceKm": 0.9,
         "driveMinutes": 3
@@ -266687,6 +266682,11 @@
         "id": "1860681564",
         "distanceKm": 2.3,
         "driveMinutes": 4
+      },
+      {
+        "id": "1080888736",
+        "distanceKm": 0.2,
+        "driveMinutes": 6
       },
       {
         "id": "619000766",
@@ -267908,7 +267908,7 @@
       {
         "id": "1791060574",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "19028574",
@@ -268527,11 +268527,6 @@
         "driveMinutes": 0
       },
       {
-        "id": "395646592",
-        "distanceKm": 1.3,
-        "driveMinutes": null
-      },
-      {
         "id": "1080888736",
         "distanceKm": 2.1,
         "driveMinutes": null
@@ -268539,6 +268534,11 @@
       {
         "id": "619000766",
         "distanceKm": 0.4,
+        "driveMinutes": 5
+      },
+      {
+        "id": "395646592",
+        "distanceKm": 1.3,
         "driveMinutes": 5
       },
       {
@@ -269028,7 +269028,7 @@
       {
         "id": "738877876",
         "distanceKm": 0.8,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1442457647",
@@ -269642,11 +269642,6 @@
   "2043012412": {
     "cafes": [
       {
-        "id": "108660992",
-        "distanceKm": 1.1,
-        "driveMinutes": null
-      },
-      {
         "id": "2144727180",
         "distanceKm": 0.8,
         "driveMinutes": 3
@@ -269655,6 +269650,11 @@
         "id": "896633011",
         "distanceKm": 1.4,
         "driveMinutes": 3
+      },
+      {
+        "id": "108660992",
+        "distanceKm": 1.1,
+        "driveMinutes": 4
       },
       {
         "id": "485427783",
@@ -269700,7 +269700,7 @@
       {
         "id": "680626395",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "364738569",
@@ -270930,11 +270930,6 @@
   "2055775925": {
     "cafes": [
       {
-        "id": "1634093796",
-        "distanceKm": 2,
-        "driveMinutes": null
-      },
-      {
         "id": "1724525848",
         "distanceKm": 1.6,
         "driveMinutes": 7
@@ -270942,6 +270937,11 @@
       {
         "id": "1200176292",
         "distanceKm": 1.4,
+        "driveMinutes": 8
+      },
+      {
+        "id": "1634093796",
+        "distanceKm": 2,
         "driveMinutes": 8
       },
       {
@@ -271434,11 +271434,6 @@
   "2064449609": {
     "cafes": [
       {
-        "id": "1634093796",
-        "distanceKm": 2,
-        "driveMinutes": null
-      },
-      {
         "id": "1724525848",
         "distanceKm": 1.5,
         "driveMinutes": 7
@@ -271447,6 +271442,11 @@
         "id": "1200176292",
         "distanceKm": 1.3,
         "driveMinutes": 8
+      },
+      {
+        "id": "1634093796",
+        "distanceKm": 2,
+        "driveMinutes": 9
       },
       {
         "id": "56927584",
@@ -271551,16 +271551,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1439030131",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
-        "id": "1795268318",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "2030750304",
         "distanceKm": 2,
         "driveMinutes": null
@@ -271569,6 +271559,16 @@
         "id": "803375233",
         "distanceKm": 2.4,
         "driveMinutes": null
+      },
+      {
+        "id": "1439030131",
+        "distanceKm": 0.3,
+        "driveMinutes": 5
+      },
+      {
+        "id": "1682810369",
+        "distanceKm": 0.7,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -271884,7 +271884,7 @@
       {
         "id": "1203202992",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1318834576",
@@ -272055,16 +272055,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1439030131",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
-        "id": "1795268318",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "2030750304",
         "distanceKm": 2,
         "driveMinutes": null
@@ -272073,6 +272063,16 @@
         "id": "803375233",
         "distanceKm": 2.4,
         "driveMinutes": null
+      },
+      {
+        "id": "1439030131",
+        "distanceKm": 0.3,
+        "driveMinutes": 5
+      },
+      {
+        "id": "1682810369",
+        "distanceKm": 0.7,
+        "driveMinutes": 7
       }
     ],
     "spots": [
@@ -272116,11 +272116,6 @@
         "driveMinutes": 3
       },
       {
-        "id": "808539471",
-        "distanceKm": 2.1,
-        "driveMinutes": null
-      },
-      {
         "id": "850275015",
         "distanceKm": 2.2,
         "driveMinutes": 6
@@ -272128,6 +272123,11 @@
       {
         "id": "1063557059",
         "distanceKm": 2.4,
+        "driveMinutes": 7
+      },
+      {
+        "id": "2039993822",
+        "distanceKm": 2.6,
         "driveMinutes": 7
       }
     ],
@@ -273114,13 +273114,13 @@
   "2078470845": {
     "cafes": [
       {
-        "id": "5974910",
-        "distanceKm": 1.4,
-        "driveMinutes": null
-      },
-      {
         "id": "247599542",
         "distanceKm": 0.7,
+        "driveMinutes": 6
+      },
+      {
+        "id": "5974910",
+        "distanceKm": 1.4,
         "driveMinutes": 6
       },
       {
@@ -273396,7 +273396,7 @@
       {
         "id": "691252881",
         "distanceKm": 0.4,
-        "driveMinutes": null
+        "driveMinutes": 2
       },
       {
         "id": "1748484967",
@@ -273618,14 +273618,14 @@
   "2081229467": {
     "cafes": [
       {
-        "id": "845353110",
-        "distanceKm": 2.8,
-        "driveMinutes": null
-      },
-      {
         "id": "1961852006",
         "distanceKm": 2.1,
         "driveMinutes": 6
+      },
+      {
+        "id": "845353110",
+        "distanceKm": 2.8,
+        "driveMinutes": 9
       },
       {
         "id": "1658734537",
@@ -273959,16 +273959,6 @@
         "driveMinutes": null
       },
       {
-        "id": "1439030131",
-        "distanceKm": 0.3,
-        "driveMinutes": null
-      },
-      {
-        "id": "1795268318",
-        "distanceKm": 1.2,
-        "driveMinutes": null
-      },
-      {
         "id": "2030750304",
         "distanceKm": 2,
         "driveMinutes": null
@@ -273977,6 +273967,16 @@
         "id": "803375233",
         "distanceKm": 2.4,
         "driveMinutes": null
+      },
+      {
+        "id": "1439030131",
+        "distanceKm": 0.3,
+        "driveMinutes": 5
+      },
+      {
+        "id": "1682810369",
+        "distanceKm": 0.7,
+        "driveMinutes": 6
       }
     ],
     "spots": [
@@ -276138,14 +276138,14 @@
   "2113083030": {
     "cafes": [
       {
-        "id": "1842280497",
-        "distanceKm": 0.4,
-        "driveMinutes": null
-      },
-      {
         "id": "1766226020",
         "distanceKm": 0.7,
         "driveMinutes": null
+      },
+      {
+        "id": "1842280497",
+        "distanceKm": 0.4,
+        "driveMinutes": 4
       },
       {
         "id": "409589446",
@@ -277652,7 +277652,7 @@
       {
         "id": "845353110",
         "distanceKm": 1.2,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "101988354",
@@ -277764,7 +277764,7 @@
       {
         "id": "108660992",
         "distanceKm": 0.1,
-        "driveMinutes": null
+        "driveMinutes": 0
       },
       {
         "id": "485427783",
@@ -277823,11 +277823,6 @@
         "driveMinutes": 5
       },
       {
-        "id": "845353110",
-        "distanceKm": 3.6,
-        "driveMinutes": null
-      },
-      {
         "id": "1658734537",
         "distanceKm": 1.6,
         "driveMinutes": 10
@@ -277840,6 +277835,11 @@
       {
         "id": "954388693",
         "distanceKm": 2.9,
+        "driveMinutes": 10
+      },
+      {
+        "id": "1729488251",
+        "distanceKm": 3,
         "driveMinutes": 10
       }
     ],
@@ -278324,7 +278324,7 @@
       {
         "id": "1080888736",
         "distanceKm": 0.2,
-        "driveMinutes": null
+        "driveMinutes": 4
       },
       {
         "id": "688515276",
